@@ -1,0 +1,23 @@
+[17:28:05.531] [52712] [I] LeashFramework v1-1-7-0
+[17:28:05.531] [52712] [I] LeashFramework loading
+[17:28:05.531] [52712] [I] Registered leash serialization
+[17:28:05.531] [52712] [I] LeashFramework loaded
+[17:28:29.311] [13272] [I] Registered LeashFramework Papyrus API
+[17:28:34.700] [59412] [I] Installed AI-controlled camera freedom hook
+[17:28:34.700] [59412] [I] Installed greeting suppression hook
+[17:28:34.700] [59412] [I] Installed player controller and NPC movement constraints
+[17:28:34.700] [59412] [I] Installed NPC and player ragdoll hold hooks
+[17:28:34.700] [59412] [I] Installed frame hooks
+[17:28:34.701] [59412] [I] Loaded menu settings
+[17:28:34.701] [59412] [I] Registered Leash Framework mod menu
+[17:28:54.056] [52712] [I] Loaded 0 persistent leash(es)
+[17:32:50.088] [52712] [I] Loaded 0 persistent leash(es)
+[17:33:37.878] [35848] [I] Sent LeashFramework_OnLeash for 24005902 with reason 'applied'
+[17:33:37.878] [35848] [I] Applied leash to 24005902
+[17:33:37.892] [52712] [I] Bound 13 leash bones containing 'Leash1' under 'NPC Neck [Neck]' for 00000014->24005902
+[17:34:14.661] [32816] [I] Sent LeashFramework_OnUnleash for 24005902 with reason 'disconnected'
+[17:34:14.661] [32816] [I] Disconnected leash 00000014->24005902
+[17:34:55.720] [52712] [I] Loaded 0 persistent leash(es)
+[17:35:07.445] [43392] [I] Sent LeashFramework_OnLeash for 29000D95 with reason 'applied'
+[17:35:07.445] [43392] [I] Applied leash to 29000D95
+[17:35:07.459] [52712] [I] Bound 13 leash bones containing 'Leash1' under 'NPC Spine2 [Spn2]' for 00000000->29000D95

@@ -36,6 +36,12 @@ Float[] DownedLastDragEvent
 Bool DeviceHiderHintShown
 ; Set by TryApplyToHolder when the mesh was fine but LeashFramework's apply returned false.
 Bool FrameworkRefused
+; DHLP (dhlp-Suspend / dhlp-Resume): another mod has suspended others for a player scene.
+Bool DhlpSuspended
+; Our own player sequences: open holds, and whether the Suspend in force is ours.
+Int DhlpHolds
+Bool DhlpSentByUs
+Bool StruggleDhlpHeld
 
 Event OnInit()
     EnsureCache()
@@ -49,7 +55,16 @@ Function RegisterLeashEvents()
     UnregisterForModEvent("LeashFramework_OnActorRagdollPulled")
     UnregisterForModEvent("SkyrimNet_Leashed_OpenPanel")
     UnregisterForModEvent("SkyrimNet_Leashed_InjuryRejected")
+    UnregisterForModEvent("dhlp-Suspend")
+    UnregisterForModEvent("dhlp-Resume")
 
+    ; A save made mid-scene must not leave us suspended (or holding a Suspend) forever.
+    DhlpSuspended = false
+    DhlpHolds = 0
+    DhlpSentByUs = false
+    StruggleDhlpHeld = false
+    RegisterForModEvent("dhlp-Suspend", "OnDhlpSuspend")
+    RegisterForModEvent("dhlp-Resume", "OnDhlpResume")
     RegisterForModEvent("LeashFramework_OnLeash", "OnLeashFrameworkLeash")
     RegisterForModEvent("LeashFramework_OnUnleash", "OnLeashFrameworkUnleash")
     RegisterForModEvent("LeashFramework_OnActorPulled", "OnLeashFrameworkPulled")
@@ -86,6 +101,98 @@ Function ResetSavedClocks()
         endif
         i += 1
     endwhile
+EndFunction
+
+; Our own Suspend / Resume echo back here with sender == self; only other mods' count.
+Event OnDhlpSuspend(String eventName, String strArg, Float numArg, Form sender)
+    if sender == self as Form
+        return
+    endif
+    DhlpSuspended = true
+    Debug.Trace("[SkyrimNet_Leashed] DHLP suspend received")
+EndEvent
+
+Event OnDhlpResume(String eventName, String strArg, Float numArg, Form sender)
+    if sender == self as Form
+        return
+    endif
+    DhlpSuspended = false
+    Debug.Trace("[SkyrimNet_Leashed] DHLP resume received")
+EndEvent
+
+Bool Function DhlpBlocks(Actor a, Actor b)
+    if !DhlpSuspended
+        return false
+    endif
+    Actor player = Game.GetPlayer()
+    return (a && a == player) || (b && b == player)
+EndFunction
+
+; Suspends other DHLP mods while a short sequence touches the player. Returns whether a hold
+; was taken; pass that to DhlpEnd. Never sends Suspend over another mod's suspension.
+Bool Function DhlpBegin(Actor a, Actor b)
+    Actor player = Game.GetPlayer()
+    if !((a && a == player) || (b && b == player))
+        return false
+    endif
+    if DhlpHolds <= 0
+        if DhlpSuspended
+            return false
+        endif
+        DhlpHolds = 0
+        DhlpSentByUs = true
+        SendModEvent("dhlp-Suspend")
+    endif
+    DhlpHolds += 1
+    return true
+EndFunction
+
+; Resumes only a suspension we sent, and not if another mod suspended meanwhile.
+Function DhlpEnd(Bool held)
+    if !held
+        return
+    endif
+    DhlpHolds -= 1
+    if DhlpHolds > 0
+        return
+    endif
+    DhlpHolds = 0
+    if DhlpSentByUs
+        DhlpSentByUs = false
+        if !DhlpSuspended
+            SendModEvent("dhlp-Resume")
+        endif
+    endif
+EndFunction
+
+; A Leash Framework leash with no record of ours: another mod holds or ties it. A worn leash
+; mesh with no Framework leash (e.g. DOM's leftover Neck Chain) is not foreign: SNL adopts it.
+Bool Function HasForeignLeash(Actor a)
+    if a == None || FindLeashedIndex(a) >= 0
+        return false
+    endif
+    return LeashFramework.IsLeashed(a)
+EndFunction
+
+; Apply-side guard for LLM and panel calls alike: the LLM can name actors the target list hid.
+Bool Function RefuseApply(String fn, Actor leashed, Actor holder)
+    if HasForeignLeash(leashed)
+        Debug.Trace("[SkyrimNet_Leashed] " + fn + " refused: " + ActorLabel(leashed) + " is leashed by another mod")
+        Debug.Notification(ActorLabel(leashed) + "'s leash belongs to another mod.")
+        return true
+    endif
+    Actor current = None
+    if leashed
+        current = LeashFramework.GetLeashHolder(leashed)
+        if current == None
+            current = CachedHolder(leashed)
+        endif
+    endif
+    if DhlpBlocks(leashed, holder) || DhlpBlocks(current, None)
+        Debug.Trace("[SkyrimNet_Leashed] " + fn + " refused: DHLP suspended (another mod's player scene)")
+        return true
+    endif
+    return false
 EndFunction
 
 Event OnLeashedOpenPanel()
@@ -513,7 +620,22 @@ Bool Function WearsLeashArmorGlobal(Actor who) Global
         endif
         i += 1
     endwhile
-    return false
+    ; Another mod's copy of a Leash.esm mesh (e.g. DOM's Neck Chain) is a leash too.
+    return SkyrimNet_Leashed_Native.ForeignLeashMesh(who) != None
+EndFunction
+
+; Takes off another mod's worn leash mesh so SNL's matching Leash.esm mesh replaces it
+; (adopt) or nothing replaces it (unleash). The item stays in the inventory.
+Function UnequipForeignLeashMesh(Actor who, String why)
+    if who == None
+        return
+    endif
+    Armor foreign = SkyrimNet_Leashed_Native.ForeignLeashMesh(who)
+    if foreign == None
+        return
+    endif
+    who.UnequipItem(foreign, false, true)
+    Debug.Trace("[SkyrimNet_Leashed] " + why + " " + foreign.GetName() + " from " + ActorLabel(who))
 EndFunction
 
 Function UnequipWristChainArmors(Actor who, Armor keep, Int keepCount = 0)
@@ -1274,6 +1396,10 @@ String Function DetectKind(Actor holder, Actor leashed)
         if bodyArmor && leashed.IsEquipped(bodyArmor)
             return "rope"
         endif
+        Armor foreign = SkyrimNet_Leashed_Native.ForeignLeashMesh(leashed)
+        if foreign
+            return SkyrimNet_Leashed_Native.LeashMeshKind(foreign)
+        endif
     endif
     String cached = CachedKind(leashed)
     if cached != ""
@@ -1301,6 +1427,10 @@ String Function DetectBodyPart(Actor holder, Actor leashed)
         Armor bodyArmor = ArmorForKind("rope", "waist", "")
         if bodyArmor && leashed.IsEquipped(bodyArmor)
             return "waist"
+        endif
+        Armor foreign = SkyrimNet_Leashed_Native.ForeignLeashMesh(leashed)
+        if foreign
+            return SkyrimNet_Leashed_Native.LeashMeshBody(foreign)
         endif
     endif
     String cached = CachedBodyPart(leashed)
@@ -1353,6 +1483,7 @@ Function UnequipPairArmor(Actor holder, Actor leashed, String kind, String bodyP
     if wornBody != ""
         bodyPart = wornBody
     endif
+    UnequipForeignLeashMesh(leashed, "unequipped")
     Actor meshOwner = MeshOwnerFor(holder, leashed, kind)
     Int keepCount = CachedArmorCount(leashed)
     if NormalizeBodyPart(bodyPart) == "wrists"
@@ -1364,6 +1495,7 @@ Function UnequipPairArmor(Actor holder, Actor leashed, String kind, String bodyP
 EndFunction
 
 Function UnequipStaleBodyArmor(Actor leashed, String kind, String bodyPart, String leashDistance)
+    UnequipForeignLeashMesh(leashed, "adopted")
     String prevKind = CachedKind(leashed)
     String prevBody = CachedBodyPart(leashed)
     if prevKind == "" && prevBody == ""
@@ -1885,8 +2017,23 @@ Function LeashedToHolder(Actor subject, Actor leashed, Actor holder, String styl
         Debug.Trace("[SkyrimNet_Leashed] LeashedToHolder refused: " + ActorLabel(holder) + " cannot leash themselves")
         return
     endif
+    if RefuseApply("LeashedToHolder", leashed, holder)
+        return
+    endif
+    Bool held = DhlpBegin(leashed, holder)
+    LeashedToHolderApply(subject, leashed, holder, style, leashDistance, leashType, body_part)
+    DhlpEnd(held)
+EndFunction
+
+Function LeashedToHolderApply(Actor subject, Actor leashed, Actor holder, String style, String leashDistance, String leashType, String body_part)
     String kind = ResolveKind(holder, leashed, leashType)
     String bodyPart = ResolveBodyPart(holder, leashed, body_part)
+    ; An untracked worn leash (e.g. DOM's Neck Chain): pick it up as it is, never add a second collar.
+    if FindLeashedIndex(leashed) < 0 && !LeashFramework.IsLeashed(leashed) && WearsLeashArmor(leashed)
+        kind = DetectKind(holder, leashed)
+        bodyPart = DetectBodyPart(holder, leashed)
+        Debug.Trace("[SkyrimNet_Leashed] LeashedToHolder adopts worn leash on " + ActorLabel(leashed) + " kind=" + kind + " body=" + bodyPart)
+    endif
     String distance = ResolveDistance(leashed, leashDistance)
     if subject == None
         if holder
@@ -1943,6 +2090,15 @@ Function TakeLeash(Actor subject, Actor leashed)
     if subject == None || leashed == None
         return
     endif
+    if RefuseApply("TakeLeash", leashed, subject)
+        return
+    endif
+    Bool held = DhlpBegin(leashed, subject)
+    TakeLeashApply(subject, leashed)
+    DhlpEnd(held)
+EndFunction
+
+Function TakeLeashApply(Actor subject, Actor leashed)
     String kind = DetectKind(subject, leashed)
     String bodyPart = DetectBodyPart(subject, leashed)
     String distance = ResolveDistance(leashed, "")
@@ -1966,6 +2122,15 @@ Function GiveLeash(Actor subject, Actor leashed, Actor receiver)
         Debug.Trace("[SkyrimNet_Leashed] GiveLeash skipped: receiver cannot be the subject")
         return
     endif
+    if RefuseApply("GiveLeash", leashed, receiver)
+        return
+    endif
+    Bool held = DhlpBegin(leashed, receiver)
+    GiveLeashApply(subject, leashed, receiver)
+    DhlpEnd(held)
+EndFunction
+
+Function GiveLeashApply(Actor subject, Actor leashed, Actor receiver)
     String kind = DetectKind(receiver, leashed)
     String bodyPart = DetectBodyPart(receiver, leashed)
     String distance = ResolveDistance(leashed, "")
@@ -1997,6 +2162,21 @@ Function LetLeashHang(Actor subject, Actor leashed)
     endif
     Bool frameworkLeashed = LeashFramework.IsLeashed(leashed)
     Bool recorded = FindLeashedIndex(leashed) >= 0
+    if frameworkLeashed && !recorded
+        Debug.Trace("[SkyrimNet_Leashed] LetLeashHang refused: " + ActorLabel(leashed) + " is leashed by another mod")
+        Debug.Notification(ActorLabel(leashed) + "'s leash belongs to another mod.")
+        return
+    endif
+    if DhlpBlocks(leashed, CachedHolder(leashed))
+        Debug.Trace("[SkyrimNet_Leashed] LetLeashHang refused: DHLP suspended (another mod's player scene)")
+        return
+    endif
+    Bool held = DhlpBegin(leashed, None)
+    LetLeashHangApply(subject, leashed, frameworkLeashed, recorded)
+    DhlpEnd(held)
+EndFunction
+
+Function LetLeashHangApply(Actor subject, Actor leashed, Bool frameworkLeashed, Bool recorded)
     if !frameworkLeashed && !recorded
         if WearsLeashArmor(leashed)
             ; Untracked collar (e.g. DOM's) already dangles; don't adopt it.
@@ -2044,6 +2224,15 @@ Function LeashedToTiePoint(Actor subject, Actor leashed, String style, String le
     if leashed == None
         return
     endif
+    if RefuseApply("LeashedToTiePoint", leashed, None)
+        return
+    endif
+    Bool held = DhlpBegin(leashed, None)
+    LeashedToTiePointApply(subject, leashed, style, leashDistance, leashType, body_part, tiePoint)
+    DhlpEnd(held)
+EndFunction
+
+Function LeashedToTiePointApply(Actor subject, Actor leashed, String style, String leashDistance, String leashType, String body_part, String tiePoint)
     ; Retie only moves the world anchor. Keep the current mesh/length even if the
     ; panel sent its default type (rope) because the type pulldown is hidden.
     Bool alreadyLeashed = LeashFramework.IsLeashed(leashed) || FindLeashedIndex(leashed) >= 0
@@ -2118,6 +2307,9 @@ EndFunction
 String Function AnimationController(Actor who)
     if who == None
         return ""
+    endif
+    if DhlpSuspended && who == Game.GetPlayer()
+        return "DHLP"
     endif
     if SexLabAnimatingFaction && who.IsInFaction(SexLabAnimatingFaction)
         return "SexLab"
@@ -2199,6 +2391,7 @@ Function EndStruggle(Actor who, Bool narrateStop)
     SkyrimNet_Leashed_Native.NotifyStruggle(who, false)
     StopStruggleAnim(who)
     RefreshUpdates()
+    ReleaseStruggleDhlp(who)
     if narrateStop
         Actor holder = LeashFramework.GetLeashHolder(who)
         if holder == None
@@ -2217,6 +2410,14 @@ Function EndStruggleQuiet(Actor who)
     ClearStruggleSlot(i)
     SkyrimNet_Leashed_Native.NotifyStruggle(who, false)
     RefreshUpdates()
+    ReleaseStruggleDhlp(who)
+EndFunction
+
+Function ReleaseStruggleDhlp(Actor who)
+    if StruggleDhlpHeld && who == Game.GetPlayer()
+        StruggleDhlpHeld = false
+        DhlpEnd(true)
+    endif
 EndFunction
 
 ; Always tell the LLM the struggle is over, or it keeps acting as if it is still going.
@@ -2369,6 +2570,9 @@ Function StruggleExecute(Actor subject)
     String kind = SpokenKind(DetectKind(holder, subject))
     String bodyPart = DetectBodyPart(holder, subject)
     StruggleLastNarrate[i] = Utility.GetCurrentRealTime()
+    if !StruggleDhlpHeld
+        StruggleDhlpHeld = DhlpBegin(subject, None)
+    endif
     SkyrimNet_Leashed_Native.NotifyStruggle(subject, true)
     RefreshUpdates()
     PlayStruggleAnim(subject)
@@ -2398,6 +2602,16 @@ Function UnleashTargetExecute(Actor subject, Actor target)
     if subject == None || target == None
         return
     endif
+    if DhlpBlocks(subject, target)
+        Debug.Trace("[SkyrimNet_Leashed] UnleashTargetExecute refused: DHLP suspended (another mod's player scene)")
+        return
+    endif
+    Bool held = DhlpBegin(subject, target)
+    UnleashTargetApply(subject, target)
+    DhlpEnd(held)
+EndFunction
+
+Function UnleashTargetApply(Actor subject, Actor target)
     Actor holder = None
     Actor leashed = None
     Bool untracked = false
@@ -2460,6 +2674,21 @@ Function UnleashSpeakerExecute(Actor subject)
     if subject == None
         return
     endif
+    ; The speaker's pairs: as leashed, or as holder of a player's leash.
+    Bool touchesPlayer = subject == Game.GetPlayer() || CachedHolder(Game.GetPlayer()) == subject || LeashFramework.GetLeashHolder(Game.GetPlayer()) == subject
+    if DhlpSuspended && touchesPlayer
+        Debug.Trace("[SkyrimNet_Leashed] UnleashSpeakerExecute refused: DHLP suspended (another mod's player scene)")
+        return
+    endif
+    Bool held = false
+    if touchesPlayer
+        held = DhlpBegin(Game.GetPlayer(), None)
+    endif
+    UnleashSpeakerApply(subject)
+    DhlpEnd(held)
+EndFunction
+
+Function UnleashSpeakerApply(Actor subject)
     EnsureCache()
     ; Collect the lines first; narrate only after the armor is off so a late OnUnleash
     ; finds nothing to re-dangle.

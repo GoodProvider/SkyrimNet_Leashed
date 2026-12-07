@@ -1,5 +1,6 @@
 #include "Bridge.h"
 
+#include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
 #include "InjuryEngine/InjuryEngine.h"
 #include "WebUI/Config.h"
@@ -256,6 +257,19 @@ namespace SkyrimNetLeashed::Papyrus {
             return CountLeashDescendants(root) > 0;
         }
 
+        // A worn LeashFramework mesh from another plugin (e.g. DOM's DOMLeashNeckChain); None if none.
+        RE::TESObjectARMO* ForeignLeashMesh(RE::StaticFunctionTag*, RE::Actor* a_who) {
+            return LeashMeshes::WornLeashMesh(a_who, true);
+        }
+
+        RE::BSFixedString LeashMeshKind(RE::StaticFunctionTag*, RE::TESObjectARMO* a_armor) {
+            return RE::BSFixedString{LeashMeshes::KindOf(a_armor).c_str()};
+        }
+
+        RE::BSFixedString LeashMeshBody(RE::StaticFunctionTag*, RE::TESObjectARMO* a_armor) {
+            return RE::BSFixedString{LeashMeshes::BodyOf(a_armor).c_str()};
+        }
+
         bool IsKnockedDown(RE::StaticFunctionTag*, RE::Actor* a_who) {
             return LeashState::IsKnockedDown(a_who);
         }
@@ -352,6 +366,9 @@ namespace SkyrimNetLeashed::Papyrus {
         a_vm->RegisterFunction("InjuryEngineInjure", kScriptName, InjuryEngineInjure);
         a_vm->RegisterFunction("TraceLeashBones", kScriptName, TraceLeashBones);
         a_vm->RegisterFunction("HasLeashBones", kScriptName, HasLeashBones);
+        a_vm->RegisterFunction("ForeignLeashMesh", kScriptName, ForeignLeashMesh);
+        a_vm->RegisterFunction("LeashMeshKind", kScriptName, LeashMeshKind);
+        a_vm->RegisterFunction("LeashMeshBody", kScriptName, LeashMeshBody);
         a_vm->RegisterFunction("IsVR", kScriptName, IsVR);
         a_vm->RegisterFunction("IsKnockedDown", kScriptName, IsKnockedDown);
         a_vm->RegisterFunction("IsBeingPulled", kScriptName, IsBeingPulled);

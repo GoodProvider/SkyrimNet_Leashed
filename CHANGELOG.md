@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Papyrus
+
+- Foreign leash guard: `LeashedToHolder`, `LeashedToTiePoint`, `TakeLeash`, `GiveLeash` and `LetLeashHang` refuse an actor that another mod holds through Leash Framework (no SNL record). DHLP `dhlp-Suspend` / `dhlp-Resume` is respected and sent around short player sequences.
+- Another mod's leash mesh (e.g. DOM's "Neck Chain") counts as a leash: `WearsLeashArmorGlobal`, `DetectKind` and `DetectBodyPart` use the new native `ForeignLeashMesh` / `LeashMeshKind` / `LeashMeshBody`. Applies adopt it: SNL's same-kind mesh replaces it instead of adding a second collar. Unleash takes it off.
+
+### SKSE / WebUI
+
+- `LeashMeshes`: registers every armor whose model is a LeashFramework mesh (`Leash\*.nif`) at data load. A worn one counts as leashed (dangling) in the nearby lists, the visible-pairs list and the hotkey panel.
+- SexLab TargetMenu leash panel: a leashed actor defaults to `unleash`.
 ## [0.5.2](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.2) — since [0.5.1](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.1)
 
 ### Papyrus

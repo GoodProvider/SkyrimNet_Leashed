@@ -1,0 +1,66 @@
+[17:28:06.273] [52712] [I] SkyrimNet_Leashed v0-5-2-0
+[17:28:06.273] [52712] [I] SkyrimNet_Leashed loading
+[17:28:06.273] [52712] [I] SkyrimNet_Leashed loaded
+[17:28:29.320] [13272] [I] Registered SkyrimNet_Leashed_Native Papyrus functions
+[17:28:44.960] [59412] [I] LeashMeshes: 16275869 'Body Rope' (DiaryOfMine.esm) model 'Leash\bodyrope_1.nif' kind=rope body=waist
+[17:28:44.960] [59412] [I] LeashMeshes: 1627586A 'Neck Rope' (DiaryOfMine.esm) model 'Leash\neckrope.nif' kind=rope body=neck
+[17:28:44.960] [59412] [I] LeashMeshes: 1627586B 'Neck Chain' (DiaryOfMine.esm) model 'Leash\neckchain.nif' kind=chain body=neck
+[17:28:44.960] [59412] [I] LeashMeshes: 16289C87 'Neck Runes' (DiaryOfMine.esm) model 'Leash\magicleash.nif' kind=magic body=neck
+[17:28:44.960] [59412] [I] LeashMeshes: 11 leash-mesh armors (4 outside Leash.esm), slot mask 10008200
+[17:28:44.961] [59412] [I] SkyrimNet API v17 resolved
+[17:28:44.961] [59412] [I] Registered decorator 'is_leash_available'
+[17:28:44.961] [59412] [I] Registered decorator 'is_unleash_available'
+[17:28:44.961] [59412] [I] Registered decorator 'speaker_on_leash'
+[17:28:44.962] [59412] [I] Registered decorator 'leashed_nearby'
+[17:28:44.962] [59412] [I] Registered decorator 'unleashed_nearby'
+[17:28:44.962] [59412] [I] Registered decorator 'speaker_is_leashed'
+[17:28:44.962] [59412] [I] Registered decorator 'collared_nearby'
+[17:28:44.962] [59412] [I] Registered decorator 'speaker_is_struggling'
+[17:28:44.962] [59412] [I] Registered decorator 'speaker_holds_leash'
+[17:28:44.962] [59412] [I] Registered decorator 'speaker_is_down_or_pulled'
+[17:28:44.962] [59412] [I] Registered decorator 'get_speaker_held_actors'
+[17:28:44.962] [59412] [I] Registered decorator 'is_struggle_enabled'
+[17:28:44.962] [59412] [I] Registered decorator 'get_nearby_unleashed_actors'
+[17:28:44.962] [59412] [I] Registered decorator 'get_nearby_leashed_actors'
+[17:28:44.962] [59412] [I] Registered decorator 'get_speaker_leash_partners'
+[17:28:44.962] [59412] [I] Registered decorator 'leashframework_visible_pairs'
+[17:28:44.962] [59412] [I] Registered decorator 'get_nearby_collared_actors'
+[17:28:44.962] [59412] [I] Registered decorator 'get_nearby_actors'
+[17:28:44.962] [59412] [I] SkyrimNet_Leashed registered with SkyrimNet
+[17:28:44.963] [59412] [I] WebUI: Magelight host 1.9.3 acquired
+[17:28:44.963] [59412] [I] WebUI: KeyHandler sink registered
+[17:28:44.963] [59412] [I] WebUI: menu hotkey follows leash.controls.hotkey
+[17:28:44.963] [59412] [I] WebUI: not VR, controller chord skipped
+[17:28:45.715] [52712] [I] StateCache: first queued refresh ran on thread 52712 (plugin load thread 52712)
+[17:28:54.128] [52712] [I] WebUI: game ready
+[17:28:54.128] [52712] [I] WebUI: not VR, controller chord skipped
+[17:28:54.348] [65768] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 65768, plugin load thread 52712)
+[17:29:54.770] [35848] [W] StateCache: 42 queued refresh(es) ran off the main thread since the last report (last on thread 35848, plugin load thread 52712)
+[17:30:54.818] [61464] [W] StateCache: 26 queued refresh(es) ran off the main thread since the last report (last on thread 61464, plugin load thread 52712)
+[17:31:54.844] [52712] [W] StateCache: 59 queued refresh(es) ran off the main thread since the last report (last on thread 32816, plugin load thread 52712)
+[17:32:50.492] [52712] [I] WebUI: game ready
+[17:32:50.492] [52712] [I] WebUI: not VR, controller chord skipped
+[17:32:54.897] [43392] [W] StateCache: 65 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:33:54.942] [52712] [W] StateCache: 20 queued refresh(es) ran off the main thread since the last report (last on thread 51932, plugin load thread 52712)
+[17:34:56.081] [52712] [I] WebUI: game ready
+[17:34:56.081] [52712] [I] WebUI: not VR, controller chord skipped
+[17:34:56.223] [32816] [W] StateCache: 37 queued refresh(es) ran off the main thread since the last report (last on thread 32816, plugin load thread 52712)
+[17:35:56.526] [52712] [W] StateCache: 24 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:38:09.368] [65768] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 65768, plugin load thread 52712)
+[17:39:09.411] [52712] [W] StateCache: 41 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:40:09.452] [51932] [W] StateCache: 49 queued refresh(es) ran off the main thread since the last report (last on thread 51932, plugin load thread 52712)
+[17:41:45.519] [61464] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 61464, plugin load thread 52712)
+[17:42:45.553] [51932] [W] StateCache: 57 queued refresh(es) ran off the main thread since the last report (last on thread 51932, plugin load thread 52712)
+[17:43:45.595] [52712] [W] StateCache: 38 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:44:45.635] [32816] [W] StateCache: 37 queued refresh(es) ran off the main thread since the last report (last on thread 32816, plugin load thread 52712)
+[17:45:45.696] [52712] [W] StateCache: 51 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:46:45.729] [52712] [W] StateCache: 22 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:47:45.763] [52712] [W] StateCache: 49 queued refresh(es) ran off the main thread since the last report (last on thread 65768, plugin load thread 52712)
+[17:48:45.814] [52712] [W] StateCache: 34 queued refresh(es) ran off the main thread since the last report (last on thread 65768, plugin load thread 52712)
+[17:49:45.855] [51932] [W] StateCache: 45 queued refresh(es) ran off the main thread since the last report (last on thread 51932, plugin load thread 52712)
+[17:50:45.881] [52712] [W] StateCache: 48 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:51:45.923] [65768] [W] StateCache: 68 queued refresh(es) ran off the main thread since the last report (last on thread 65768, plugin load thread 52712)
+[17:52:45.984] [52712] [W] StateCache: 15 queued refresh(es) ran off the main thread since the last report (last on thread 61464, plugin load thread 52712)
+[17:54:00.291] [51932] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 51932, plugin load thread 52712)
+[17:55:00.338] [52712] [W] StateCache: 26 queued refresh(es) ran off the main thread since the last report (last on thread 43392, plugin load thread 52712)
+[17:56:00.373] [52712] [W] StateCache: 39 queued refresh(es) ran off the main thread since the last report (last on thread 32816, plugin load thread 52712)

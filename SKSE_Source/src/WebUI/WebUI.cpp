@@ -1,6 +1,7 @@
 #include "WebUI.h"
 
 #include "Config.h"
+#include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
 #include "MagelightUI_API.h"
 
@@ -226,7 +227,8 @@ namespace SkyrimNetLeashed::WebUI {
             json.formId = a_actor->GetFormID();
             json.name = LeashState::DisplayName(a_actor);
             json.isPlayer = a_player && a_actor->GetFormID() == a_player->GetFormID();
-            json.isLeashed = LeashState::IsLeashed(a_actor);
+            json.isLeashed = LeashState::IsLeashed(a_actor)
+                || (!LeashState::IsLeashHolder(a_actor) && LeashMeshes::WearsLeashMesh(a_actor));
             if (json.isLeashed) {
                 if (auto* holder = LeashState::GetLeashHolder(a_actor)) {
                     json.holderFormId = holder->GetFormID();
@@ -449,7 +451,8 @@ namespace SkyrimNetLeashed::WebUI {
                 return;
             }
 
-            const bool isLeashed = LeashState::IsLeashed(leashed);
+            const bool isLeashed = LeashState::IsLeashed(leashed)
+                || (!LeashState::IsLeashHolder(leashed) && LeashMeshes::WearsLeashMesh(leashed));
             std::string functionName;
             std::vector<DynamicArgs::Item> items;
 

@@ -1,6 +1,7 @@
 #include "PCH.h"
 
 #include "Leash/LeashConstants.h"
+#include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
 #include "Papyrus/Bridge.h"
 #include "SkyrimNet/Registration.h"
@@ -18,6 +19,8 @@ namespace {
             return;
         }
 
+        // Before Register: the Papyrus mesh natives need it even if SkyrimNet is missing.
+        SkyrimNetLeashed::LeashMeshes::Scan();
         if (!SkyrimNetLeashed::SkyrimNet::Register()) {
             return;
         }

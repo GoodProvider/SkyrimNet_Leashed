@@ -2,6 +2,7 @@
 
 #include "Api.h"
 #include "Leash/LeashConstants.h"
+#include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
 #include "WebUI/Config.h"
 
@@ -174,8 +175,11 @@ namespace SkyrimNetLeashed::SkyrimNet::StateCache {
                 const auto [it, inserted] = _statuses.try_emplace(a_actor);
                 if (inserted) {
                     it->second.dead = a_actor->IsDead();
-                    it->second.leashed = LeashState::IsLeashed(a_actor);
-                    it->second.leashedOrHolder = it->second.leashed || LeashState::IsLeashHolder(a_actor);
+                    // A worn leash mesh nothing tracks (e.g. DOM's neck chain) counts as leashed;
+                    // holders are skipped because a holder_shield holder wears the hand chain.
+                    const bool holder = LeashState::IsLeashHolder(a_actor);
+                    it->second.leashed = LeashState::IsLeashed(a_actor) || (!holder && LeashMeshes::WearsLeashMesh(a_actor));
+                    it->second.leashedOrHolder = it->second.leashed || holder;
                 }
                 return it->second;
             }
@@ -384,14 +388,17 @@ namespace SkyrimNetLeashed::SkyrimNet::StateCache {
             pair.leashed = actor;
             pair.holder = holder;
             pair.holderID = holder ? holder->GetFormID() : 0;
-            pair.tied = hasRecord ? recorded.tied : holder == nullptr;
-            pair.dangling = hasRecord && !recorded.tied && recorded.holderID == 0;
+            // Only a worn leash mesh, no Framework leash and no record: it hangs loose.
+            const bool meshOnly = !hasRecord && !LeashState::IsLeashed(actor);
+            pair.tied = hasRecord ? recorded.tied : (holder == nullptr && !meshOnly);
+            pair.dangling = (hasRecord && !recorded.tied && recorded.holderID == 0) || meshOnly;
             if (holder && !pair.tied && !pair.dangling) {
                 pair.holderName = LeashState::DisplayName(holder);
             }
-            pair.kind = SpokenKind(hasRecord ? recorded.kind : "");
+            auto* mesh = meshOnly ? LeashMeshes::WornLeashMesh(actor, false) : nullptr;
+            pair.kind = SpokenKind(hasRecord ? recorded.kind : (mesh ? LeashMeshes::KindOf(mesh) : ""));
             pair.distance = hasRecord ? recorded.distance : "";
-            pair.bodyPart = hasRecord ? recorded.bodyPart : "";
+            pair.bodyPart = hasRecord ? recorded.bodyPart : (mesh ? LeashMeshes::BodyOf(mesh) : "");
             pairs.push_back(std::move(pair));
         }
 

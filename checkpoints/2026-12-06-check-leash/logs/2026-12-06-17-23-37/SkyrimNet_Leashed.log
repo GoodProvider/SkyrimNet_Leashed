@@ -1,0 +1,36 @@
+[16:58:59.605] [49056] [I] SkyrimNet_Leashed v0-5-2-0
+[16:58:59.605] [49056] [I] SkyrimNet_Leashed loading
+[16:58:59.605] [49056] [I] SkyrimNet_Leashed loaded
+[16:59:22.699] [63736] [I] Registered SkyrimNet_Leashed_Native Papyrus functions
+[16:59:37.969] [56412] [I] SkyrimNet API v17 resolved
+[16:59:37.969] [56412] [I] Registered decorator 'is_leash_available'
+[16:59:37.969] [56412] [I] Registered decorator 'is_unleash_available'
+[16:59:37.970] [56412] [I] Registered decorator 'speaker_on_leash'
+[16:59:37.970] [56412] [I] Registered decorator 'leashed_nearby'
+[16:59:37.970] [56412] [I] Registered decorator 'unleashed_nearby'
+[16:59:37.970] [56412] [I] Registered decorator 'speaker_is_leashed'
+[16:59:37.970] [56412] [I] Registered decorator 'collared_nearby'
+[16:59:37.970] [56412] [I] Registered decorator 'speaker_is_struggling'
+[16:59:37.970] [56412] [I] Registered decorator 'speaker_holds_leash'
+[16:59:37.970] [56412] [I] Registered decorator 'speaker_is_down_or_pulled'
+[16:59:37.970] [56412] [I] Registered decorator 'get_speaker_held_actors'
+[16:59:37.970] [56412] [I] Registered decorator 'is_struggle_enabled'
+[16:59:37.970] [56412] [I] Registered decorator 'get_nearby_unleashed_actors'
+[16:59:37.971] [56412] [I] Registered decorator 'get_nearby_leashed_actors'
+[16:59:37.971] [56412] [I] Registered decorator 'get_speaker_leash_partners'
+[16:59:37.971] [56412] [I] Registered decorator 'leashframework_visible_pairs'
+[16:59:37.971] [56412] [I] Registered decorator 'get_nearby_collared_actors'
+[16:59:37.971] [56412] [I] Registered decorator 'get_nearby_actors'
+[16:59:37.971] [56412] [I] SkyrimNet_Leashed registered with SkyrimNet
+[16:59:37.971] [56412] [I] WebUI: Magelight host 1.9.3 acquired
+[16:59:37.971] [56412] [I] WebUI: KeyHandler sink registered
+[16:59:37.971] [56412] [I] WebUI: menu hotkey follows leash.controls.hotkey
+[16:59:37.971] [56412] [I] WebUI: not VR, controller chord skipped
+[16:59:38.727] [49056] [I] StateCache: first queued refresh ran on thread 49056 (plugin load thread 49056)
+[16:59:47.556] [49056] [I] WebUI: game ready
+[16:59:47.556] [49056] [I] WebUI: not VR, controller chord skipped
+[16:59:47.756] [54652] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 54652, plugin load thread 49056)
+[17:00:47.773] [49056] [W] StateCache: 14 queued refresh(es) ran off the main thread since the last report (last on thread 21660, plugin load thread 49056)
+[17:01:47.819] [49056] [W] StateCache: 16 queued refresh(es) ran off the main thread since the last report (last on thread 51724, plugin load thread 49056)
+[17:03:41.901] [54652] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 54652, plugin load thread 49056)
+[17:04:41.931] [21660] [W] StateCache: 22 queued refresh(es) ran off the main thread since the last report (last on thread 21660, plugin load thread 49056)

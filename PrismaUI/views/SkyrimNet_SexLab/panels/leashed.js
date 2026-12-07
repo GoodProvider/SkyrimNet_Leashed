@@ -87,6 +87,8 @@
             leashUi.statusHolderFormId = formIdU32(v.slice(0, bar));
             leashUi.statusHolderName = v.slice(bar + 1);
         }
+        // Fresh status for this actor: a leashed actor defaults to unleash.
+        leashUi.action = leashUi.isLeashed ? 'unleash' : 'give to';
         leashSeedAction();
         if (papyrusSelectedOpt && papyrusSelectedOpt.panel === 'leash')
             renderPapyrusPanel();

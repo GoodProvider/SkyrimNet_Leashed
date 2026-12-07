@@ -117,6 +117,19 @@ Framework bind needs Leash1 children under the parent bone; IsEquipped is not en
 Bool Function HasLeashBones(Actor who) Global Native
 
 ;/
+A worn armor from a plugin other than Leash.esm whose model is a LeashFramework mesh
+(Leash\*.nif, e.g. DOM's DOMLeashNeckChain). None if the actor wears none.
+/;
+Armor Function ForeignLeashMesh(Actor who) Global Native
+
+;/
+For an armor ForeignLeashMesh returned: "chain" / "magic" / "rope" and "neck" / "waist" / "wrists",
+read from its nif name. "" for any other armor.
+/;
+String Function LeashMeshKind(Armor leashArmor) Global Native
+String Function LeashMeshBody(Armor leashArmor) Global Native
+
+;/
 True when running under Skyrim VR. Third person is unavailable there, so callers must not force it.
 /;
 Bool Function IsVR() Global Native

@@ -1,0 +1,1407 @@
+[12/06/2026 - 04:59:22PM] Papyrus log opened (PC)
+[12/06/2026 - 04:59:22PM] Update budget: 1.200000ms (Extra tasklet budget: 1.200000ms, Load screen budget: 2000.000000ms)
+[12/06/2026 - 04:59:22PM] Memory page: 128 (min) 512 (max) 153600 (max total)
+[12/06/2026 - 04:59:22PM] Cannot open store for class "sethirelingrehire3dnpc", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "DLCDwarvenPuzzleWinterFreezing", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "dlcdwarvenpuzzlecoolantreleaselever", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "SSE_SF_ccFFBSSE001_QuestScene_02005EB3", missing file?
+[12/06/2026 - 04:59:25PM] Error: Script SSE_SF_ccFFBSSE001_QuestScene_02005EB3 cannot be bound to  (FE01B934) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "SSE_SF_ccFFBSSE001_QuestScene_02000932", missing file?
+[12/06/2026 - 04:59:25PM] Error: Script SSE_SF_ccFFBSSE001_QuestScene_02000932 cannot be bound to  (FE01B932) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "ccBGSSSE038_AssassinEnableScript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "SSE_QF_ccBGSSSE051_MiscQuestA_0500083F", missing file?
+[12/06/2026 - 04:59:25PM] Error: Script SSE_QF_ccBGSSSE051_MiscQuestA_0500083F cannot be bound to ccBGSSSE051_MiscQuestAliasFillers (FE03283F) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "DefaultDebugMagicEffect", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "ccBGSSSE067_ScourgeDremoraScript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "KRT_PF_ccKRTSSE001_WhiterunTe_0500081C", missing file?
+[12/06/2026 - 04:59:25PM] Error: Script KRT_PF_ccKRTSSE001_WhiterunTe_0500081C cannot be bound to  (FE03E81C) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "ccKRTSSE001_zQuestScen_05000F40", missing file?
+[12/06/2026 - 04:59:25PM] Error: Script ccKRTSSE001_zQuestScen_05000F40 cannot be bound to  (FE03EF40) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "MCM_ConfigBase", missing file?
+[12/06/2026 - 04:59:25PM] Error: Unable to link "MCM_ConfigBase" - the parent of "TrueHUD_MCM".
+[12/06/2026 - 04:59:25PM] Error: Script TrueHUD_MCM cannot be bound to TrueHUD_MCM_Quest (FE043800) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:25PM] Cannot open store for class "ZazOnTriggerEnterBindingsTMG", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "SSLV_MainScr", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "vkjmq", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahoportable", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshstoragefunctions", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshportablecellscript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahslavemind", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "PAHSlave", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "PAHActorAlias", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahnpceval", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahpunishmentrapescript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahcore", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pah_mcm", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "dse_dm_ActiPlaceableBase", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "aygascorescript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "sexlabthread", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahocatchmorecriminals", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahocampoperation", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshtaskmaster", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshhouseslave", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahocore", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshslal", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "pahsccorescript", missing file?
+[12/06/2026 - 04:59:25PM] Cannot open store for class "phhshflexistorage", missing file?
+[12/06/2026 - 04:59:26PM] Cannot open store for class "arth_sf_storefrontquestscript", missing file?
+[12/06/2026 - 04:59:26PM] Error: Unknown property type 97 loaded from disk for property  on script SkyrimNet_SexLab_Handler_UDNG_PR
+[12/06/2026 - 04:59:26PM] Error: Unknown property type 101 loaded from disk for property  on script SkyrimNet_SexLab_Handler_UDNG_PR
+[12/06/2026 - 04:59:26PM] Error: Unable to bind script Precision_MCM (Precision_MCM->MCM_ConfigBase) to Precision_MCM_Quest (FE05E800) because their base types do not match
+[12/06/2026 - 04:59:26PM] Cannot open store for class "OPQuickieQuestScript", missing file?
+[12/06/2026 - 04:59:40PM] Error: Unable to bind script defaultIgnoreFriendlyHits (defaultIgnoreFriendlyHits->ObjectReference->Form) to alias HostlerRef on quest ccBGSSSE034_WildHorsesQuest (FE017D65) because their base types do not match
+[12/06/2026 - 04:59:41PM] warning: Property traitnames on script dom_api attached to DOM01 (16000D61) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property validMoods on script dom_api attached to DOM01 (16000D61) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D86E) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D86E) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccBGSSSE019_SheogorathNote01 on script QF_ccBGSSSE019_StaffOfSheogo_03000822 attached to ccBGSSSE019_StaffOfSheogorathQuest (FE00A822) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] Error: Property SolitudeOrigin on script nwsfollowersandboxscript attached to nwsFollowerSandbox (23179283) cannot be bound because <nullptr form> (00037EE9) is not the right type
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE002_VE_Message01 on script SSE_PF_ccMTYSSE002_WindpeakIn_050009A0 attached to  (FE01C9A0) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE002_VE_Message04 on script SSE_PF_ccMTYSSE002_WindpeakIn_050009A0 attached to  (FE01C9A0) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myCell on script ccASVSSE001_DoorUnlockScript attached to  (05000F2B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE002_VE_Message06 on script SSE_PF_ccMTYSSE002_Dawnstarto_050009A5 attached to  (FE01C9A5) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE002_VE_Message03 on script SSE_PF_ccMTYSSE002_Dawnstarto_050009A5 attached to  (FE01C9A5) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] Error: Property myQuest on script defaultcounter attached to  (0E000835) cannot be bound because <nullptr form> (0E001185) is not the right type
+[12/06/2026 - 04:59:41PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Boss1 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property boss3 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property boss2 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Steward on script SSE_QF_ccBGSSSE064_MiscQuest_0200081A attached to ccBGSSSE064_MiscQuest (FE02B81A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Jarl on script SSE_QF_ccBGSSSE064_MiscQuest_0200081A attached to ccBGSSSE064_MiscQuest (FE02B81A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property skeeverQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property spiderQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property foxQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property rabbitQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property nwsInterpolate on script nwsfollowercontrollerscript attached to nwsFollowerController (2300434F) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TimeToPass on script ccKRTSSE001_FerryScript attached to ccKRTSSE001_FerrySystem (FE03EA7B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property GameHour on script ccKRTSSE001_FerryScript attached to ccKRTSSE001_FerrySystem (FE03EA7B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property crystalEnableRef on script ccBGSSSE008_VaultOpenScript attached to  (FE019A68) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property wraithguard on script ccBGSSE008_WraithguardScript attached to alias ccBGSSSE008_Player on quest ccBGSSSE008_PlayerTrackingQuest (FE019B60) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property utyMark_03.dds on script SkyrimNet_SexLab_Handler_UDNG_PR attached to alias PlayerRef on quest skyrimnet_sexlab_udng_handler (FE052800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property  on script SkyrimNet_SexLab_Handler_UDNG_PR attached to alias PlayerRef on quest skyrimnet_sexlab_udng_handler (FE052800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D856) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D856) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D857) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D857) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D855) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D855) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property SummonFX on script QF_ccBGSSSE016_UmbraMainQues_020021B6 attached to ccBGSSSE016_UmbraMainQuest (090021B6) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_BountyHunterNote on script SSE_QF_ccBGSSSE050_Quest_02000822 attached to ccBGSSSE050_Quest (FE022822) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Champion05 on script SSE_QF_ccFFBSSE001_CorpseChec_0200086B attached to ccFFBSSE001_CorpseCheck (FE01B86B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Champion04 on script SSE_QF_ccFFBSSE001_CorpseChec_0200086B attached to ccFFBSSE001_CorpseCheck (FE01B86B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Stages on script skyrimnet_sexlab_menu attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Stages on script SkyrimNet_SexLab_MCM attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Stages on script SkyrimNet_SexLab_Scene_Manager attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D858) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D858) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property CS_Coralyn_CallWolf4 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property CS_Coralyn_CallWolf3 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property CS_Coralyn_CallWolf2 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property CS_Coralyn_CallWolfPack on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property CS_Coralyn_CallWolf1 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property stageToCheck on script ccKRTSSE001_CourierEquipScript attached to  (FE03EFFC) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property myQuest on script ccKRTSSE001_CourierEquipScript attached to  (FE03EFFC) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Ring_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Circlet_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Amulet_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property Alias_Merchant_Chest_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D859) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D859) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property DLCDwarvenpuzzleDungeonHorseMessage on script dlcdwarvenpuzzle_rebuildhorsescript attached to  (070038D4) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property DLCDwarvenpuzzleDungeonHorseCompleteMessage on script dlcdwarvenpuzzle_rebuildhorsescript attached to  (070038D4) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:41PM] VM is freezing...
+[12/06/2026 - 04:59:41PM] VM is frozen
+[12/06/2026 - 04:59:41PM] Reverting game...
+[12/06/2026 - 04:59:41PM] Error: Script SSE_QF_ccBGSSSE051_MiscQuestA_0500083F cannot be bound to ccBGSSSE051_MiscQuestAliasFillers (FE03283F) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:41PM] Error: Unable to bind script Precision_MCM (Precision_MCM->MCM_ConfigBase) to Precision_MCM_Quest (FE05E800) because their base types do not match
+[12/06/2026 - 04:59:41PM] Error: Script ccKRTSSE001_zQuestScen_05000F40 cannot be bound to  (FE03EF40) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:41PM] Error: Script KRT_PF_ccKRTSSE001_WhiterunTe_0500081C cannot be bound to  (FE03E81C) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:41PM] Error: Script SSE_SF_ccFFBSSE001_QuestScene_02000932 cannot be bound to  (FE01B932) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:41PM] Error: Script SSE_SF_ccFFBSSE001_QuestScene_02005EB3 cannot be bound to  (FE01B934) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:41PM] Error: Script TrueHUD_MCM cannot be bound to TrueHUD_MCM_Quest (FE043800) because the script does not exist or is not currently loaded
+[12/06/2026 - 04:59:46PM] Loading game...
+[12/06/2026 - 04:59:46PM] Error: Unable to bind script defaultIgnoreFriendlyHits (defaultIgnoreFriendlyHits->ObjectReference->Form) to alias HostlerRef on quest ccBGSSSE034_WildHorsesQuest (FE017D65) because their base types do not match
+[12/06/2026 - 04:59:46PM] warning: Property traitnames on script dom_api attached to DOM01 (16000D61) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property validMoods on script dom_api attached to DOM01 (16000D61) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property crystalEnableRef on script ccBGSSSE008_VaultOpenScript attached to  (FE019A68) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] Error: Property myQuest on script defaultcounter attached to  (0E000835) cannot be bound because <nullptr form> (0E001185) is not the right type
+[12/06/2026 - 04:59:46PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D86E) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D86E) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property ccBGSSSE019_SheogorathNote01 on script QF_ccBGSSSE019_StaffOfSheogo_03000822 attached to ccBGSSSE019_StaffOfSheogorathQuest (FE00A822) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] Error: Property SolitudeOrigin on script nwsfollowersandboxscript attached to nwsFollowerSandbox (23179283) cannot be bound because <nullptr form> (00037EE9) is not the right type
+[12/06/2026 - 04:59:46PM] warning: Property ccMTYSSE002_VE_Message01 on script SSE_PF_ccMTYSSE002_WindpeakIn_050009A0 attached to  (FE01C9A0) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property ccMTYSSE002_VE_Message04 on script SSE_PF_ccMTYSSE002_WindpeakIn_050009A0 attached to  (FE01C9A0) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property myCell on script ccASVSSE001_DoorUnlockScript attached to  (05000F2B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property ccMTYSSE002_VE_Message06 on script SSE_PF_ccMTYSSE002_Dawnstarto_050009A5 attached to  (FE01C9A5) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property ccMTYSSE002_VE_Message03 on script SSE_PF_ccMTYSSE002_Dawnstarto_050009A5 attached to  (FE01C9A5) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:46PM] warning: Property wraithguard on script ccBGSSE008_WraithguardScript attached to alias ccBGSSSE008_Player on quest ccBGSSSE008_PlayerTrackingQuest (FE019B60) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property stageToCheck on script ccKRTSSE001_CourierEquipScript attached to  (FE03EFFC) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myQuest on script ccKRTSSE001_CourierEquipScript attached to  (FE03EFFC) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Steward on script SSE_QF_ccBGSSSE064_MiscQuest_0200081A attached to ccBGSSSE064_MiscQuest (FE02B81A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Jarl on script SSE_QF_ccBGSSSE064_MiscQuest_0200081A attached to ccBGSSSE064_MiscQuest (FE02B81A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property skeeverQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property spiderQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property foxQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property rabbitQuest on script ccVSVSSE002_MainQuestScript attached to ccVSVSSE002_MainQuest (FE0158C8) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3EE) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A03E3ED) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Boss1 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property boss3 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property boss2 on script ccBGSSE008_MessengerScript attached to  (FE01983C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property SummonFX on script QF_ccBGSSSE016_UmbraMainQues_020021B6 attached to ccBGSSSE016_UmbraMainQuest (090021B6) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0341D7) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TimeToPass on script ccKRTSSE001_FerryScript attached to ccKRTSSE001_FerrySystem (FE03EA7B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property GameHour on script ccKRTSSE001_FerryScript attached to ccKRTSSE001_FerrySystem (FE03EA7B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D855) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D855) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Stages on script skyrimnet_sexlab_menu attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Stages on script SkyrimNet_SexLab_MCM attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Stages on script SkyrimNet_SexLab_Scene_Manager attached to SkyrimNet_SexLab (FE050800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D857) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D857) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Ring_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Circlet_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Amulet_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Merchant_Chest_Madesi on script QF_ccEDHSSE001_UtilityQuest_03000830 attached to ccEDHSSE001_UtilityQuest (FE014830) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D856) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D856) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property utyMark_03.dds on script SkyrimNet_SexLab_Handler_UDNG_PR attached to alias PlayerRef on quest skyrimnet_sexlab_udng_handler (FE052800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property  on script SkyrimNet_SexLab_Handler_UDNG_PR attached to alias PlayerRef on quest skyrimnet_sexlab_udng_handler (FE052800) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property CS_Coralyn_CallWolf4 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property CS_Coralyn_CallWolf3 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property CS_Coralyn_CallWolf2 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property CS_Coralyn_CallWolfPack on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property CS_Coralyn_CallWolf1 on script cs_coralyncombatscript attached to CS_CoralynCombat (29085455) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property nwsInterpolate on script nwsfollowercontrollerscript attached to nwsFollowerController (2300434F) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_BountyHunterNote on script SSE_QF_ccBGSSSE050_Quest_02000822 attached to ccBGSSSE050_Quest (FE022822) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myQuest on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property myLocationDiscovered on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property noCheckNeeded on script ccBGSSSE031_FastTravelFlagScript attached to  (0A0392E2) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85C) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Champion05 on script SSE_QF_ccFFBSSE001_CorpseChec_0200086B attached to ccFFBSSE001_CorpseCheck (FE01B86B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property Alias_Champion04 on script SSE_QF_ccFFBSSE001_CorpseChec_0200086B attached to ccFFBSSE001_CorpseCheck (FE01B86B) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D858) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D858) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D859) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D859) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property DLCDwarvenpuzzleDungeonHorseMessage on script dlcdwarvenpuzzle_rebuildhorsescript attached to  (070038D4) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property DLCDwarvenpuzzleDungeonHorseCompleteMessage on script dlcdwarvenpuzzle_rebuildhorsescript attached to  (070038D4) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property ccMTYSSE001_CrusaderGlobalShrines on script ccMTYSSE001_ShrineCounter attached to  (FE00D85A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Property TargetValue on script ccMTYSSE001_ShrineCounter attached to  (FE00D85A) cannot be initialized because the script no longer contains that property
+[12/06/2026 - 04:59:47PM] warning: Variable ::AYGASCore_var on script dom_zaz has an invalid type aygascorescript loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::HSHFlexi_var on script dom_core has an invalid type phhshflexistorage loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::PAHO_var on script dom_core has an invalid type pahocore loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::PAHSCCore_var on script dom_core has an invalid type pahsccorescript loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable OPQuickie on script cs_coralynpissedscript has an invalid type OPQuickieQuestScript loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::Config_var on script dom_pah has an invalid type pah_mcm loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::NpcEval_var on script dom_pah has an invalid type pahnpceval loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::PAH_var on script dom_pah has an invalid type pahcore loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] warning: Variable ::PAHPRS_var on script dom_pah has an invalid type pahpunishmentrapescript loaded from save. This variable will be skipped.
+[12/06/2026 - 04:59:47PM] VM is thawing...
+[12/06/2026 - 04:59:47PM] error: Native static function TriggerWheelMenu could find no matching static function on linked type SkyrimNetApi. Function will not be bound.
+[12/06/2026 - 04:59:47PM] SEXLAB - loaded: Version 16601 / 16601
+[12/06/2026 - 04:59:47PM] [Zad-NG]: Devious Devices Contraptions is now creating sex animations.
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_CPill_Behind1): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_CPill_BehindA): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Billyy_PilloryFuck1): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Babo_ZazPillory01): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_NibblesPillory): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Leito_Pillory_Doggy): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsychePillory): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_CXCross_Face): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Billyy_XCrossFuck): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Billyy_XCrossFuck2): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Billyy_XCrossReverseAnal): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsycheRestrictRape3): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPDown_HangBJ): get
+[12/06/2026 - 04:59:47PM] SexLab MCM Loaded CurrentVerison: 16601 / 16601
+[12/06/2026 - 04:59:47PM] Error: Cannot call OnGameReload() on a None object, aborting function call
+stack:
+	[alias playerAlias on quest Precision_MCM_Quest (FE05E800)].SKI_PlayerLoadGameAlias.OnPlayerLoadGame() - "SKI_PlayerLoadGameAlias.psc" Line 6
+[12/06/2026 - 04:59:47PM] [Injury_Engine_Main] Setup: 
+[12/06/2026 - 04:59:47PM] Error: Cannot call OnGameReload() on a None object, aborting function call
+stack:
+	[alias playerAlias on quest OSexIntegrationMainQuest (FE056801)].SKI_PlayerLoadGameAlias.OnPlayerLoadGame() - "SKI_PlayerLoadGameAlias.psc" Line 6
+[12/06/2026 - 04:59:47PM] [SkyrimNet_DOM_Main.Setup] starting setup
+[12/06/2026 - 04:59:47PM] 
+[12/06/2026 - 04:59:47PM] =====Wet and Cold is refreshing itself and searching for addons. Any errors below are harmless.=====
+[12/06/2026 - 04:59:47PM] 
+[12/06/2026 - 04:59:47PM] Error: Cannot call OnGameReload() on a None object, aborting function call
+stack:
+	[alias playerAlias on quest TrueHUD_MCM_Quest (FE043800)].SKI_PlayerLoadGameAlias.OnPlayerLoadGame() - "SKI_PlayerLoadGameAlias.psc" Line 6
+[12/06/2026 - 04:59:47PM] SLAL: SLAL: OnLoad
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Stamina Drain] Registered. Event #22
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Stamina Drain] Loaded: 50%
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Catsuit Wearing] Registered. Event #10
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Mounted] Registered. Event #20
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Mounted] Loaded: 100%
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Trip and Fall] Registered. Event #26
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Trip and Fall] Loaded: 20%
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Plug Moan] Registered. Event #4
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Mana Drain] Registered. Event #13
+[12/06/2026 - 04:59:47PM] [Zad-NG]: [Mana Drain] Loaded: 50%
+[12/06/2026 - 04:59:47PM] Error: Cannot call Setup() on a None object, aborting function call
+stack:
+	[alias PlayerRef on quest skyrimnet_sexlab_udng_handler (FE052800)].SkyrimNet_SexLab_Handler_UDNG_PR.OnPlayerLoadGame() - "SkyrimNet_SexLab_Handler_UDNG_PR.psc" Line 20
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPDown_HangFF): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPDown_HangFacial): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPHorse_ForGrind): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPOH_Behind): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPOH_Holding): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPStrap_BentOver): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_GallPStrap_Standing): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_TiltWMiss): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_TiltWSide): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_TiltWFist): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_TiltWFF): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_B_TiltWFF2): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_Billyy_StockadeFuckMachine): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsycheWoodenHorse): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_NibblesBondagePost): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_NibblesBondagePostTOY): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsycheRestrictRape8): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsycheFingerFucking): get
+[12/06/2026 - 04:59:47PM] SEXLAB - GetSetAnimation(DDC_PsycheRestrictRape): get
+[12/06/2026 - 04:59:47PM] [SkyrimNet_DOM_Main.Setup] DOM01:[dom_slavermanager <DOM01 (16000D61)>]
+[12/06/2026 - 04:59:48PM] Error: File "BBLS_SKSE64_Patch.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[OSexIntegrationMainQuest (FE056801)].OSexIntegrationMain.OnLoadGame() - "OSexIntegrationMain.psc" Line 2130
+	[alias playerAlias on quest OSexIntegrationMainQuest (FE056801)].OStimPlayerAliasScript.OnPlayerLoadGame() - "qnmwfjdrjtehptpnntmmpbrogs" Line 10
+[12/06/2026 - 04:59:48PM] Error: File "CS_Vayne.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[OSexIntegrationMainQuest (FE056801)].OSexIntegrationMain.OnLoadGame() - "OSexIntegrationMain.psc" Line 2131
+	[alias playerAlias on quest OSexIntegrationMainQuest (FE056801)].OStimPlayerAliasScript.OnPlayerLoadGame() - "qnmwfjdrjtehptpnntmmpbrogs" Line 10
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Drip] Registered. Event #0
+[12/06/2026 - 04:59:48PM] zbfExternal: Compatibility checking
+[12/06/2026 - 04:59:48PM] zbfExternal: -------------------------------------------------------
+[12/06/2026 - 04:59:48PM] zbfExternal:                    SexLab version: 16601
+[12/06/2026 - 04:59:48PM] zbfExternal:                 SlaveTats version: 1.0.0
+[12/06/2026 - 04:59:48PM] zbfExternal:                  RaceMenu version: 7
+[12/06/2026 - 04:59:48PM] zbfExternal: Non SexLab Animation Pack version: 0
+[12/06/2026 - 04:59:48PM] zbfExternal: -------------------------------------------------------
+[12/06/2026 - 04:59:48PM] zbfExternal:                    SexLab support: TRUE
+[12/06/2026 - 04:59:48PM] zbfExternal:                   Overlay support: TRUE
+[12/06/2026 - 04:59:48PM] zbfExternal:      Non SexLab Animation support: False
+[12/06/2026 - 04:59:48PM] zbfExternal: -------------------------------------------------------
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Blindfold Trip] Registered. Event #9
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Blindfold Trip] Loaded: 10%
+[12/06/2026 - 04:59:48PM] error: Native static function GetNodeTransformScaleMode does not match existing signature on linked type NiOverride. Function will not be bound.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Drip] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Belted Empty] Registered. Event #7
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Belted Empty] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Nipple Piercings] Registered. Event #3
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Nipple Piercings] Loaded: 55%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Belt Chafing] Registered. Event #23
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Belt Chafing] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Bump Pumps] Registered. Event #1
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Bump Pumps] Loaded: 17%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Chaos Plugs] Registered. Event #5
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Chaos Plugs] Loaded: 25%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Restraints Under Outfit] Registered. Event #6
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Restraints Under Outfit] Loaded: 7%
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): Not running VR, disabling VR Integrations
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Wet Padding] Registered. Event #16
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Wet Padding] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Bra Chafing] Registered. Event #18
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Bra Chafing] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [VRTE_DDZaZ] state decorators: gag=TRUE blind=TRUE arms=TRUE legs=TRUE all=TRUE deaf=TRUE
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): MinAI Bridge: MinAI.esp not detected - SkyrimNet will handle MinAI-style events exclusively
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): MinAI Bridge: Registered for MinAI-style mod events
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): MinAI Bridge initialized
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): Native hotkeys enabled on load
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): Library initialized
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Plug Moan] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [SkyrimNet] (Info): SkyrimNet version 1 ready.
+[12/06/2026 - 04:59:48PM] Error: File "Wyrmstooth.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 521
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "Frostfall.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 529
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "Campfire.esm" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 539
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "iNeed.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 546
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "getSnowy.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 551
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "Immersive Citizens - AI Overhaul.esp" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 562
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "EFFCore.esm" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 575
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: File "BSHeartland.esm" does not exist or is not currently loaded.
+stack:
+	<unknown self>.Game.GetFormFromFile() - "<native>" Line ?
+	[_WetQuest (2A000D63)]._wetquestscript.Maintenance() - "_WetQuestScript.psc" Line 582
+	[alias Player on quest _WetQuest (2A000D63)]._wetplayeralias.OnPlayerLoadGame() - "_WetPlayerAlias.psc" Line 6
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Posture Collar] Registered. Event #21
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Posture Collar] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Periodic Shocks] Registered. Event #24
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Periodic Shocks] Loaded: 25%
+[12/06/2026 - 04:59:48PM] Error: Cannot cast from None to String[]
+stack:
+	[sla_Main (11042D62)].slamainscr.OnPlayerLoadGame() - "slaMainScr.psc" Line 509
+	[alias PlayerRef on quest sla_Internal (11083137)].slaPlayerAliasScr.OnPlayerLoadGame() - "slaPlayerAliasScr.psc" Line 8
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Restrictive Collar] Registered. Event #15
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Restrictive Collar] Loaded: 15%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Health Drain] Registered. Event #2
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Health Drain] Loaded: 50%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: DDX Events registered
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Blindfold Mystery] Registered. Event #11
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Blindfold Mystery] Loaded: 1%
+[12/06/2026 - 04:59:48PM] [VRTE_DDZaZ] release decorators: gag=TRUE blind=TRUE arms=TRUE legs=TRUE all=TRUE deaf=TRUE
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Tight Corset] Registered. Event #8
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Tight Corset] Loaded: 15%
+[12/06/2026 - 04:59:48PM] error: Native static function GetInventoryObjectPropertyType could find no matching static function on linked type zadNativeFunctions. Function will not be bound.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Vibration] Registered. Event #12
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Vibration] Loaded: 25%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Harness] Registered. Event #17
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Harness] Loaded: 10%
+[12/06/2026 - 04:59:48PM] [VRTE_DDZaZ] aftermath decorators: own=TRUE visible=TRUE
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Horny] Registered. Event #25
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Horny] Loaded: 5%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Catsuit Wearing] Loaded: 15%
+[12/06/2026 - 04:59:48PM] [VRTEDD] controller registered: orgasm, edged, equip + arousal poll
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Tight Gloves] Registered. Event #14
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Tight Gloves] Loaded: 15%
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Struggle] Registered. Event #19
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [Struggle] Loaded: 25%
+[12/06/2026 - 04:59:48PM] FISHING: Checking for updates.
+[12/06/2026 - 04:59:48PM] [VRTE_DDZaZ] worn-device decorators: own=TRUE visible=TRUE
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Maintenance routine called
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Starting update chain.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Devious Devices is now creating animations.
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDBeltedSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDArmbinderSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDYokeSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDElbowbinderSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDBBYokeSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDFrontCuffsSolo): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DDElbowTieSolo): get
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Devious Devices is now creating bound animations.
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_B_PS_DT): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_BPPetSuitBJ): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_B_PS_Doggy): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_B_PS_Miss): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_BPPetSuit): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_BPPetSuitRCG): get
+[12/06/2026 - 04:59:48PM] SEXLAB - GetSetAnimation(DD_B_PS_DoggyA): get
+[12/06/2026 - 04:59:48PM] [Zad-NG]: EnableEventProcessing()
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Rehooking Mod Events
+[12/06/2026 - 04:59:48PM] Cannot open store for class "fnis", missing file?
+[12/06/2026 - 04:59:48PM] Error: Static function VersionCompare not found on object fnis. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.CheckRequirements() - "XPMSEWeaponQuest.psc" Line 276
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 54
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp51"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.CheckRequirements() - "XPMSEWeaponQuest.psc" Line 276
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 54
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] [SkyrimNet_DOM_Events.Register_Events] main.d_core: [dom_core <DOM01 (16000D61)>] main.d_api:[dom_api <DOM01 (16000D61)>] main.d_sexlab:[dom_sexlab <DOM02Topic (160ED87C)>]
+[12/06/2026 - 04:59:48PM] [SkyrimNet_DOM_Events.Register_Events] ext/ext1/ext3 enabled via d_api
+[12/06/2026 - 04:59:48PM] Cannot open store for class "fnis_aa", missing file?
+[12/06/2026 - 04:59:48PM] Error: Static function GetAAmodID not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 187
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 187
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _1hmeqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 190
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 190
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 190
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 190
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _2hmeqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 192
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 192
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 192
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 192
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _2hweqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 194
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 194
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 194
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 194
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _axeeqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 196
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 196
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 196
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 196
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _bowatk not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 198
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 198
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 198
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 198
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _boweqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 200
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 200
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 200
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 200
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _bowidle not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 202
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 202
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 202
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 202
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _maceqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 204
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 204
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 204
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 204
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _dageqp not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 206
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 206
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 206
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 206
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _magatk not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 208
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 208
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 208
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 208
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _magcastmt not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 210
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 210
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 210
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 210
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _magcon not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 212
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 212
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 212
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 212
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _magidle not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 214
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 214
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 214
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 214
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _magmt not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 216
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 216
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 216
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 216
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _sprint not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 218
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 218
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 218
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 218
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function _shout not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 220
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp35"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 220
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] Error: Static function GetGroupBaseValue not found on object fnis_aa. Aborting call and returning None
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 220
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] warning: Assigning None to a non-object variable named "::temp37"
+stack:
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.InitializeData() - "XPMSEWeaponQuest.psc" Line 220
+	[XPMSEWeaponQuest (1C000D62)].XPMSEWeaponQuest.Initialize() - "XPMSEWeaponQuest.psc" Line 56
+	[alias XPMSEWeaponPlayer on quest XPMSEWeaponQuest (1C000D62)].XPMSEWeaponPlayerScript.OnPlayerLoadGame() - "XPMSEWeaponPlayerScript.psc" Line 6
+[12/06/2026 - 04:59:48PM] InitWidgetLoader()
+[12/06/2026 - 04:59:48PM] DOM_Core: ==================================================================================
+[12/06/2026 - 04:59:48PM] DOM_Core: ==                                                                              ==
+[12/06/2026 - 04:59:48PM] DOM_Core: ==                             Diary of Mine 8.5.5                              ==
+[12/06/2026 - 04:59:48PM] DOM_Core: ==                           a PAHE extension by TAK                            ==
+[12/06/2026 - 04:59:48PM] DOM_Core: ==                                                                              ==
+[12/06/2026 - 04:59:48PM] DOM_Core: ==================================================================================
+[12/06/2026 - 04:59:48PM] DOM_Core: Plugin version is: 8.050500
+[12/06/2026 - 04:59:48PM] DOM_SendEvt: =============================================================================
+[12/06/2026 - 04:59:48PM] DOM_SendEvt: ==                            DOM: Send Events                             ==
+[12/06/2026 - 04:59:48PM] DOM_SendEvt: =============================================================================
+[12/06/2026 - 04:59:48PM] DOM_Generator: =============================================================================
+[12/06/2026 - 04:59:48PM] DOM_Generator: ==                             DOM: Generator                              ==
+[12/06/2026 - 04:59:48PM] DOM_Generator: =============================================================================
+[12/06/2026 - 04:59:48PM] [Zad-NG]: ZadNpc::DoRegister(1.415827)
+[12/06/2026 - 04:59:48PM] [Zad-NG]: RepopulateNpcs(): In menu mode, aborting.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: ==========Begin Compatibility Checks==========
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Please note that Errors related to missing files should be ignored.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [ Dependency Checks ]
+[12/06/2026 - 04:59:48PM] [Zad-NG]: DDi version [14.000000]: Ok
+[12/06/2026 - 04:59:48PM] [Zad-NG]: assets version [3.000000]: Ok
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Aroused version [30100004.000000]: Ok
+[12/06/2026 - 04:59:48PM] [Zad-NG]: SexLab version [16601.000000]: Ok
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [ Third Party Mod Compatibility Checks ]
+[12/06/2026 - 04:59:48PM] [Zad-NG]: [ Sanity Checks ]
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Verifying that installation is untainted by an unsupported upgrade: Ok
+[12/06/2026 - 04:59:48PM] [Zad-NG]: ==========End Compatibility Checks==========
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Events arrays already initialized - skipping.
+[12/06/2026 - 04:59:48PM] [Zad-NG]: zadEventSlots::Maintenance()
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Config Interval:1.500000. Total number of events: 0. Next staggered update in 1.500000
+[12/06/2026 - 04:59:48PM] [Zad-NG]: Monitoring Camera state.
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:2 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:3 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:4 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:5 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:6 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:7 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:8 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:9 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:10 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:11 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:12 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:13 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:14 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:15 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:16 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:17 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:18 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:19 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:20 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:21 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:22 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:23 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:24 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:25 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:26 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:27 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:28 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:29 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:30 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:31 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:32 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:33 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:34 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:35 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:36 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:37 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:38 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:39 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:40 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:41 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:42 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:43 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:44 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:45 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:46 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:47 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:48 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:49 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:50 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:51 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:52 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:53 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:54 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:55 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:56 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:57 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:58 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:59 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:60 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:61 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:62 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:63 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:64 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:65 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:66 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:67 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:68 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:69 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:70 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:71 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:72 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:73 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:74 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:75 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:76 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:77 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:78 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:79 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:80 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:81 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:82 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:83 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:84 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:85 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:86 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:87 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:88 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:89 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:90 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:91 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:92 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:93 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:94 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:95 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:96 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:97 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:98 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:99 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:100 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:101 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:102 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:103 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:104 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:105 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:106 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:107 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:108 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:109 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:110 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:111 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:112 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:113 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:114 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:115 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:116 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:117 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:118 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:119 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:120 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:121 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:122 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:123 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:124 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:125 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:126 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- skip alias index:127 no actor
+[12/06/2026 - 04:59:49PM] [skyrimnet_dom_api.GetThreads] --- scanned:128 threads:0 skipped_no_actor:126 skipped_not_masturbating:2 skipped_busy:0
+[12/06/2026 - 04:59:49PM] [Injury_Engine_Main] ApplyPluginConfig: [v] injury ranges minor 9 major 75 severe 90
+[12/06/2026 - 04:59:49PM] [Injury_Engine_Main] ApplyPluginConfig: require_whip:False give_gear:TRUE few_strikes:3 torture_max_seconds:180.000000 hours_per_point:1.000000 give_healing_hands:TRUE regen_rate:10.000000 narration:TRUE modes injury/heal/death/torture:0/0/0/0 torture begin/end:0/0 break:3.000000 gap:6.000000 reply_timeout:15.000000 max_distance:15.000000 event_ttl:30.000000 sexual_parts:TRUE soil:100.000000 overlay:TRUE verbose:TRUE
+[12/06/2026 - 04:59:49PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:49PM] DOM_Generator: | HEXACO facet     | trait            | 1st prism        | 2nd prism        |
+[12/06/2026 - 04:59:49PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:49PM] DOM_Generator: | *       humility |         +honesty |      +wilfulness |    +submissivity | The Humility scale assesses a tendency to restrain one's ego and to accept limits on one's own status and entitlement. Low scorers are inclined to assert superiority, resist constraint, and place their own importance above shared rules, whereas high scorers regulate their pride, accept common standards, and are willing to lower themselves rather than seek special advantage.
+[12/06/2026 - 04:59:49PM] [Injury_Engine_Main] GiveGear: player already has 1 whip(s); not giving another
+[12/06/2026 - 04:59:49PM] DOM_Generator: | _          mercy |         +honesty |       -toughness |       +smartness | The Mercy scale assesses a tendency to respond to others' suffering with leniency and understanding rather than harshness. Low scorers are relatively unmoved by others' distress and may favor strict or punitive responses, whereas high scorers consider others' perspectives and are inclined to spare, forgive, or mitigate harm when possible.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |  greed avoidance |         +honesty |      -sensuality |        +boldness | The Greed Avoidance scale assesses a tendency to be uninterested in possessing lavish wealth, luxury goods, and signs of high social status. Low scorers want to enjoy and to display wealth and privilege, whereas high scorers are not especially motivated by monetary or social-status considerations.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |          modesty |         +honesty |    +submissivity |      -sensuality | The Modesty scale assesses a tendency to be modest and unassuming. Low scorers consider themselves as superior and as entitled to privileges that others do not have, whereas high scorers view themselves as ordinary people without any claim to special treatment.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |        sincerity |         +honesty |        +boldness |       -toughness | The Sincerity scale assesses a tendency to be genuine in interpersonal relations. Low scorers will flatter others or pretend to like them in order to obtain favors, whereas high scorers are unwilling to manipulate others.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |         fairness |         +honesty |       -smartness |      +wilfulness | The Fairness scale assesses a tendency to avoid fraud and corruption. Low scorers are willing to gain by cheating or stealing, whereas high scorers are unwilling to take advantage of other individuals or of society at large.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |            Panic |    +emotionality |      -wilfulness |       +smartness | The Panic scale assesses a tendency to react strongly and immediately to sudden stress or pressure. Low scorers remain composed and able to think clearly in tense situations, whereas high scorers become quickly overwhelmed and may experience confusion or loss of control when confronted with acute demands.
+[12/06/2026 - 04:59:49PM] DOM_Generator: | *    fearfulness |    +emotionality |       -toughness |        -boldness | The Fearfulness scale assesses a tendency to experience fear. Low scorers feel little fear of injury and are relatively tough, brave, and insensitive to physical pain, whereas high scorers are strongly inclined to avoid physical harm.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |   sentimentality |    +emotionality |      +sensuality |       -toughness | The Sentimentality scale assesses a tendency to feel strong emotional bonds with others. Low scorers feel little emotion when saying good-bye or in reaction to the concerns of others, whereas high scorers feel strong emotional attachments and an empathic sensitivity to the feelings of others.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |       reactivity |    +emotionality |    +submissivity |      +sensuality | The Reactivity scale assesses a tendency to respond quickly and intensely to immediate emotional stimuli. Low scorers are relatively reserved and less affected by momentary changes in their surroundings, whereas high scorers are easily influenced by events and tend to experience rapid shifts in mood, including excitement, enjoyment, or distress.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |       dependence |    +emotionality |        -boldness |      -wilfulness | The Dependence scale assesses one's need for emotional support from others. Low scorers feel self-assured and able to deal with problems without any help or advice, whereas high scorers want to share their difficulties with those who will provide encouragement and comfort.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |          anxiety |    +emotionality |       +smartness |    +submissivity | The Anxiety scale assesses a tendency to worry in a variety of contexts. Low scorers feel little stress in response to difficulties, whereas high scorers tend to become preoccupied even by relatively minor problems.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |       liveliness |    +extraversion |      -wilfulness |      +sensuality | The Liveliness scale assesses one's typical enthusiasm and energy. Low scorers tend not to feel especially cheerful or dynamic, whereas high scorers usually experience a sense of optimism and high spirits.
+[12/06/2026 - 04:59:49PM] DOM_Generator: | #    self-esteem |    +extraversion |       +toughness |    -submissivity | The Social Self-Esteem scale assesses a tendency to have positive self-regard, particularly in social contexts. Low scorers tend to have a sense of personal worthlessness and to see themselves as unpopular, whereas high scorers are generally satisfied with themselves and consider themselves to have likable qualities.
+[12/06/2026 - 04:59:49PM] [SkyrimNet_DOM_Events.Register_Gestures] Registered
+[12/06/2026 - 04:59:49PM] DOM_Generator: | -      composure |    +extraversion |      -sensuality |        +boldness | The Composure scale assesses a tendency to regulate one's behavior and maintain a controlled social image. Low scorers are prone to act impulsively or reveal too much of themselves in social situations, whereas high scorers are able to restrain their impulses and present themselves in a deliberate and composed manner.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |      sociability |    +extraversion |    +submissivity |       -toughness | The Sociability scale assesses a tendency to enjoy conversation, social interaction, and parties. Low scorers generally prefer solitary activities and do not seek out conversation, whereas high scorers enjoy talking, visiting, and celebrating with others.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |  social boldness |    +extraversion |        +boldness |       +smartness | The Social Boldness scale assesses one's comfort or confidence within a variety of social situations. Low scorers feel shy or awkward in positions of leadership or when speaking in public, whereas high scorers are willing to approach strangers and are willing to speak up within group settings.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |        ingenuity |    +extraversion |       -smartness |      -wilfulness | The Ingenuity scale assesses a tendency to express oneself freely and impulsively under social or emotional stimulation. Low scorers remain measured and thoughtful even when excited or engaged, whereas high scorers are prone to talk excessively, act without restraint, or say inappropriate or poorly considered things when stimulated.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |       gentleness |   +agreeableness |      -wilfulness |    +submissivity | The Gentleness scale assesses a tendency to be mild and lenient in dealings with other people. Low scorers tend to be critical in their evaluations of others, whereas high scorers are reluctant to judge others harshly.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |         patience |   +agreeableness |       +toughness |      +wilfulness | The Patience scale assesses a tendency to remain calm rather than to become angry. Low scorers tend to lose their tempers quickly, whereas high scorers have a high threshold for feeling or expressing anger.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |      flexibility |   +agreeableness |      +sensuality |       -smartness | The Flexibility scale assesses one's willingness to compromise and cooperate with others. Low scorers are seen as stubborn and are willing to argue, whereas high scorers avoid arguments and accommodate others' suggestions, even when these may be unreasonable.
+[12/06/2026 - 04:59:49PM] DOM_Generator: | *    forgiveness |   +agreeableness |    +submissivity |       -toughness | The Forgiveness scale assesses one's willingness to feel trust and liking toward those who may have caused one harm. Low scorers tend to hold a grudge against those who have offended them, whereas high scorers are usually ready to trust others again and to re-establish friendly relations after having been treated badly.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |          empathy |   +agreeableness |        +boldness |      +sensuality | The Empathy scale assesses a tendency to experience concern for others and to respond emotionally to their well-being, particularly in situations involving harm or unfairness. Low scorers are relatively unaffected by others' difficulties and may show little reaction to injustice, whereas high scorers are strongly attuned to others' feelings and are inclined to react with concern, support, or protective behavior, especially toward those close to them.
+[12/06/2026 - 04:59:49PM] [SkyrimNet_DOM_Events.Register_PunishDecision] Registered
+[12/06/2026 - 04:59:49PM] DOM_Generator: | _    contentment |   +agreeableness |       -smartness |        -boldness | The Contentment scale assesses a tendency to remain satisfied and untroubled in the face of personal inconvenience or unfairness. Low scorers are easily irritated by setbacks or perceived injustice toward themselves, whereas high scorers are generally accepting of circumstances and are not readily disturbed by difficulties or unfavorable treatment.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |      dutifulness | +conscientiousne |      -wilfulness |       -smartness | The Dutifulness scale assesses a tendency to comply with duties and follow instructions without question. Low scorers are inclined to resist direction or seek personal advantage, whereas high scorers carry out tasks faithfully even in the absence of reward or discussion.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |        diligence | +conscientiousne |       +toughness |    -submissivity | The Diligence scale assesses a tendency to work hard. Low scorers have little self-discipline and are not strongly motivated to achieve, whereas high scorers have a strong work ethic and are willing to exert themselves.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |             ease | +conscientiousne |      +sensuality |        -boldness | The Ease scale assesses a tendency to settle into and take pleasure in calm, orderly, and comfortable conditions. Low scorers remain tense or indifferent even in pleasant surroundings, whereas high scorers readily relax and derive satisfaction from environments that are quiet, structured, and physically agreeable.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |    perfectionism | +conscientiousne |    +submissivity |      +wilfulness | The Perfectionism scale assesses a tendency to be thorough and concerned with details. Low scorers tolerate some errors in their work and tend to neglect details, whereas high scorers check carefully for mistakes and potential improvements.
+[12/06/2026 - 04:59:49PM] DOM_Generator: | *       prudence | +conscientiousne |        -boldness |       -toughness | The Prudence scale assesses a tendency to deliberate carefully and to inhibit impulses. Low scorers act on impulse and tend not to consider consequences, whereas high scorers consider their options carefully and tend to be cautious and self-controlled.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |     organization | +conscientiousne |       -smartness |      +sensuality | The Organization scale assesses a tendency to seek order, particularly in one's physical surroundings. Low scorers tend to be sloppy and haphazard, whereas high scorers keep things tidy and prefer a structured approach to tasks.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |     independance |        +openness |      +wilfulness |       +toughness | The Independence scale assesses a tendency to question authority and to form one's own views rather than accepting established claims. Low scorers tend to rely on authoritative sources or accepted â€œfactsâ€ without challenge, whereas high scorers are willing to examine, discuss, and contest such claims based on their own judgment and experience.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |  inquisitiveness |        +openness |       +toughness |      +wilfulness | The Inquisitiveness scale assesses a tendency to seek information about, and experience with, the natural and human world. Low scorers have little curiosity about the natural or social sciences, whereas high scorers read widely and are interested in travel.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |     appreciation |        +openness |      +sensuality |        +boldness | The Aesthetic Appreciation scale assesses one's enjoyment of beauty in art and in nature. Low scorers tend not to become absorbed in works of art or in natural wonders, whereas high scorers have a strong appreciation of various art forms and of natural wonders.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |      discernment |        +openness |    -submissivity |       +smartness | The Discernment scale assesses a tendency to evaluate new ideas and influences carefully rather than accepting them at face value. Low scorers may accept suggestions or information without much reflection and can be easily influenced, whereas high scorers think independently, question what they are told, and form judgments based on their own reasoning.
+[12/06/2026 - 04:59:49PM] DOM_Generator: |       creativity |        +openness |        +boldness |      +sensuality | The Creativity scale assesses one's preference for innovation and experiment. Low scorers have little inclination for original thought, whereas high scorers actively seek new solutions to problems and express themselves in art.
+[12/06/2026 - 04:59:49PM] DOM_Generator: | -    originality |        +openness |       +smartness |    -submissivity | The Originality scale assesses a tendency to accept the unusual. Low scorers avoid eccentric or nonconforming persons, whereas high scorers are receptive to ideas that might seem strange or radical.
+[12/06/2026 - 04:59:49PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:49PM] DOM_Generator: | Extra facet      | trait            | 1st prism        | 2nd prism        |
+[12/06/2026 - 04:59:49PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:49PM] DOM_Generator: |          Vaginal |         +honesty |      +sensuality |   +agreeableness | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: | #     Intimidate |    +emotionality |       +toughness |         -honesty | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: |             Anal |    +extraversion |    +submissivity |        -openness | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: |             Oral |   +agreeableness |      +sensuality | +conscientiousne | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: | #     Controller | +conscientiousne |    -submissivity |         -honesty | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: | #      pretender |        +openness |       +smartness |         -honesty | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: +------------------+------------------+------------------+------------------+
+[12/06/2026 - 04:59:49PM] [SkyrimNet_DOM_Events.SeedCaptureNarrated] seeded existing aliases n=2
+[12/06/2026 - 04:59:49PM] DOM_Generator: |           Orgasm |      +sensuality |        +boldness |    +submissivity | 
+[12/06/2026 - 04:59:49PM] DOM_Generator: |           Combat |        +boldness |      +wilfulness |       +smartness | 
+[12/06/2026 - 04:59:50PM] DOM_Generator: |        addiction |      -wilfulness | -conscientiousne |       -toughness | 
+[12/06/2026 - 04:59:50PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:50PM] DOM_Generator: | Inverse facet    | trait            | 1st prism        | 2nd prism        |
+[12/06/2026 - 04:59:50PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:50PM] [SkyrimNet_DOM_Events.Register_Events] capture alias scan every 2s
+[12/06/2026 - 04:59:50PM] DOM_Generator: | #  insensitivity |         -honesty |       +toughness |       -smartness | The Mercy scale assesses a tendency to respond to others' suffering with leniency and understanding rather than harshness. Low scorers are relatively unmoved by others' distress and may favor strict or punitive responses, whereas high scorers consider others' perspectives and are inclined to spare, forgive, or mitigate harm when possible.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |            greed |         -honesty |      +sensuality |        -boldness | The Greed Avoidance scale assesses a tendency to be uninterested in possessing lavish wealth, luxury goods, and signs of high social status. Low scorers want to enjoy and to display wealth and privilege, whereas high scorers are not especially motivated by monetary or social-status considerations.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |      criminality |         -honesty |       +smartness |      -wilfulness | The Fairness scale assesses a tendency to avoid fraud and corruption. Low scorers are willing to gain by cheating or stealing, whereas high scorers are unwilling to take advantage of other individuals or of society at large.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |          bravery |    -emotionality |       +toughness |        +boldness | The Fearfulness scale assesses a tendency to experience fear. Low scorers feel little fear of injury and are relatively tough, brave, and insensitive to physical pain, whereas high scorers are strongly inclined to avoid physical harm.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |             cool |    -emotionality |       -smartness |    -submissivity | The Anxiety scale assesses a tendency to worry in a variety of contexts. Low scorers feel little stress in response to difficulties, whereas high scorers tend to become preoccupied even by relatively minor problems.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |       humbleness |    -extraversion |       -toughness |    +submissivity | The Social Self-Esteem scale assesses a tendency to have positive self-regard, particularly in social contexts. Low scorers tend to have a sense of personal worthlessness and to see themselves as unpopular, whereas high scorers are generally satisfied with themselves and consider themselves to have likable qualities.
+[12/06/2026 - 04:59:50PM] DOM_Generator: | *        naivety |    -extraversion |      +sensuality |        -boldness | The Composure scale assesses a tendency to regulate one's behavior and maintain a controlled social image. Low scorers are prone to act impulsively or reveal too much of themselves in social situations, whereas high scorers are able to restrain their impulses and present themselves in a deliberate and composed manner.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |       impatience |   -agreeableness |       -toughness |      -wilfulness | The Patience scale assesses a tendency to remain calm rather than to become angry. Low scorers tend to lose their tempers quickly, whereas high scorers have a high threshold for feeling or expressing anger.
+[12/06/2026 - 04:59:50PM] DOM_Generator: | #     resentment |   -agreeableness |       +smartness |        +boldness | The Contentment scale assesses a tendency to remain satisfied and untroubled in the face of personal inconvenience or unfairness. Low scorers are easily irritated by setbacks or perceived injustice toward themselves, whereas high scorers are generally accepting of circumstances and are not readily disturbed by difficulties or unfavorable treatment.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |         defiance | -conscientiousne |      +wilfulness |       +smartness | The Dutifulness scale assesses a tendency to comply with duties and follow instructions without question. Low scorers are inclined to resist direction or seek personal advantage, whereas high scorers carry out tasks faithfully even in the absence of reward or discussion.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |     recklessness | -conscientiousne |        +boldness |       +toughness | The Prudence scale assesses a tendency to deliberate carefully and to inhibit impulses. Low scorers act on impulse and tend not to consider consequences, whereas high scorers consider their options carefully and tend to be cautious and self-controlled.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |        authority |        -openness |      -wilfulness |       -toughness | The Independence scale assesses a tendency to question authority and to form one's own views rather than accepting established claims. Low scorers tend to rely on authoritative sources or accepted â€œfactsâ€ without challenge, whereas high scorers are willing to examine, discuss, and contest such claims based on their own judgment and experience.
+[12/06/2026 - 04:59:50PM] DOM_Generator: |     manipulation |        -openness |    +submissivity |       -smartness | The Discernment scale assesses a tendency to evaluate new ideas and influences carefully rather than accepting them at face value. Low scorers may accept suggestions or information without much reflection and can be easily influenced, whereas high scorers think independently, question what they are told, and form judgments based on their own reasoning.
+[12/06/2026 - 04:59:50PM] DOM_Generator: | *     discipline |        -openness |       -smartness |    +submissivity | The Originality scale assesses a tendency to accept the unusual. Low scorers avoid eccentric or nonconforming persons, whereas high scorers are receptive to ideas that might seem strange or radical.
+[12/06/2026 - 04:59:50PM] DOM_Generator: +==================+==================+==================+==================+
+[12/06/2026 - 04:59:50PM] DOM_Core: SetJSONPunishmentTypes: Found 8 entries in array of size 8
+[12/06/2026 - 04:59:50PM] DOM_Core: SetJSONPraisingTypes: Found 11 entries in array of size 11
+[12/06/2026 - 04:59:50PM] DOM_Core: SetJSONPunishmentReasons: Found 41 entries in array of size 41
+[12/06/2026 - 04:59:50PM] DOM_Core: SetJSONPraisingReasons: Found 61 entries in array of size 61
+[12/06/2026 - 04:59:50PM] [SkyrimNet_DOM_Menu.WheelSetup] view=10 vk=220 dx=43 shift=TRUE
+[12/06/2026 - 04:59:50PM] DOM_Core: SetJSONKinkReasons: Found 128 entries in array of size 128
+[12/06/2026 - 04:59:50PM] XPMSE MainQuest Initialization successful.
+[12/06/2026 - 04:59:50PM] DOM_PAH: ===================================================================================
+[12/06/2026 - 04:59:50PM] DOM_PAH: ==              DOM: PAH not found! Slave transfer is not possible               ==
+[12/06/2026 - 04:59:50PM] [SkyrimNet_DOM_Events.ApplyExt2Events] ext2 off
+[12/06/2026 - 04:59:50PM] DOM_PAH: ===================================================================================
+[12/06/2026 - 04:59:50PM] DOM_API: =================================================================================
+[12/06/2026 - 04:59:50PM] DOM_API: ==                             DOM: API for addons                             ==
+[12/06/2026 - 04:59:50PM] DOM_API: =================================================================================
+[12/06/2026 - 04:59:50PM] DOM_Dialogue: ============================================================================
+[12/06/2026 - 04:59:50PM] DOM_Dialogue: ==                            DOM: Dialogue                               ==
+[12/06/2026 - 04:59:50PM] DOM_Dialogue: ============================================================================
+[12/06/2026 - 04:59:50PM] DOM_Equip: ===============================================================================
+[12/06/2026 - 04:59:50PM] DOM_Equip: ==                         DOM: Equipment interface                          ==
+[12/06/2026 - 04:59:50PM] DOM_Equip: ===============================================================================
+[12/06/2026 - 04:59:50PM] [SkyrimNet_DOM_Main.ApplyPluginConfig] ext2:False ring:20 TTL:100000 torture_choose_reason:TRUE heal_choose_reason:TRUE cuddle_comfort:TRUE poses:TRUE gestures:TRUE gesture_cooldown:20 gesture_debug:TRUE show_enjoyment:TRUE debug_mode:TRUE wheel:TRUE vk:220 shift:TRUE
+[12/06/2026 - 04:59:50PM] DOM_Zaz: =================================================================================
+[12/06/2026 - 04:59:50PM] DOM_Zaz: ==                             DOM: Zaz interface                              ==
+[12/06/2026 - 04:59:50PM] DOM_Zaz: =================================================================================
+[12/06/2026 - 04:59:51PM] DOM_Zaz:  Zaz found!
+[12/06/2026 - 04:59:51PM] DOM_ZAD: =================================================================================
+[12/06/2026 - 04:59:51PM] DOM_ZAD: ==                       DOM: Devious Devices interface                        ==
+[12/06/2026 - 04:59:51PM] DOM_ZAD: =================================================================================
+[12/06/2026 - 04:59:52PM] DOM_ZAD:  Devious Devices found!
+[12/06/2026 - 04:59:52PM] DOM_Sexlab: ==============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Sexlab: ==                          DOM: Sexlab interface                           ==
+[12/06/2026 - 04:59:52PM] DOM_Sexlab: ==============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Sexlab: Sexlab version is 16601 PP=False
+[12/06/2026 - 04:59:52PM] DOM_Sexlab: Sexlab found! has_sexlab=1.000000
+[12/06/2026 - 04:59:52PM] DOM_OStim: ===============================================================================
+[12/06/2026 - 04:59:52PM] DOM_OStim: ==                           DOM: Ostim interface                            ==
+[12/06/2026 - 04:59:52PM] DOM_OStim: ===============================================================================
+[12/06/2026 - 04:59:52PM] DOM_OStim:  Ostim found! has_ostim=1.000000
+[12/06/2026 - 04:59:52PM] DOM_Bathing: =============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Bathing: ==                         DOM: Bathing interface                          ==
+[12/06/2026 - 04:59:52PM] DOM_Bathing: =============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Bathing: BathingInSkyrim renewed Found!
+[12/06/2026 - 04:59:52PM] DOM_Bathing: KeepItClean Found!
+[12/06/2026 - 04:59:52PM] DOM_Bathing: WetFunction Found!
+[12/06/2026 - 04:59:52PM] DOM_Animator: ============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Animator: ==                             DOM: Animator                              ==
+[12/06/2026 - 04:59:52PM] DOM_Animator: ============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Animator: ClearAllWatchDog: cleaning all positions wdIsBusy=False wdIsBusyMoving=False
+[12/06/2026 - 04:59:52PM] DOM_Animator: ResetCurrentWdIndex: Found free array position: 0 / 128
+[12/06/2026 - 04:59:52PM] DOM_Animator: RestoreWatchDogArray: cleaning array wdIsBusy=False wdIsBusyMoving=False
+[12/06/2026 - 04:59:52PM] DOM_Animator: RestoreWatchDogArray: found free slot at 0 / 128 wdArmed=False
+[12/06/2026 - 04:59:52PM] DOM_Animator: ResetCurrentWdIndex: Found free array position: 0 / 128
+[12/06/2026 - 04:59:52PM] DOM_Animator: PopulateAnimationList: Found 129 entries in array of size 129
+[12/06/2026 - 04:59:52PM] DOM_Interactor: ============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Interactor: ==                            DOM: Interact                               ==
+[12/06/2026 - 04:59:52PM] DOM_Interactor: ============================================================================
+[12/06/2026 - 04:59:52PM] DOM_Core: ================================================================================
+[12/06/2026 - 04:59:52PM] DOM_Core: ==                                 DOM: Core                                  ==
+[12/06/2026 - 04:59:52PM] DOM_Core: ================================================================================
+[12/06/2026 - 04:59:52PM] DOM_Core: Initialize: Is SlaveTats installed? TRUE
+[12/06/2026 - 04:59:52PM] DOM_Core: InitMessageWidgets on side = Right/Top
+[12/06/2026 - 04:59:55PM] DOM_Core: ReadSaveFactions: number of entries=162 array length=162
+[12/06/2026 - 04:59:55PM] DOM_Core: Registering for leash events
+[12/06/2026 - 04:59:55PM] DOM_PlayerAlias: =========================================================================
+[12/06/2026 - 04:59:55PM] DOM_PlayerAlias: ==                          DOM: Player Alias                          ==
+[12/06/2026 - 04:59:55PM] DOM_PlayerAlias: =========================================================================
+[12/06/2026 - 04:59:55PM] DOM_PlayerAlias: InitializePlayer: Player is already initialized
+[12/06/2026 - 04:59:55PM] DOM_PlayerAlias: mood=fine chance=0.079333
+[12/06/2026 - 04:59:55PM] DOM_Diary: ===============================================================================
+[12/06/2026 - 04:59:55PM] DOM_Diary: ==                            DOM: Diary manager                             ==
+[12/06/2026 - 04:59:55PM] DOM_Diary: ===============================================================================
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: ========================================================================
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: ==                       DOM: Slaves manager 0                        ==
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: ========================================================================
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: CheckActorAliases checking DOM pointers array size=128
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: CheckActorAliases All DOM pointers are OK
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: UpdateActorArray refreshing actors busy=False
+[12/06/2026 - 04:59:55PM] DOM_SlaveManager: UpdateActorArray slaves refresh loop: size=128
+[12/06/2026 - 04:59:56PM] DOM_SlaveManager: UpdateActorArray Recovered actor index 0 name = Coralyn
+[12/06/2026 - 04:59:56PM] DOM_SlaveManager: UpdateActorArray Recovered actor index 1 name = Nia The Nerd
+[12/06/2026 - 04:59:56PM] DOM_Core: Number of slaves following the player: 6 [F] + 0 [M] main gender=1.000000
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: =======================================================================
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: ==                       DOM: Slavers manager                        ==
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: =======================================================================
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: CheckActorAliases checking DOM pointers array size=32
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: CheckActorAliases All DOM pointers are OK
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: UpdateActorArray refreshing actors busy=False
+[12/06/2026 - 04:59:56PM] DOM_SlaverManager: UpdateActorArray slavers refresh loop: size=32
+[12/06/2026 - 04:59:56PM] DOM_Keys: ================================================================================
+[12/06/2026 - 04:59:56PM] DOM_Keys: ==                         DOM: Keys and wheel menus                          ==
+[12/06/2026 - 04:59:56PM] DOM_Keys: ================================================================================
+[12/06/2026 - 04:59:56PM] DOM_Core: Leash Framework ESM Found!
+[12/06/2026 - 04:59:56PM] DOM_Core: ReCheck() recheck already done
+[12/06/2026 - 04:59:56PM] DOM_Core: DisplayGameMessage() DOM Initialization successful game_was_initialized=TRUE RaceMenu open=False on_player_loadgame=False game_message_was_displayed=TRUE
+[12/06/2026 - 05:00:24PM] 
+[12/06/2026 - 05:00:24PM] =====Wet and Cold is finished refreshing itself and searching for addons!=====
+[12/06/2026 - 05:00:24PM] 
+[12/06/2026 - 05:00:24PM] [Zad-NG]: iWantDD Widgets: ***LIBRARY RESET***
+[12/06/2026 - 05:00:24PM] [Zad-NG]: iWantDD Widgets: iWant Widgets Reset Event Fired
+[12/06/2026 - 05:00:24PM] Error: Static function GetInstallationCRC not found on object fnis_aa. Aborting call and returning None
+stack:
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.onBeginState() - "XPMSEWeaponStyleScaleEffect.psc" Line 255
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.GotoState() - "ActiveMagicEffect.psc" Line ?
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.OnEffectStart() - "XPMSEWeaponStyleScaleEffect.psc" Line 222
+[12/06/2026 - 05:00:24PM] warning: Assigning None to a non-object variable named "::temp70"
+stack:
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.onBeginState() - "XPMSEWeaponStyleScaleEffect.psc" Line 255
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.GotoState() - "ActiveMagicEffect.psc" Line ?
+	[Active effect 11 on  (00000014)].XPMSEWeaponStyleScaleEffect.OnEffectStart() - "XPMSEWeaponStyleScaleEffect.psc" Line 222
+[12/06/2026 - 05:00:29PM] [Zad-NG]: UpdateControls()
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn Chair DOMPoseChair ok=2/2 DOMIdleSeat1=1 DoMIdleSeat2=1
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn Flowers DOMPoseFlowers ok=1/1 OffsetFlowerBasketStart=1
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn drinks DOMPoseDrinks ok=3/5 OffsetCarryMQ201DrinkR=1 OffsetCarryMQ201DrinkTray=1 OffsetCarryPotStart=1 GS411=0 GS413=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn cute DOMPoseFemaleCute ok=3/4 DOMWhatDoYouWishOfMe=1 DOMAintICute=1 DoMHelloMaster=1 GS=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn dance DOMPoseDance ok=9/14 IdleCiceroDance1=1 IdleCiceroDance2=1 IdleCiceroDance3=1 IdleCiceroAgitated=1 DOMZazSexyDance=0 DOMZazSnakeDance_Loop=1 DOMZazShakeAssDance_Loop=1 DOMZazBellyDance_Loop=1 DOMZazSexyAJDance_Loop=1 DOMZazPoleDance_Loop=1 GS26=0 GS123=0 GS298=0 GS373=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn music DOMPoseMusic ok=3/6 IdleFluteStart=1 IdleLuteStart=1 IdleDrumStart=1 GS140=0 GS141=0 GS144=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn Submissive DOMPoseFemaleSubmissive ok=1/22 DoMHandsBehindStand=1 GS211=0 GS212=0 GS314=0 GS390=0 GS300=0 GS309=0 GS403=0 GS312=0 GS415=0 GS416=0 GS318=0 GS338=0 GS307=0 GS52=0 GS120=0 GS22=0 GS463=0 GS216=0 GS347=0 GS396=0 GS339=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn ass DOMPoseFemaleAss ok=2/20 DOMShowYourButt=1 DoMAintIHot=1 GS4=0 GS12=0 GS15=0 GS30=0 GS97=0 GS123=0 GS184=0 GS195=0 GS373=0 GS468=0 GS240=0 GS209=0 GS190=0 GS253=0 GS193=0 GS46=0 GS210=0 GS194=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn breasts DOMPoseFemaleBreast ok=3/17 DOMLikeMyBody=1 DoMStandHandsUp=1 DoMHandsBehindStand=1 GS16=0 GS227=0 GS258=0 GS259=0 GS298=0 GS335=0 GS377=0 GS301=0 GS152=0 GS255=0 GS355=0 GS213=0 GS297=0 GS161=0
+[12/06/2026 - 05:00:30PM] [skyrimnet_dom_poseidles.PoseOffJson] Coralyn Pussy DOMPoseFemaleFront ok=3/8 DOMAroused_Idle0=1 DoMLeitoTease_Idle1=1 DoMLeitoAroused_Idle1=1 GS176=0 GS241=0 GS262=0 GS55=0 GS239=0
+[12/06/2026 - 05:00:30PM] Error: Cannot call HasKeyword() on a None object, aborting function call
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1242
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:00:30PM] warning: Assigning None to a non-object variable named "::temp236"
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1242
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:00:30PM] Error: Cannot call HasKeyword() on a None object, aborting function call
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1245
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:00:30PM] warning: Assigning None to a non-object variable named "::temp236"
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1245
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:00:31PM] [Injury_Engine_Main] NarrateSourceHeal: [v] Coralyn kind:2 source:0 percent:100 caster:someone session:-1 Narration:TRUE loaded:TRUE distance_m:1.380252/15.000000 queue:0 too_far:False
+[12/06/2026 - 05:00:31PM] [Injury_Engine_Main] NarrateSourceHeal: short-lived kind:2 source:0: Coralyn's whip wounds are now fully healed, leaving Coralyn without pain or blemish.
+[12/06/2026 - 05:00:32PM] DOM_API: [GetDOMActor] ERROR: Could not find a DOM_Actor for mudcrab!
+[12/06/2026 - 05:00:32PM] [skyrimnet_dom_wheel.BuildOpenJson] Slave Slave Coralyn
+[12/06/2026 - 05:00:33PM] [SkyrimNet_DOM_Menu.WheelClose] page
+[12/06/2026 - 05:00:34PM] [skyrimnet_dom_api.EndStalePainPunishment] Coralyn reason:13 'being disrespectful' trainer:TRUE legacy:False elapsed:22.040291s by Bob
+[12/06/2026 - 05:00:34PM] DOM_Mind: Henchwench Coralyn: Training: efficiency for DOM Player Bob amount=69.510323 skill=7.925268/3.103709 speed=1.200000
+[12/06/2026 - 05:00:34PM] DOM_Core: WIDGET INDEX=0 SECTION=Coralyn: Coralyn was warned against being disrespectful
+[12/06/2026 - 05:00:34PM] DOM_Core: WIDGET INDEX=0 SECTION=Coralyn: Punishing a shamed Coralyn with Pain for being disrespectful
+[12/06/2026 - 05:00:35PM] DOM_Core: GetJSONPunishmentArousalModifier: key=Punish013 mod=
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.SaveActorInfo] Saving actor info to Data/SKSE/Plugins/SkyrimNet_DOM/actors/Coralyn.json
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.DirectNarration_Optional] event_type:Notification msg:Coralyn was warned against being disrespectful slave:Coralyn optional:TRUE
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.OnNotificationSent] Coralyn notificationType: 'degraded'' is_player_slave: TRUE description: 'Coralyn was warned against being disrespectful -> Coralyn was warned against being disrespectful
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.SaveActorInfo] Saving actor info to Data/SKSE/Plugins/SkyrimNet_DOM/actors/Coralyn.json
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.DirectNarration_Optional] event_type:Notification msg:Punishing a shamed Coralyn with Pain for being disrespectful slave:Coralyn optional:TRUE
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.AddNotification] Coralyn description: 'Punishing a shamed Coralyn with Pain for being disrespectful
+[12/06/2026 - 05:00:36PM] [SkyrimNet_DOM_Events.OnNotificationSent] Coralyn notificationType: 'degraded'' is_player_slave: TRUE description: 'Punishing a shamed Coralyn with Pain for being disrespectful -> Punishing a shamed Coralyn with Pain for being disrespectful
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] StopFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] StartFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] StartFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] StopFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] Follower_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] Follower_IsEligible: Nia The Nerd is not in the companion faction.
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] Follower_IsEligible called for Coralyn
+[12/06/2026 - 05:00:58PM] [SkyrimNetInternal] Follower_IsEligible: Coralyn is not in the companion faction.
+[12/06/2026 - 05:00:58PM] [SkyrimNet_Leashed] WaitForLeashMesh armor=[Armor < (FE041804)>] equipped=TRUE bones=TRUE
+[12/06/2026 - 05:00:58PM] [SkyrimNet_Leashed] ApplyToHolder holder=Bob leashed=Coralyn kind=rope body=neck distance=Middle
+[12/06/2026 - 05:00:59PM] DOM_Actor: Henchwench Coralyn: RegisterForOrder event=ApplyEquipmentEffects
+[12/06/2026 - 05:00:59PM] [SkyrimNet_DOM_Events.OnLeashFrameworkLeash] Coralyn reason:applied
+[12/06/2026 - 05:01:00PM] Error: Static function GetInstallationCRC not found on object fnis_aa. Aborting call and returning None
+stack:
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] warning: Assigning None to a non-object variable named "::temp70"
+stack:
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] Error: Static function GetInstallationCRC not found on object fnis_aa. Aborting call and returning None
+stack:
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.GetFNISSaveData() - "XPMSEWeaponStyleScaleEffect.psc" Line 1652
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] warning: Assigning None to a non-object variable named "::temp150"
+stack:
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.GetFNISSaveData() - "XPMSEWeaponStyleScaleEffect.psc" Line 1652
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] Error: Static function SetAnimGroupEX not found on object fnis_aa. Aborting call and returning None
+stack:
+	<unknown self>.xpmselib.SetAA() - "XPMSELib.psc" Line 238
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.SetAA() - "XPMSEWeaponStyleScaleEffect.psc" Line 1553
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] warning: Assigning None to a non-object variable named "::temp50"
+stack:
+	<unknown self>.xpmselib.SetAA() - "XPMSELib.psc" Line 238
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.SetAA() - "XPMSEWeaponStyleScaleEffect.psc" Line 1553
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (29000D95)].XPMSEWeaponStyleScaleEffect.OnObjectUnequipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:01:00PM] DOM_Core: WIDGET INDEX=0 SECTION=Coralyn: Confusing a shamed Coralyn with her kink of being collared
+[12/06/2026 - 05:01:00PM] DOM_Mind: Henchwench Coralyn: TrainForKink reason=20 severity=40.000000
+[12/06/2026 - 05:01:00PM] DOM_Core: GetJSONKinkArousalModifierByIndex: index=20 length=128
+[12/06/2026 - 05:01:00PM] DOM_Core: GetJSONKinkArousalModifierByIndex: index=20 key=Kink020
+[12/06/2026 - 05:01:00PM] DOM_Core: GetJSONKinkArousalModifier: key=Kink020 last_key=
+[12/06/2026 - 05:01:00PM] DOM_Core: GetJSONKinkArousalModifierByIndex: index=20 mod=authority
+[12/06/2026 - 05:01:01PM] [SkyrimNetInternal] StartFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:01PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:01PM] [SkyrimNetInternal] StopFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:01PM] [SkyrimNetInternal] Follower_IsEligible called for Coralyn
+[12/06/2026 - 05:01:01PM] [SkyrimNet_DOM_Events.SaveActorInfo] Saving actor info to Data/SKSE/Plugins/SkyrimNet_DOM/actors/Coralyn.json
+[12/06/2026 - 05:01:01PM] [SkyrimNetInternal] Follower_IsEligible: Coralyn is not in the companion faction.
+[12/06/2026 - 05:01:01PM] [SkyrimNet_DOM_Events.DirectNarration_Optional] event_type:Notification msg:Confusing a shamed Coralyn with her kink of being collared slave:Coralyn optional:TRUE
+[12/06/2026 - 05:01:01PM] [SkyrimNet_DOM_Events.AddNotification] Coralyn description: 'Confusing a shamed Coralyn with her kink of being collared
+[12/06/2026 - 05:01:01PM] [SkyrimNet_DOM_Events.OnNotificationSent] Coralyn notificationType: 'degraded'' is_player_slave: TRUE description: 'Confusing a shamed Coralyn with her kink of being collared -> Confusing a shamed Coralyn with her kink of being collared
+[12/06/2026 - 05:01:03PM] [Zad-NG]: UpdateControls()
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] StopFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] StartFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] Follower_IsEligible called for Coralyn
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] StopFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] StartFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] Follower_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] Follower_IsEligible: Coralyn is not in the companion faction.
+[12/06/2026 - 05:01:13PM] [SkyrimNetInternal] Follower_IsEligible: Nia The Nerd is not in the companion faction.
+[12/06/2026 - 05:04:14PM] [Zad-NG]: UpdateControls()
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Chair DOMPoseChair ok=2/2 DOMIdleSeat1=1 DoMIdleSeat2=1
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Flowers DOMPoseFlowers ok=1/1 OffsetFlowerBasketStart=1
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd drinks DOMPoseDrinks ok=3/5 OffsetCarryMQ201DrinkR=1 OffsetCarryMQ201DrinkTray=1 OffsetCarryPotStart=1 GS411=0 GS413=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd cute DOMPoseFemaleCute ok=3/4 DOMWhatDoYouWishOfMe=1 DOMAintICute=1 DoMHelloMaster=1 GS=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd dance DOMPoseDance ok=9/14 IdleCiceroDance1=1 IdleCiceroDance2=1 IdleCiceroDance3=1 IdleCiceroAgitated=1 DOMZazSexyDance=0 DOMZazSnakeDance_Loop=1 DOMZazShakeAssDance_Loop=1 DOMZazBellyDance_Loop=1 DOMZazSexyAJDance_Loop=1 DOMZazPoleDance_Loop=1 GS26=0 GS123=0 GS298=0 GS373=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd music DOMPoseMusic ok=3/6 IdleFluteStart=1 IdleLuteStart=1 IdleDrumStart=1 GS140=0 GS141=0 GS144=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Submissive DOMPoseFemaleSubmissive ok=1/22 DoMHandsBehindStand=1 GS211=0 GS212=0 GS314=0 GS390=0 GS300=0 GS309=0 GS403=0 GS312=0 GS415=0 GS416=0 GS318=0 GS338=0 GS307=0 GS52=0 GS120=0 GS22=0 GS463=0 GS216=0 GS347=0 GS396=0 GS339=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd ass DOMPoseFemaleAss ok=2/20 DOMShowYourButt=1 DoMAintIHot=1 GS4=0 GS12=0 GS15=0 GS30=0 GS97=0 GS123=0 GS184=0 GS195=0 GS373=0 GS468=0 GS240=0 GS209=0 GS190=0 GS253=0 GS193=0 GS46=0 GS210=0 GS194=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd breasts DOMPoseFemaleBreast ok=3/17 DOMLikeMyBody=1 DoMStandHandsUp=1 DoMHandsBehindStand=1 GS16=0 GS227=0 GS258=0 GS259=0 GS298=0 GS335=0 GS377=0 GS301=0 GS152=0 GS255=0 GS355=0 GS213=0 GS297=0 GS161=0
+[12/06/2026 - 05:04:18PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Pussy DOMPoseFemaleFront ok=3/8 DOMAroused_Idle0=1 DoMLeitoTease_Idle1=1 DoMLeitoAroused_Idle1=1 GS176=0 GS241=0 GS262=0 GS55=0 GS239=0
+[12/06/2026 - 05:04:20PM] DOM_API: [GetDOMActor] ERROR: Could not find a DOM_Actor for mudcrab!
+[12/06/2026 - 05:04:20PM] [skyrimnet_dom_wheel.BuildOpenJson] Slave Slave Nia The Nerd
+[12/06/2026 - 05:04:22PM] [SkyrimNet_DOM_Menu.WheelClose] page
+[12/06/2026 - 05:04:22PM] DOM_PlayerAlias: OnSpellCast: spell=[SPELL < (1693DAD8)>]
+[12/06/2026 - 05:04:22PM] DOM_PlayerAlias: OnSpellCast: target=[Actor < (24005902)>]
+[12/06/2026 - 05:04:27PM] DOM_Keys: DOMDoFollowMe Nia The Nerd
+[12/06/2026 - 05:04:32PM] DOM_Keys: DOMDoLeash itype=0
+[12/06/2026 - 05:04:32PM] DOM_EquipUtil: AddItemNoChange actor=Nia The Nerd item=Neck Chain
+[12/06/2026 - 05:04:32PM] DOM_EquipUtil: EquipItemTight actor=Nia The Nerd item=Neck Chain
+[12/06/2026 - 05:04:32PM] DOM_Keys: DOMDoAttachLeash: Nia The Nerd is now leashed
+[12/06/2026 - 05:04:32PM] [SkyrimNet_DOM_Events.OnLeashFrameworkLeash] Nia The Nerd reason:applied
+[12/06/2026 - 05:04:32PM] DOM_Actor:  Nia The Nerd: EnterFollowTarget: Check follow player
+[12/06/2026 - 05:04:33PM] [Zad-NG]: UpdateControls()
+[12/06/2026 - 05:04:33PM] DOM_Actor:  Nia The Nerd: RegisterForOrder event=ApplyEquipmentEffects
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] StopFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] Follower_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] StartFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] StopFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] StartFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] Follower_IsEligible called for Coralyn
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] Follower_IsEligible: Nia The Nerd is not in the companion faction.
+[12/06/2026 - 05:04:33PM] [SkyrimNetInternal] Follower_IsEligible: Coralyn is not in the companion faction.
+[12/06/2026 - 05:04:33PM] Error: Static function GetInstallationCRC not found on object fnis_aa. Aborting call and returning None
+stack:
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:33PM] warning: Assigning None to a non-object variable named "::temp70"
+stack:
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 564
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:33PM] Error: Static function GetInstallationCRC not found on object fnis_aa. Aborting call and returning None
+stack:
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.GetFNISSaveData() - "XPMSEWeaponStyleScaleEffect.psc" Line 1652
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:33PM] warning: Assigning None to a non-object variable named "::temp150"
+stack:
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.GetFNISSaveData() - "XPMSEWeaponStyleScaleEffect.psc" Line 1652
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:33PM] Error: Static function SetAnimGroupEX not found on object fnis_aa. Aborting call and returning None
+stack:
+	<unknown self>.xpmselib.SetAA() - "XPMSELib.psc" Line 238
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.SetAA() - "XPMSEWeaponStyleScaleEffect.psc" Line 1553
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:33PM] warning: Assigning None to a non-object variable named "::temp50"
+stack:
+	<unknown self>.xpmselib.SetAA() - "XPMSELib.psc" Line 238
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.SetAA() - "XPMSEWeaponStyleScaleEffect.psc" Line 1553
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.Restyle() - "XPMSEWeaponStyleScaleEffect.psc" Line 1261
+	[Active effect 2 on  (24005902)].XPMSEWeaponStyleScaleEffect.OnObjectEquipped() - "XPMSEWeaponStyleScaleEffect.psc" Line ?
+[12/06/2026 - 05:04:43PM] [Zad-NG]: UpdateControls()
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Chair DOMPoseChair ok=2/2 DOMIdleSeat1=1 DoMIdleSeat2=1
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Flowers DOMPoseFlowers ok=1/1 OffsetFlowerBasketStart=1
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd drinks DOMPoseDrinks ok=3/5 OffsetCarryMQ201DrinkR=1 OffsetCarryMQ201DrinkTray=1 OffsetCarryPotStart=1 GS411=0 GS413=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd cute DOMPoseFemaleCute ok=3/4 DOMWhatDoYouWishOfMe=1 DOMAintICute=1 DoMHelloMaster=1 GS=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd dance DOMPoseDance ok=9/14 IdleCiceroDance1=1 IdleCiceroDance2=1 IdleCiceroDance3=1 IdleCiceroAgitated=1 DOMZazSexyDance=0 DOMZazSnakeDance_Loop=1 DOMZazShakeAssDance_Loop=1 DOMZazBellyDance_Loop=1 DOMZazSexyAJDance_Loop=1 DOMZazPoleDance_Loop=1 GS26=0 GS123=0 GS298=0 GS373=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd music DOMPoseMusic ok=3/6 IdleFluteStart=1 IdleLuteStart=1 IdleDrumStart=1 GS140=0 GS141=0 GS144=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Submissive DOMPoseFemaleSubmissive ok=1/22 DoMHandsBehindStand=1 GS211=0 GS212=0 GS314=0 GS390=0 GS300=0 GS309=0 GS403=0 GS312=0 GS415=0 GS416=0 GS318=0 GS338=0 GS307=0 GS52=0 GS120=0 GS22=0 GS463=0 GS216=0 GS347=0 GS396=0 GS339=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd ass DOMPoseFemaleAss ok=2/20 DOMShowYourButt=1 DoMAintIHot=1 GS4=0 GS12=0 GS15=0 GS30=0 GS97=0 GS123=0 GS184=0 GS195=0 GS373=0 GS468=0 GS240=0 GS209=0 GS190=0 GS253=0 GS193=0 GS46=0 GS210=0 GS194=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd breasts DOMPoseFemaleBreast ok=3/17 DOMLikeMyBody=1 DoMStandHandsUp=1 DoMHandsBehindStand=1 GS16=0 GS227=0 GS258=0 GS259=0 GS298=0 GS335=0 GS377=0 GS301=0 GS152=0 GS255=0 GS355=0 GS213=0 GS297=0 GS161=0
+[12/06/2026 - 05:04:43PM] [skyrimnet_dom_poseidles.PoseOffJson] Nia The Nerd Pussy DOMPoseFemaleFront ok=3/8 DOMAroused_Idle0=1 DoMLeitoTease_Idle1=1 DoMLeitoAroused_Idle1=1 GS176=0 GS241=0 GS262=0 GS55=0 GS239=0
+[12/06/2026 - 05:04:43PM] Error: Cannot call HasKeyword() on a None object, aborting function call
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1242
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:04:43PM] warning: Assigning None to a non-object variable named "::temp236"
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1242
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:04:43PM] Error: Cannot call HasKeyword() on a None object, aborting function call
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1245
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:04:43PM] warning: Assigning None to a non-object variable named "::temp236"
+stack:
+	[DOM01 (16000D61)].dom_zaz.hasKeywordBlindfold() - "DOM_ZAZ.psc" Line 1245
+	[DOM01 (16000D61)].dom_zaz.IsItemBlindfold() - "DOM_ZAZ.psc" Line 1403
+	[DOM01 (16000D61)].dom_zaz.GetEquippedBlindfold() - "DOM_ZAZ.psc" Line 1635
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.UntieGear() - "mbluoyfecpcyedhmmhfmba" Line 2446
+	<unknown self>.skyrimnet_dom_wheel.StateJson() - "ympeexmhtymcnygosnpvtiw" Line 266
+	<unknown self>.skyrimnet_dom_wheel.BuildOpenJson() - "ympeexmhtymcnygosnpvtiw" Line 156
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpenFor() - "mbluoyfecpcyedhmmhfmba" Line 3789
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.WheelOpen() - "mbluoyfecpcyedhmmhfmba" Line 3742
+	[SkyrimNet_DOM (FE051800)].SkyrimNet_DOM_Menu.OnKeyDown() - "mbluoyfecpcyedhmmhfmba" Line 3726
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] StopFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] StartFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] Follower_IsEligible called for Nia The Nerd
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] StopFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] StartFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] PauseFollow_IsEligible called for Coralyn
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] Follower_IsEligible called for Coralyn
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] Follower_IsEligible: Nia The Nerd is not in the companion faction.
+[12/06/2026 - 05:04:45PM] [SkyrimNetInternal] Follower_IsEligible: Coralyn is not in the companion faction.
+[12/06/2026 - 05:04:46PM] DOM_API: [GetDOMActor] ERROR: Could not find a DOM_Actor for mudcrab!
+[12/06/2026 - 05:04:46PM] [skyrimnet_dom_wheel.BuildOpenJson] Slave Slave Nia The Nerd
+[12/06/2026 - 05:04:46PM] [SkyrimNet_DOM_Menu.WheelOpen] UI mode refused: RequestUIMode: UI mode is held by SkyrimNetChat
+[12/06/2026 - 05:05:08PM] [Zad-NG]: UpdateControls()

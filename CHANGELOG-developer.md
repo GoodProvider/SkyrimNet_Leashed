@@ -1,3 +1,7 @@
+Unreleased
+
+- **Foreign leash mesh adopted, not doubled.** In the 2026-12-06 test Coralyn wore DOM's `DOMLeashNeckChain` (DiaryOfMine.esm, `Leash\neckchain.nif`), left over with no Framework leash and no record. `WearsLeashArmorGlobal` knew only Leash.esm forms, so the SexLab panel offered a new leash and SNL's rope replaced DOM's chain. Native `LeashMeshes::Scan` now registers every `Leash\*.nif` armor. StateCache / WebUI count a worn one as leashed (not for leash holders). Papyrus treats it as an untracked dangling leash with its real kind and body; applies unequip it before equipping SNL's matching mesh, and unleash removes it. `HasForeignLeash` is now an active Framework leash only.
+- **Leash panel default.** `leashed.js` sets `unleash` when the status query says leashed (the Magelight panel already did).
 https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.2
 
 - **Unleash removes the collar.** A late `OnUnleash` (past `NarrateSuppressWindow`) reached `NarrateUnleash` with no holder after the explicit unleash had already called `ForgetPair`. `HasLeashBones` still read true before the 3D refreshed, so `ApplyDangling` put the collar back on. The dangle branch now also needs `WearsLeashArmor` (synchronous `IsEquipped`), and returns silently when there is no record and no worn armor. Both unleash executes unequip before narrating. Cause from reading code; the new trace `NarrateUnleash late event ignored` confirms it in game.
