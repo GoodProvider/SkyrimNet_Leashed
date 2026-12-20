@@ -45,7 +45,7 @@
   </doc_files>
 
   <status>
-    <note>2026-12-19: 0.5.3 version sources and the three changelog headers updated; Release DLL rebuilt for FileVersion 0.5.3. Pose file by samuelga24 (Nexus 89247): the maintainer confirmed the permissions. Do not tag unless asked.</note>
+    <note>2026-12-19: 0.5.3 version sources and the three changelog headers updated; Release DLL rebuilt for FileVersion 0.5.3. Committed as 3a14b6d; make release packed versions/SkyrimNet_Leashed 0.5.3.7z (356039 bytes, 88 files, no PDBs). Pose file by samuelga24 (Nexus 89247): the maintainer confirmed the permissions. Do not tag unless asked.</note>
     <note>2026-11-17: 0.5.2 version sources and the three changelog headers updated; Release DLL rebuilt for FileVersion 0.5.2; versions/SkyrimNet_Leashed 0.5.2.7z packed. Do not tag unless asked.</note>
     <note>2026-11-08: 0.5.1 version sources and the three changelog headers updated; Release DLL rebuilt for FileVersion 0.5.1. Do not tag unless asked.</note>
     <note>2026-11-07: next version relabeled 0.4.5 → 0.5.0 because VR support is a large change. Version sources and the three changelog headers updated; DLL rebuilt for FileVersion 0.5.0. Do not pack or tag unless asked.</note>
