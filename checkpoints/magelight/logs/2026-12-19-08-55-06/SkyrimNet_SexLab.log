@@ -1,0 +1,178 @@
+[08:47:36.029] [29216] [I] SkyrimNet_SexLab v0-37-0-0
+[08:47:36.030] [29216] [I] [SexLabNet::InitSkyrimNetAPI] SkyrimNet PublicAPI loaded (version=19)
+[08:47:36.030] [29216] [I] [AnimSpeed::Install] AnimSpeed: UpdateAnimation hooks installed
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] SkyrimNet_SexLab: Trying to load WebUI plugin...
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] WebUI Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] Utilities Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] API Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] AnimationDB Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] Json Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] OrgasmEngine Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] ActorLocker Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] AnimEngine Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] Registry Papyrus functions registered
+[08:47:36.030] [29216] [I] [`anonymous-namespace'::SKSEPlugin_Load] Decorators Papyrus functions registered
+[08:47:57.635] [32172] [I] [PapyrusBindings_WebUI::Register_WebUI_Functions] Successfully registered Papyrus functions for SkyrimNet_SexLab_WebUI
+[08:47:57.636] [32172] [I] [PapyrusBindings_Utilities::Register_Utilities_Functions] Successfully registered Papyrus functions for SkyrimNet_SexLab_Utilities
+[08:47:57.636] [32172] [I] [PapyrusBindings_API::Register_API_Functions] Successfully registered Papyrus functions for SkyrimNet_SexLab_API
+[08:47:57.636] [32172] [I] [PapyrusBindings_AnimationDB::Register_AnimationDB_Functions] Successfully registered Papyrus functions for SkyrimNet_SexLab_AnimDb
+[08:47:57.636] [32172] [I] [PapyrusBindings_Json::Register_Json_Functions] Successfully registered Papyrus functions for SNSL_JValue/JMap/JArray/JFormMap
+[08:47:57.636] [32172] [I] [PapyrusBindings_OrgasmEngine::Register_OrgasmEngine_Functions] Successfully registered Papyrus functions for SkyrimNet_SexLab_OrgasmEngine
+[08:48:11.575] [37324] [I] [AnimationDB::Open] AnimationDB: opened C:\Skyrim\dev\skyrim\data\SKSE\Plugins\SkyrimNet_SexLab\animationdb.sql (970 rows)
+[08:48:11.581] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadSynonymsFile] AnimationDB: synonyms synonyms-strict.json clusters=38 tags=92
+[08:48:11.585] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadSynonymsFile] AnimationDB: synonyms synonyms-broad.json clusters=56 tags=177
+[08:48:11.589] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: sex_tags.json n=21
+[08:48:11.596] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: restraint_tags.json n=9
+[08:48:11.597] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: rape_tags.json n=8
+[08:48:11.601] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: necro_tags.json n=4
+[08:48:11.606] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: cuddle_tags.json n=10
+[08:48:11.607] [37324] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: loving_tags.json n=8
+[08:48:11.612] [37324] [I] [AnimationDB::LoadSynonyms] AnimationDB: derived tags added to 0 rows
+[08:48:11.613] [37324] [I] [AnimationDB::`anonymous-namespace'::ReinferMutualRowsLocked] AnimationDB: position 1 orgasm re-inferred on 0 mutual rows
+[08:48:11.613] [37324] [I] [] UiEngine: Magelight host v11100 selected.
+[08:48:11.613] [37324] [I] [] UI engine selected: Magelight
+[08:48:11.614] [37324] [I] [ActionCatalog::Load] ActionCatalog loading from C:\Skyrim\dev\skyrim\data\SKSE\Plugins\SkyrimNet_SexLab\webui
+[08:48:11.776] [37324] [I] [ActionCatalog::`anonymous-namespace'::LoadSceneSettings] ActionCatalog loaded 14 scene settings from C:\Skyrim\dev\skyrim\data\SKSE\Plugins\SkyrimNet_SexLab\scenes
+[08:48:11.777] [37324] [I] [ActionCatalog::`anonymous-namespace'::LoadControlModes] ActionCatalog loaded 1 ControlPanel modes; current=sexlab
+[08:48:11.777] [37324] [I] [ActionCatalog::Load] ActionCatalog loaded 42 actions, 15 actor options, 6 scene options, 8 main panels, 14 scene settings
+[08:48:11.777] [37324] [I] [UiEngine::BindVrChord] UiEngine: not VR, controller chord skipped.
+[08:48:11.777] [37324] [I] [KeyHandler::RegisterSink] KeyHandler sink registered (prepended).
+[08:48:11.777] [37324] [I] [] Hud: view created
+[08:48:11.778] [37324] [I] [SexLabNet::Config::ApplyLogLevel] ApplyLogLevel: verbose=true level=debug
+[08:48:11.779] [37324] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_public_sex_accepted = 0
+[08:48:11.779] [37324] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_hide_hermaphrodites = 0
+[08:48:11.779] [37324] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_ostim_player = 0
+[08:48:11.779] [37324] [I] [SexLabNet::Config::ApplyMenuHotkey] ApplyMenuHotkey: enabled=true vk=220 dx=0x2b
+[08:48:11.779] [37324] [I] [WebUI_SetMenuHotkey] WebUI menu hotkey registered dx=0x2b.
+[08:48:11.780] [37324] [I] [UiEngine::BindVrChord] UiEngine: not VR, controller chord skipped.
+[08:48:11.803] [37324] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config minigame=true role mults=0.4/0.45/0.3 jitter=0.95-1.1 seed_max=100 dom scale=0.2/0.2 arouse=2.4 calm=3.2 cost=8/8 edge=4s random=10 group_join=85 group_join_final=90 stage_spike=5 gate=true gate_lead=5
+[08:48:11.803] [37324] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config engine_off=false mode=minigame bonus scale=0.5 clamp=0.75 minigame_bonus=1 npc press=5-10x/1s gap=0.1s rest=2s step=4-8 mutual_target=87 passive_share=0.3 budget=true defaults=arouse_all/arouse_self/passive stage_by_enjoyment=true punish_after=15s hold_max=60s stall_end=30s afterglow=10s max_serial_punish_rejects=3 order_break=0.9 npc_minigame=true npc_picks=true stage_punish=false
+[08:48:11.808] [37324] [I] [Hud::ApplyConfig] Hud: config enjoyment=true controls=true minigame=true mouse=true list_wait=10s
+[08:48:11.809] [37324] [I] [SexLabNet::Config::WriteHotkeyMap] WriteHotkeyMap: wrote Data/SKSE/Plugins/SkyrimNet_SexLab/hotkey-map.json
+[08:48:11.809] [37324] [I] [] RegisterDecorators: registered sexlab_npc_stop_allowed
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_verbose
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_cum_in_prompt
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_get_threads
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_activities
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_scene_actor_count
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_cum
+[08:48:11.810] [37324] [I] [] RegisterDecorators: registered sexlab_has_cum
+[08:48:11.811] [37324] [I] [] RegisterDecorators: registered sexlab_cum_count
+[08:48:11.811] [37324] [I] [] RegisterDecorators: registered sexlab_has_stripped_items
+[08:48:11.811] [37324] [I] [] OrgasmEngine: tick installed (250 ms)
+[08:48:11.811] [37324] [I] [StrategyDecision::Install] StrategyDecision: installed (3 dialogue event types, thoughts on)
+[08:48:11.811] [37324] [I] [NarrationTiming::Install] NarrationTiming: listening for SkyrimNet_SpeechStarted
+[08:48:11.811] [37324] [I] [] AnimEngine: tick installed (100 ms)
+[08:48:11.811] [37324] [I] [`anonymous-namespace'::JsonStore_SelfTest] JsonStore self-test passed: {"_mode":"creator","count":2,"items":["a","b"]}
+[08:48:11.812] [37324] [I] [`anonymous-namespace'::JsonStore_SelfTest] JsonStore slots=3 live=0 roots=0 free=2 session=16 reparentCopies=0
+[08:48:14.170] [29216] [I] [KeyHandler::ProcessEvent] KeyHandler: key dx=0x1c has no binding
+[08:48:19.429] [29216] [I] [OrgasmEngine::Load] OrgasmEngine: co-save read 0 scene(s), 0 actor(s), not restored (SexLab ends scenes on load) auto_play=false
+[08:48:19.429] [29216] [I] [ActorLocker::Load] ActorLocker: released 0 stale lock(s) on load
+[08:48:19.429] [29216] [I] [Decorators::Load] loaded cum state for 0 actor(s)
+[08:48:19.429] [29216] [I] [Decorators::LoadStripped] loaded stripped items state for 0 actor(s)
+[08:48:19.456] [29216] [I] [TargetMenuRegistry::Clear] TargetMenuRegistry cleared
+[08:48:19.456] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadSynonymsFile] AnimationDB: synonyms synonyms-strict.json clusters=38 tags=92
+[08:48:19.457] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadSynonymsFile] AnimationDB: synonyms synonyms-broad.json clusters=56 tags=177
+[08:48:19.457] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: sex_tags.json n=21
+[08:48:19.457] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: restraint_tags.json n=9
+[08:48:19.457] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: rape_tags.json n=8
+[08:48:19.457] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: necro_tags.json n=4
+[08:48:19.458] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: cuddle_tags.json n=10
+[08:48:19.458] [29216] [I] [AnimationDB::`anonymous-namespace'::LoadDerivedTagsFile] AnimationDB: loving_tags.json n=8
+[08:48:19.462] [29216] [I] [AnimationDB::LoadSynonyms] AnimationDB: derived tags added to 0 rows
+[08:48:19.462] [29216] [I] [ActionCatalog::Load] ActionCatalog loading from C:\Skyrim\dev\skyrim\data\SKSE\Plugins\SkyrimNet_SexLab\webui
+[08:48:19.477] [29216] [I] [ActionCatalog::`anonymous-namespace'::LoadSceneSettings] ActionCatalog loaded 14 scene settings from C:\Skyrim\dev\skyrim\data\SKSE\Plugins\SkyrimNet_SexLab\scenes
+[08:48:19.478] [29216] [I] [ActionCatalog::`anonymous-namespace'::LoadControlModes] ActionCatalog loaded 1 ControlPanel modes; current=sexlab
+[08:48:19.478] [29216] [I] [ActionCatalog::Load] ActionCatalog loaded 42 actions, 15 actor options, 6 scene options, 8 main panels, 14 scene settings
+[08:48:19.478] [29216] [I] [WebUI_SetGameReady] Game ready — WebUI input enabled; ActionCatalog reloaded.
+[08:48:19.479] [29216] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_public_sex_accepted = 0
+[08:48:19.479] [29216] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_hide_hermaphrodites = 0
+[08:48:19.479] [29216] [I] [SexLabNet::`anonymous-namespace'::SetGlobalByEditorId] Config: set skyrimnet_sexlab_ostim_player = 0
+[08:48:19.480] [29216] [I] [SexLabNet::Config::ApplyMenuHotkey] ApplyMenuHotkey: enabled=true vk=220 dx=0x2b
+[08:48:19.480] [29216] [I] [WebUI_SetMenuHotkey] WebUI menu hotkey registered dx=0x2b.
+[08:48:19.480] [29216] [I] [UiEngine::BindVrChord] UiEngine: not VR, controller chord skipped.
+[08:48:19.490] [29216] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config minigame=true role mults=0.4/0.45/0.3 jitter=0.95-1.1 seed_max=100 dom scale=0.2/0.2 arouse=2.4 calm=3.2 cost=8/8 edge=4s random=10 group_join=85 group_join_final=90 stage_spike=5 gate=true gate_lead=5
+[08:48:19.490] [29216] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config engine_off=false mode=minigame bonus scale=0.5 clamp=0.75 minigame_bonus=1 npc press=5-10x/1s gap=0.1s rest=2s step=4-8 mutual_target=87 passive_share=0.3 budget=true defaults=arouse_all/arouse_self/passive stage_by_enjoyment=true punish_after=15s hold_max=60s stall_end=30s afterglow=10s max_serial_punish_rejects=3 order_break=0.9 npc_minigame=true npc_picks=true stage_punish=false
+[08:48:19.495] [29216] [I] [Hud::ApplyConfig] Hud: config enjoyment=true controls=true minigame=true mouse=true list_wait=10s
+[08:48:19.496] [29216] [I] [SexLabNet::Config::WriteHotkeyMap] WriteHotkeyMap: wrote Data/SKSE/Plugins/SkyrimNet_SexLab/hotkey-map.json
+[08:48:19.496] [29216] [I] [SexLabNet::Json::OnNewSession] JsonStore: new session 18 (loaded save session 17), freed 0 nodes
+[08:48:19.668] [7788 ] [I] [SkyrimNet_SexLab_Main.Setup] 
+[08:48:19.668] [7788 ] [I] [skyrimnet_sexlab_actions.Setup] Found Ostim.esp, OStimActorCountFaction set to [Faction < (FE056ECA)>]
+[08:48:19.668] [7788 ] [I] [SkyrimNet_SexLab_MCM.Setup] leashed_found: TRUE
+[08:48:19.670] [7788 ] [I] [SkyrimNet_SexLab_Handler_UDNG_PlayerRef.OnPlayerLoadGame] Initializing UDNG handler for player reference
+[08:48:20.737] [29216] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config minigame=true role mults=0.4/0.45/0.3 jitter=0.95-1.1 seed_max=100 dom scale=0.2/0.2 arouse=2.4 calm=3.2 cost=8/8 edge=4s random=10 group_join=85 group_join_final=90 stage_spike=5 gate=true gate_lead=5
+[08:48:20.737] [29216] [I] [OrgasmEngine::ReloadConfig] OrgasmEngine: config engine_off=false mode=minigame bonus scale=0.5 clamp=0.75 minigame_bonus=1 npc press=5-10x/1s gap=0.1s rest=2s step=4-8 mutual_target=87 passive_share=0.3 budget=true defaults=arouse_all/arouse_self/passive stage_by_enjoyment=true punish_after=15s hold_max=60s stall_end=30s afterglow=10s max_serial_punish_rejects=3 order_break=0.9 npc_minigame=true npc_picks=true stage_punish=false
+[08:48:20.743] [29216] [I] [Hud::ApplyConfig] Hud: config enjoyment=true controls=true minigame=true mouse=true list_wait=10s
+[08:48:20.744] [29216] [I] [SexLabNet::Config::WriteHotkeyMap] WriteHotkeyMap: wrote Data/SKSE/Plugins/SkyrimNet_SexLab/hotkey-map.json
+[08:48:20.765] [29216] [I] [Hud::Init::<lambda_1>::] Hud: DomReady
+[08:48:20.820] [29216] [I] [PapyrusBindings_WebUI::WebUI_SetHotkey] WebUI_SetHotkey dx=0x2b enabled=true
+[08:48:20.820] [29216] [I] [WebUI_SetMenuHotkey] WebUI menu hotkey registered dx=0x2b.
+[08:48:20.821] [29216] [I] [SkyrimNet_SexLab_MCM.ApplyHotkey] --- webui enabled:TRUE vk:220 dx:43
+[08:48:20.821] [29216] [I] [SkyrimNet_SexLab_MCM.ApplyPluginConfig] rape_allowed:TRUE cool_off:20.000000 hotkey:43 enabled:TRUE
+[08:48:20.837] [29216] [W] [CorpsePatch::Recheck] CorpsePatch: sslActorAlias.pex sha256 89bb7b17c557371261ca94d183c0eb8869c9f247dc8b9b539a9b790236dad540 (want 6a4100567332be8a2eabdca93dbd86b95e5add6cbcc7e021905c4d252aaffe5a)
+[08:48:20.854] [29216] [I] [InitWebUI::<lambda_1>::] WebUI DomReady.
+[08:48:20.854] [29216] [I] [FlushPendingInvokes] Flushed 1 queued WebUI Invoke(s) after DomReady.
+[08:48:20.855] [29216] [I] [SkyrimNet_SexLab_MCM.Setup] complete hotkey enabled=TRUE dx=43
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.Setup] 
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.Setup] Sexlab version:16601 plugin:1 P+:False P+ supported:False SLSO:False
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.RebuildScenePool] rebuilding sl_scenes from GetFormFromFile
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.RebuildScenePool] rebuilding sl_scene_generic from GetFormFromFile
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.Setup] Found Ostim.esp, OStimActorCountFaction set to [Faction < (FE056ECA)>]
+[08:48:20.888] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.Initialize] empty == cancel: False
+[08:48:21.141] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.RegisterEventsActions] 
+[08:48:21.192] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.RegisterSexlabEvents] 
+[08:48:21.655] [29216] [I] [SkyrimNet_SexLab_Scene_Manager.PushDomThreads] dom threads:0 kept:0
+[08:48:21.655] [29216] [I] [skyrimnet_sexlab_handler_dom.Setup] success
+[08:48:21.679] [17740] [I] [skyrimnet_sexlab_handler_dom.Setup] --- registered DOMOnBehaviourChange
+[08:48:21.679] [17740] [I] [SkyrimNet_SexLab_Main.Setup] Found TT_OstimNet.esp found
+[08:48:22.243] [8556 ] [I] [SkyrimNet_SexLab_AnimDb.IsAligned] db_count=970 registered=970
+[08:48:22.391] [30876] [I] [] Call_ProcessHotkey: dispatched key=43
+[08:48:22.472] [30876] [I] [skyrimnet_sexlab_menu.ProcessHotkey] Target: DoDo preferExplicit:TRUE
+[08:48:22.522] [7788 ] [I] [SkyrimNet_SexLab_Scene_Manager.GetThread] actor:DoDo
+[08:48:22.527] [34272] [I] [skyrimnet_sexlab_scene.GetThread] sid:0 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.527] [34272] [I] [skyrimnet_sexlab_scene.GetThread] sid:1 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.527] [34272] [I] [skyrimnet_sexlab_scene.GetThread] sid:2 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.527] [34272] [I] [skyrimnet_sexlab_scene.GetThread] sid:3 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.527] [34272] [I] [skyrimnet_sexlab_scene.GetThread] sid:4 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.538] [34300] [I] [skyrimnet_sexlab_scene.GetThread] sid:5 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.539] [34300] [I] [skyrimnet_sexlab_scene.GetThread] sid:6 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.539] [34300] [I] [skyrimnet_sexlab_scene.GetThread] sid:7 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.539] [34300] [I] [skyrimnet_sexlab_scene.GetThread] sid:8 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.539] [34300] [I] [skyrimnet_sexlab_scene.GetThread] sid:9 Thread is None |  actors: [] victims: [] assailants: [] style:
+[08:48:22.555] [17740] [I] [SkyrimNet_SexLab_Scene_Manager.GetSceneByActor] --- no scene for DoDo (thread not animating/prepare)
+[08:48:22.639] [34272] [I] [skyrimnet_sexlab_menu.Open_WebUI_Target] DoDo hasStripped:False editTagsPlayer:TRUE editTagsNonPlayer:TRUE
+[08:48:22.689] [7788 ] [I] [WebUI_Visibility_HideImpl] WebUI Unfocus + Hide. anyFocus=false
+[08:48:22.689] [7788 ] [I] [PapyrusBindings_WebUI::Target_Menu_Open] Target_Menu_Open triggered. Target: DoDo hasStrippedItems=false editTagsPlayer=true editTagsNonPlayer=true
+[08:48:22.690] [7788 ] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=dress
+[08:48:22.690] [7788 ] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=Clean Cum
+[08:48:22.692] [7788 ] [I] [PapyrusBindings_WebUI::PopulateNearbyActors] PopulateNearbyActors: radius=1600 considered=28 listed=2 distSkip=27 [Cow@7276, Amren@6518, Saffir@6423, Carlotta Valentia@9002, Adrianne Avenicci@11137, Idolaf Battle-Born@11045, Lars Battle-Born@7007, Braith@6978]
+[08:48:22.693] [7788 ] [I] [WebUI_ShowNow] WebUI Show + Focus. anyFocus=false ourFocus=false
+[08:48:22.693] [7788 ] [I] [UiEngine::LogViewLayout] [UI layout] show engine=Magelight host=11100 vr=0 display=3840x2160 view=24
+[08:48:22.693] [7788 ] [I] [UiEngine::LogViewLayout] [UI layout] show view fullscreen=true rect=0,0 3840x2160 anchor=0 uiScale=1 layer=1 visible=true
+[08:48:22.696] [34272] [I] [] DispatchHandlerBondageClosed: dispatched
+[08:48:22.696] [34272] [I] [] DispatchMenuNoArg: WebUI_SeedSceneInfos
+[08:48:22.707] [34300] [I] [SkyrimNet_SexLab_Handler_UDNG.TM_BondageOnWebUIClosed] --- release session
+[08:48:22.761] [29216] [I] [PapyrusBindings_WebUI::HandleAnimDbQuery] HandleAnimDbQuery anims id=a1 actor_count=2 gender_match=true orgasm=0 creatures=- has_description=1 results=125 total=970
+[08:48:22.766] [29216] [I] [] DispatchManagerMethodStrOnly: WebUI_OnResolveActorMeta
+[08:48:22.766] [29216] [I] [] HandleResolveDeviousTags id=d1 actors=2 tags= worn=false
+[08:48:22.874] [29216] [I] [InitWebUI::<lambda_1>::] onControlActorChange payload
+[08:48:22.876] [29216] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=dress
+[08:48:22.876] [29216] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=Clean Cum
+[08:48:22.885] [29216] [I] [PapyrusBindings_WebUI::HandleAnimDbQuery] HandleAnimDbQuery anims id=a2 actor_count=2 gender_match=true orgasm=0 creatures=- has_description=1 results=125 total=970
+[08:48:22.903] [29216] [I] [PapyrusBindings_WebUI::HandleAnimDbQuery] HandleAnimDbQuery anims id=a3 actor_count=-1 gender_match=false orgasm=0 creatures=- has_description=1 results=125 total=970
+[08:48:22.907] [29216] [I] [] Call_ControlActorFocus: dispatched
+[08:48:22.941] [29216] [I] [PapyrusBindings_WebUI::HandleAnimDbQuery] HandleAnimDbQuery anims id=a4 actor_count=-1 gender_match=false orgasm=0 creatures=- has_description=1 results=125 total=970
+[08:48:22.945] [29216] [I] [skyrimnet_sexlab_menu.WebUI_OnControlActorFocus] DoDo hasStripped:False
+[08:48:22.952] [29216] [I] [PapyrusBindings_WebUI::Target_Menu_Refresh] Target_Menu_Refresh hasStrippedItems=false
+[08:48:22.953] [29216] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=dress
+[08:48:22.953] [29216] [I] [ActionCatalog::`anonymous-namespace'::ResolveOptionsArray] eligibility omit type=papyrus label=Clean Cum
+[08:48:23.403] [29216] [I] [InitWebUI::<lambda_1>::] [UI layout] [verbose on,scale] viewport=3840x2160 dpr=1 zoom=1.7 ui_scale=1 baseline=1.700 engine=Magelight | #left-column=320x963@226,127 | #control-panel=320x262@226,127 | #main-panel-host=1469x1016@564,127
+[08:48:23.782] [29216] [I] [PapyrusBindings_WebUI::HandleAnimDbQuery] HandleAnimDbQuery anims id=a5 actor_count=-1 gender_match=false orgasm=0 creatures=- has_description=1 results=125 total=970
+[08:48:27.020] [29216] [I] [InitWebUI::<lambda_1>::] onWebUIHide commit=true endSession=true
+[08:48:27.020] [29216] [I] [WebUI_Visibility_HideImpl] WebUI Unfocus + Hide. anyFocus=true
+[08:48:27.020] [29216] [I] [] DispatchHandlerBondageClosed: dispatched
+[08:48:27.021] [29216] [I] [SkyrimNet_SexLab_Handler_UDNG.TM_BondageOnWebUIClosed] --- release session
+[08:48:27.508] [34300] [I] [KeyHandler::ProcessEvent] KeyHandler: key dx=0x1b has no binding
+[08:48:27.941] [7788 ] [I] [KeyHandler::ProcessEvent] KeyHandler: key dx=0x1a has no binding
+[08:48:31.058] [34300] [I] [KeyHandler::ProcessEvent] KeyHandler: key dx=0x29 has no binding
+[08:48:31.371] [29216] [I] [KeyHandler::ProcessEvent] KeyHandler: key dx=0x10 has no binding

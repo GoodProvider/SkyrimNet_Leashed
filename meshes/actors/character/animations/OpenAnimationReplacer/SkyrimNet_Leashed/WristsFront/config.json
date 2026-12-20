@@ -1,0 +1,15 @@
+{
+    "name": "Wrists in front",
+    "description": "Replaces the bound-standing offset pose while prisoner cuffs are worn. Pose by samuelga24.",
+    "priority": 2100000010,
+    "conditions": [
+        {
+            "condition": "IsWorn",
+            "requiredVersion": "1.0.0.0",
+            "Form": {
+                "pluginName": "Skyrim.esm",
+                "formID": "10E039"
+            }
+        }
+    ]
+}

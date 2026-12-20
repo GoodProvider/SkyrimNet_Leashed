@@ -22,6 +22,8 @@ namespace SkyrimNetLeashed::WebUI::Config {
     [[nodiscard]] std::string BodyPart();
     [[nodiscard]] std::string TiePoint();
     [[nodiscard]] bool StruggleEnabled();
+    // New leashes clone the rope into the world instead of equipping a Leash.esm item (leash.standalone).
+    [[nodiscard]] bool StandaloneLeash();
     [[nodiscard]] float StruggleNarrationInterval();
     [[nodiscard]] float StruggleCooldown();
     // Seconds before a struggle always ends on its own.

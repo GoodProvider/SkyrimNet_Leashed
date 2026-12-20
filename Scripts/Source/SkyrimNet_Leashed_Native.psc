@@ -27,6 +27,23 @@ Drops the recorded holder for leashed.
 Function NotifyUnleash(Actor leashed) Global Native
 
 ;/
+True while who's recorded leash is on the wrists: weapons, torches and shields are refused.
+/;
+Bool Function HandsBlocked(Actor who) Global Native
+
+;/
+Lifts that block while the wrists are being untied, before the record itself is dropped.
+/;
+Function FreeHands(Actor who) Global Native
+
+;/
+Keeps a standalone rope's mesh alive for a moment after LeashFramework lets go of it, which
+otherwise can crash the renderer. Call right before ending or replacing leashed's leash.
+Does nothing when there is no standalone rope.
+/;
+Function HoldRope(Actor leashed) Global Native
+
+;/
 Marks who as currently in the looping struggle idle, or clears that mark.
 /;
 Function NotifyStruggle(Actor who, Bool struggling) Global Native
@@ -36,6 +53,12 @@ Whether Escape struggle is on in the SkyrimNet plugin menu (leash.escape.enabled
 Unknown values use true.
 /;
 Bool Function StruggleEnabled() Global Native
+
+;/
+True when new leashes should be standalone ropes (LeashFramework.ApplyStandalone*): the plugin
+menu's leash.standalone is on (default) and LeashFramework.dll is 1.1.8 or newer.
+/;
+Bool Function StandaloneLeash() Global Native
 
 ;/
 Seconds between optional DirectNarration lines while struggling. Reads the SkyrimNet

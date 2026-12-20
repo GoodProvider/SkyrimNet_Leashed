@@ -10,6 +10,7 @@
     <folder source="Scripts" destination="Scripts"/>
     <folder source="PrismaUI" destination="PrismaUI"/>
     <folder source="Magelight" destination="Magelight"/>
+    <folder source="meshes" destination="meshes"/>
   </requiredInstallFiles>
   <installSteps order="Explicit">
     <installStep name="Optional patches">

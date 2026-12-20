@@ -1,8 +1,9 @@
 {
   "name": "skyrimnet-leashed",
-  "version-string": "0.5.2",
+  "version-string": "0.5.3",
   "dependencies": [
     "commonlibsse-ng-fork",
+    "detours",
     "directxtk",
     "glaze"
   ]

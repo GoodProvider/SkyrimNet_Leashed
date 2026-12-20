@@ -1,0 +1,21 @@
+[08:56:53.921] [12188] [I] LeashFramework v1-1-8-0
+[08:56:53.921] [12188] [I] LeashFramework loading
+[08:56:53.921] [12188] [I] Registered leash serialization
+[08:56:53.921] [12188] [I] LeashFramework loaded
+[08:57:17.121] [33708] [I] Registered LeashFramework Papyrus API
+[08:57:21.944] [23512] [I] Installed AI-controlled camera freedom hook
+[08:57:21.944] [23512] [I] Installed greeting suppression hook
+[08:57:21.944] [23512] [I] Installed player controller and NPC movement constraints
+[08:57:21.944] [23512] [I] Installed NPC and player ragdoll hold hooks
+[08:57:21.944] [23512] [I] Installed frame hooks
+[08:57:21.945] [23512] [I] Loaded menu settings
+[08:57:21.945] [23512] [I] Registered Leash Framework mod menu
+[08:57:47.932] [12188] [I] Loaded 0 persistent leash(es)
+[08:59:00.413] [33008] [I] Standalone rope: cloned 'Leash/neck_rope.nif' with 13 rope bones
+[08:59:00.413] [33008] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'applied'
+[08:59:00.413] [33008] [I] Applied leash to FE06630A
+[09:00:30.857] [25964] [I] Sent LeashFramework_OnUnleash for FE06630A with reason 'disconnected'
+[09:00:30.857] [25964] [I] Disconnected leash 00000014->FE06630A
+[09:00:53.519] [44960] [I] Standalone rope: cloned 'Leash/neck_rope.nif' with 13 rope bones
+[09:00:53.519] [44960] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'applied'
+[09:00:53.519] [44960] [I] Applied leash to FE06630A

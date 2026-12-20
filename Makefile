@@ -1,4 +1,4 @@
-VERSION=0.5.2
+VERSION=0.5.3
 NAME=SkyrimNet Leashed
 
 RELEASE_FILE=versions/SkyrimNet_Leashed ${VERSION}.7z

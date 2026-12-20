@@ -31,7 +31,7 @@ Repo root: `c:\Skyrim\dev\mods\SkyrimNet_Leashed`.
 | Release docs | [release-guide.md](release-guide.md) + [release-checkpoint.xml](release-checkpoint.xml) |
 | Changelog | [CHANGELOG.md](CHANGELOG.md), [CHANGELOG-developer.md](CHANGELOG-developer.md), [CHANGELOG-player.md](CHANGELOG-player.md) |
 | Quirks / dependency pins | [KNOWLEDGE.md](KNOWLEDGE.md) |
-| Leash Framework 1.1.4 pin | [checkpoints/leashframework-1.1.4.md](checkpoints/leashframework-1.1.4.md) (behavior notes: [1.1.3](checkpoints/leashframework-1.1.3.md)); skill `dependency_drift` |
+| Leash Framework 1.1.8 | [KNOWLEDGE.md](KNOWLEDGE.md#standalone-leashes-keep-worn-collars-2026-12-13) (standalone ropes; earlier notes: [1.1.4](checkpoints/leashframework-1.1.4.md), [1.1.3](checkpoints/leashframework-1.1.3.md)); skill `dependency_drift` |
 | SkyrimNet beta26-rc4 pin | [checkpoints/skyrimnet-beta26-rc4.md](checkpoints/skyrimnet-beta26-rc4.md) |
 
 ## Compile

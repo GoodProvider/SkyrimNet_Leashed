@@ -29,6 +29,10 @@ namespace SkyrimNetLeashed::LeashState {
     // a_tied false is a dangling (unheld) collar. A non-zero holder ignores a_tied.
     void RememberPair(RE::FormID a_holderID, RE::FormID a_leashedID, std::string_view a_kind, std::string_view a_distance, std::string_view a_bodyPart, bool a_tied);
     [[nodiscard]] bool TryGetRecorded(RE::FormID a_leashedID, RecordedPair& a_out);
+    // Any thread: true while the recorded leash is on the wrists.
+    [[nodiscard]] bool IsWristLeashed(RE::Actor* a_actor);
+    // The wrists are being untied: IsWristLeashed is false until the next RememberPair.
+    void FreeHands(RE::FormID a_leashedID);
     void ForgetLeashed(RE::FormID a_leashedID);
     void ClearPairs();
 

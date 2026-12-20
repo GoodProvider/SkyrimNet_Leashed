@@ -1,0 +1,2 @@
+SeverActionsNative.log	133733 bytes	2026-12-13 08:44:36	moved from C:\Skyrim\dev\mods\SkyrimNet_Leashed\checkpoints\2026-12-13-severactions-bug\logs\SeverActionsNative.log
+SkyrimNet_Leashed.log	5307 bytes	2026-12-13 08:44:41	moved from C:\Skyrim\dev\mods\SkyrimNet_Leashed\checkpoints\2026-12-13-severactions-bug\logs\SkyrimNet_Leashed.log

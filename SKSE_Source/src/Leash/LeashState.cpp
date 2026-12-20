@@ -174,6 +174,24 @@ namespace SkyrimNetLeashed::LeashState {
         return true;
     }
 
+    bool IsWristLeashed(RE::Actor* a_actor) {
+        if (!a_actor) {
+            return false;
+        }
+        std::lock_guard lock{g_pairMutex};
+        const auto it = g_byLeashed.find(a_actor->GetFormID());
+        // Papyrus may push "Wrists": its strings keep the casing that was interned first.
+        return it != g_byLeashed.end() && _stricmp(it->second.bodyPart.c_str(), "wrists") == 0;
+    }
+
+    void FreeHands(RE::FormID a_leashedID) {
+        std::lock_guard lock{g_pairMutex};
+        const auto it = g_byLeashed.find(a_leashedID);
+        if (it != g_byLeashed.end()) {
+            it->second.bodyPart.clear();
+        }
+    }
+
     void ForgetLeashed(RE::FormID a_leashedID) {
         std::lock_guard lock{g_pairMutex};
         g_byLeashed.erase(a_leashedID);

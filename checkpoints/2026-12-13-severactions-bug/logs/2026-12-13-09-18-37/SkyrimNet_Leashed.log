@@ -1,0 +1,61 @@
+[08:12:45.842] [7580 ] [I] SkyrimNet_Leashed v0-5-2-0
+[08:12:45.842] [7580 ] [I] SkyrimNet_Leashed loading
+[08:12:45.842] [7580 ] [I] SkyrimNet_Leashed loaded
+[08:13:09.222] [17004] [I] Registered SkyrimNet_Leashed_Native Papyrus functions
+[08:14:48.151] [25456] [I] SkyrimNet API v19 resolved
+[08:14:48.151] [25456] [I] Registered decorator 'is_leash_available'
+[08:14:48.151] [25456] [I] Registered decorator 'is_unleash_available'
+[08:14:48.152] [25456] [I] Registered decorator 'speaker_on_leash'
+[08:14:48.152] [25456] [I] Registered decorator 'leashed_nearby'
+[08:14:48.152] [25456] [I] Registered decorator 'unleashed_nearby'
+[08:14:48.152] [25456] [I] Registered decorator 'speaker_is_leashed'
+[08:14:48.152] [25456] [I] Registered decorator 'collared_nearby'
+[08:14:48.152] [25456] [I] Registered decorator 'speaker_is_struggling'
+[08:14:48.153] [25456] [I] Registered decorator 'speaker_holds_leash'
+[08:14:48.153] [25456] [I] Registered decorator 'speaker_is_down_or_pulled'
+[08:14:48.153] [25456] [I] Registered decorator 'get_speaker_held_actors'
+[08:14:48.153] [25456] [I] Registered decorator 'is_struggle_enabled'
+[08:14:48.153] [25456] [I] Registered decorator 'get_nearby_unleashed_actors'
+[08:14:48.153] [25456] [I] Registered decorator 'get_nearby_leashed_actors'
+[08:14:48.153] [25456] [I] Registered decorator 'get_speaker_leash_partners'
+[08:14:48.154] [25456] [I] Registered decorator 'leashframework_visible_pairs'
+[08:14:48.154] [25456] [I] Registered decorator 'get_nearby_collared_actors'
+[08:14:48.154] [25456] [I] Registered decorator 'get_nearby_actors'
+[08:14:48.154] [25456] [I] SkyrimNet_Leashed registered with SkyrimNet
+[08:14:48.154] [25456] [I] WebUI: Magelight host 1.11.0 acquired
+[08:14:48.154] [25456] [I] WebUI: KeyHandler sink registered
+[08:14:48.154] [25456] [I] WebUI: menu hotkey follows leash.controls.hotkey
+[08:14:48.154] [25456] [I] WebUI: not VR, controller chord skipped
+[08:14:49.540] [7580 ] [I] StateCache: first queued refresh ran on thread 7580 (plugin load thread 7580)
+[08:14:53.735] [7580 ] [I] WebUI: game ready
+[08:14:53.735] [7580 ] [I] WebUI: not VR, controller chord skipped
+[08:15:11.513] [ 612 ] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 612, plugin load thread 7580)
+[08:15:11.544] [ 612 ] [I] StateCache: refresh took 31 ms for 22 actors
+[08:16:12.203] [29848] [W] StateCache: 65 queued refresh(es) ran off the main thread since the last report (last on thread 29848, plugin load thread 7580)
+[08:17:12.217] [7580 ] [W] StateCache: 42 queued refresh(es) ran off the main thread since the last report (last on thread 17480, plugin load thread 7580)
+[08:18:12.238] [7580 ] [W] StateCache: 44 queued refresh(es) ran off the main thread since the last report (last on thread 31952, plugin load thread 7580)
+[08:18:47.852] [31952] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:19:03.333] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::LeashedToHolder (7 args)
+[08:19:12.278] [29848] [W] StateCache: 24 queued refresh(es) ran off the main thread since the last report (last on thread 29848, plugin load thread 7580)
+[08:19:40.167] [21048] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:20:12.285] [7580 ] [W] StateCache: 19 queued refresh(es) ran off the main thread since the last report (last on thread 612, plugin load thread 7580)
+[08:21:17.554] [23336] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 23336, plugin load thread 7580)
+[08:21:19.004] [23336] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:21:22.139] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::UnleashTargetExecute (2 args)
+[08:21:44.964] [ 612 ] [I] WebUI: crosshair Valga Vinicia 0003A198
+[08:21:48.981] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::LeashedToHolder (7 args)
+[08:22:01.577] [ 612 ] [I] InjuryEngine: installed=true
+[08:22:01.840] [21048] [I] InjuryEngine: falling x2 on 0003A198 narrate=true
+[08:22:03.359] [ 612 ] [I] InjuryEngine: leash_dragging x1 on 0003A198 narrate=false
+[08:22:15.271] [17480] [I] WebUI: crosshair Valga Vinicia 0003A198
+[08:22:16.289] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::UnleashTargetExecute (2 args)
+[08:22:17.583] [21048] [W] StateCache: 68 queued refresh(es) ran off the main thread since the last report (last on thread 21048, plugin load thread 7580)
+[08:22:25.445] [ 612 ] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:22:32.117] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::LeashedToHolder (7 args)
+[08:23:15.183] [ 612 ] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:23:16.390] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::UnleashTargetExecute (2 args)
+[08:23:17.596] [29848] [W] StateCache: 44 queued refresh(es) ran off the main thread since the last report (last on thread 29848, plugin load thread 7580)
+[08:23:47.603] [23336] [I] StateCache: refresh took 77 ms for 24 actors
+[08:24:03.637] [29848] [I] WebUI: crosshair Anerchel 1A30FB89
+[08:24:06.928] [7580 ] [I] WebUI: dispatched SkyrimNet_Leashed_Actions::LeashedToHolder (7 args)
+[08:24:17.627] [ 612 ] [W] StateCache: 48 queued refresh(es) ran off the main thread since the last report (last on thread 612, plugin load thread 7580)

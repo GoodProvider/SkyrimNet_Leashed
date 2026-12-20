@@ -1,6 +1,6 @@
 plugin:
   name: "SkyrimNet_Leashed"
-  version: "0.5.2"
+  version: "0.5.3"
   description: "Leash Framework-SkyrimNet integration"
   icon: "🪢"
 
@@ -190,6 +190,13 @@ schema:
       min: 0
       max: 60
       defaultValue: 5
+      category: "Leash"
+
+    - name: "Keep worn collars (standalone leash)"
+      path: "leash.standalone"
+      type: "bool"
+      description: "When the leashed actor already wears something where the leash would go (e.g. a Devious Devices collar), attach a plain chain and keep that item on. Off: the leash replaces it. Actors with nothing there get the normal leash. Wrist leashes also use the plain chain. Letting such a leash hang releases it. Needs Leash Framework 1.1.8 or newer."
+      defaultValue: true
       category: "Leash"
 
     - name: "Enable struggle"

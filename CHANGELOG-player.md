@@ -1,3 +1,16 @@
+## [0.5.3](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.3)
+
+- Collars from Devious Devices stay on when leashed (needs Leash Framework 1.1.8 or newer).
+- New setting **Keep worn collars (standalone leash)**, on by default.
+- Wrist leash: hands are tied in front (needs Open Animation Replacer).
+- Wrist leash: no weapons, torches or shields until unleashed; held items are then given back.
+- Neck and waist leashes now start at the collar or the front of the waist.
+- Another mod's leash mesh (e.g. Diary of Mine) counts as a leash, and **unleash** removes it.
+- Actors held on a leash by another mod can no longer be re-leashed or taken.
+- SexLab Target Menu leash panel: **unleash** is preselected for a leashed actor.
+- Guards against a crash when unleashing.
+- SeverActions outfits should no longer take the leash off (restart the game after installing).
+
 ## [0.5.2](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.2)
 
 - Leash panels: **unleash** now always takes the collar off; it no longer sometimes stays dangling.

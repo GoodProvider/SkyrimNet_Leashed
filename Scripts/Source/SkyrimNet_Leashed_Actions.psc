@@ -11,6 +11,11 @@ String[] CachedDistances
 String[] CachedStyles
 Bool[] CachedTied
 Int[] CachedArmorCounts
+; True for a standalone rope (LeashFramework.ApplyStandalone*): no Leash.esm item was equipped.
+Bool[] CachedStandalone
+; What StripHands took out of each hand (weapon, torch, shield or spell); given back when the wrists are untied.
+Form[] StrippedLeft
+Form[] StrippedRight
 Float[] LastPullTimes
 Float[] LastTautTimes
 Actor[] SuppressActors
@@ -36,6 +41,9 @@ Float[] DownedLastDragEvent
 Bool DeviceHiderHintShown
 ; Set by TryApplyToHolder when the mesh was fine but LeashFramework's apply returned false.
 Bool FrameworkRefused
+; Set by ApplyDangling when standalone mode found the dangling mesh's slot taken (e.g. a DD collar)
+; and released the leash instead of hanging it.
+Bool DanglingBlocked
 ; DHLP (dhlp-Suspend / dhlp-Resume): another mod has suspended others for a player scene.
 Bool DhlpSuspended
 ; Our own player sequences: open holds, and whether the Suspend in force is ours.
@@ -282,8 +290,14 @@ Function RepushStruggling()
     RefreshUpdates()
 EndFunction
 
-String Function LeashBoneMatch()
-    return "Leash1"
+; Leash Framework holds the first matching bone still and swings the rest. The worn neck and waist
+; meshes have an extra Leash1_0 inside the torso, so match from Leash1_1_1, at the loop. The hand
+; chains really start at Leash1_0. The world chains only have Leash1_1_*.
+String Function LeashBoneMatch(String kind, String bodyPart)
+    if IsHolderOwnedKind(kind) || NormalizeBodyPart(bodyPart) == "wrists"
+        return "Leash1"
+    endif
+    return "Leash1_1"
 EndFunction
 
 ; Papyrus requires a literal array size, so this is the one place the cache length lives.
@@ -309,6 +323,13 @@ Function EnsureCache()
     endif
     if CachedArmorCounts.Length != CacheSize()
         CachedArmorCounts = new Int[32]
+    endif
+    if CachedStandalone.Length != CacheSize()
+        CachedStandalone = new Bool[32]
+    endif
+    if StrippedLeft.Length != CacheSize()
+        StrippedLeft = new Form[32]
+        StrippedRight = new Form[32]
     endif
     if LastTautTimes.Length != CacheSize()
         LastTautTimes = new Float[32]
@@ -793,6 +814,104 @@ String[] Function LeashFallbacks(String id)
     return r
 EndFunction
 
+; True when the leash should be a standalone rope: worn on the wrists, or the equipped mesh would
+; knock off what the leashed actor wears in its slot (e.g. a DD collar) or be hidden by DD.
+; Otherwise the equipped mesh, with its own loop, is the right one.
+Bool Function WantsStandalone(Actor leashed, String kind, String bodyPart, String leashDistance)
+    if leashed == None || IsHolderOwnedKind(kind) || !SkyrimNet_Leashed_Native.StandaloneLeash()
+        return false
+    endif
+    String b = NormalizeBodyPart(bodyPart)
+    if b == ""
+        b = "neck"
+    endif
+    if b == "wrists"
+        return true
+    endif
+    return LeashSlotTaken(leashed, ArmorForKind(kind, b, leashDistance)) || DDHidesLeash(leashed, LeashIdFor(kind, b))
+EndFunction
+
+; Standalone rope NIF (LeashFramework.ApplyStandalone*), length by distance (same mapping as
+; ArmorForWrists). Only the loop-less world chains work: the worn neck / body meshes have a loop
+; skinned to bones inside the NIF, which lands beside the neck when nothing is equipped.
+String Function StandaloneModelFor(String leashDistance)
+    String d = NormalizeDistance(leashDistance)
+    if d == "long"
+        return "Leash/world_chain_xlong.nif"
+    elseif d == "middle"
+        return "Leash/world_chain_long.nif"
+    endif
+    return "Leash/world_chain.nif"
+EndFunction
+
+; Bone on the leashed actor where the standalone rope's first bone attaches.
+String Function StandaloneAttachBoneFor(String bodyPart)
+    String b = NormalizeBodyPart(bodyPart)
+    if b == "waist"
+        return "NPC Spine1 [Spn1]"
+    elseif b == "wrists"
+        return "NPC R Hand [RHnd]"
+    endif
+    return "NPC Neck [Neck]"
+EndFunction
+
+; Offset from StandaloneAttachBoneFor, in that bone's local space (Y forward, Z up), to the front of
+; the body. Taken from where the worn meshes start their rope (Leash1_1_1) on the XPMSE female skeleton.
+Float Function StandaloneOffsetY(String bodyPart)
+    String b = NormalizeBodyPart(bodyPart)
+    if b == "waist"
+        return 13.0
+    elseif b == "wrists"
+        return 0.0
+    endif
+    return 8.0
+EndFunction
+
+Float Function StandaloneOffsetZ(String bodyPart)
+    String b = NormalizeBodyPart(bodyPart)
+    if b == "waist"
+        return 2.3
+    elseif b == "wrists"
+        return 0.0
+    endif
+    return 1.5
+EndFunction
+
+; One of Leash.esm's seven leash meshes (ids as in WearsLeashArmorGlobal).
+Bool Function IsLeashEsmArmor(Armor item)
+    if item == None
+        return false
+    endif
+    Int[] ids = new Int[7]
+    ids[0] = 0x806
+    ids[1] = 0x2CE
+    ids[2] = 0x804
+    ids[3] = 0x800
+    ids[4] = 0xD69
+    ids[5] = 0x1
+    ids[6] = 0x3
+    Int i = 0
+    while i < ids.Length
+        if item == Game.GetFormFromFile(ids[i], "Leash.esm") as Armor
+            return true
+        endif
+        i += 1
+    endwhile
+    return false
+EndFunction
+
+; True when who wears something other than a leash mesh in leashArmor's slot (e.g. a DD collar).
+Bool Function LeashSlotTaken(Actor who, Armor leashArmor)
+    if who == None || leashArmor == None
+        return false
+    endif
+    Armor worn = who.GetWornForm(leashArmor.GetSlotMask()) as Armor
+    if worn == None || worn == leashArmor || IsLeashEsmArmor(worn)
+        return false
+    endif
+    return worn != SkyrimNet_Leashed_Native.ForeignLeashMesh(who)
+EndFunction
+
 Armor Function PrisonerCuffsArmor()
     return Game.GetFormFromFile(0x10E039, "Skyrim.esm") as Armor
 EndFunction
@@ -806,8 +925,125 @@ Idle Function BoundStandingCutIdle()
     return Game.GetFormFromFile(0x109B6A, "Skyrim.esm") as Idle
 EndFunction
 
+; Empties both hands and sheathes, retrying while the engine catches up (as zadLibs.stripweapons).
+; The native EquipBlock keeps weapons, torches and shields off afterwards.
+; blocked: the native block was on when the bind started; stop if the wrists are untied meanwhile.
+Function StripHands(Actor who, Bool blocked)
+    Int tries = 0
+    while tries < 10
+        if blocked && !SkyrimNet_Leashed_Native.HandsBlocked(who)
+            return
+        endif
+        Bool busy = false
+        Int hand = 0
+        while hand < 2
+            Spell held = who.GetEquippedSpell(hand)
+            Form item = who.GetEquippedObject(hand)
+            if held
+                RememberStripped(who, held, hand)
+                who.UnequipSpell(held, hand)
+                busy = true
+            elseif item && !IsLeashEsmArmor(item as Armor) && item != SkyrimNet_Leashed_Native.ForeignLeashMesh(who)
+                RememberStripped(who, item, hand)
+                who.UnequipItem(item, false, true)
+                busy = true
+            endif
+            hand += 1
+        endwhile
+        if who.IsWeaponDrawn() && !SkyrimNet_Leashed_Native.IsKnockedDown(who)
+            who.SheatheWeapon()
+            busy = true
+        endif
+        if !busy
+            return
+        endif
+        Utility.Wait(0.1)
+        tries += 1
+    endwhile
+    Debug.Trace("[SkyrimNet_Leashed] StripHands gave up on " + ActorLabel(who) + ": left=" + who.GetEquippedObject(0) + " right=" + who.GetEquippedObject(1) + " drawn=" + who.IsWeaponDrawn())
+EndFunction
+
+; hand: 0 left, 1 right. The first item wins: a later bind (get-up, load) must not overwrite it.
+Function RememberStripped(Actor who, Form item, Int hand)
+    Int i = FindLeashedIndex(who)
+    if i < 0
+        return
+    endif
+    if hand == 0
+        if StrippedLeft[i] == None
+            StrippedLeft[i] = item
+        endif
+    elseif StrippedRight[i] == None
+        StrippedRight[i] = item
+    endif
+EndFunction
+
+; Gives back what StripHands took. Safe to call twice.
+Function RestoreHands(Actor who)
+    ; Our own equip block would refuse the items.
+    SkyrimNet_Leashed_Native.FreeHands(who)
+    Int i = FindLeashedIndex(who)
+    if i < 0
+        return
+    endif
+    Form left = StrippedLeft[i]
+    Form right = StrippedRight[i]
+    StrippedLeft[i] = None
+    StrippedRight[i] = None
+    if (left == None && right == None) || who.IsDead()
+        return
+    endif
+    ; A two-handed weapon can be reported in both hands.
+    if left && left == right && !(left as Spell) && (!IsOneHanded(left) || who.GetItemCount(left) < 2)
+        left = None
+    endif
+    Debug.Trace("[SkyrimNet_Leashed] RestoreHands " + ActorLabel(who) + ": left=" + left + " right=" + right)
+    RestoreHand(who, right, 1)
+    RestoreHand(who, left, 0)
+EndFunction
+
+Bool Function IsOneHanded(Form item)
+    Weapon w = item as Weapon
+    if w == None
+        return false
+    endif
+    Int type = w.GetWeaponType()
+    ; 1-4 sword, dagger, war axe, mace; 8 staff.
+    return (type >= 1 && type <= 4) || type == 8
+EndFunction
+
+Function RestoreHand(Actor who, Form item, Int hand)
+    if item == None
+        return
+    endif
+    Spell held = item as Spell
+    if held
+        if who.HasSpell(held)
+            who.EquipSpell(held, hand)
+        endif
+        return
+    endif
+    if who.GetItemCount(item) < 1
+        return
+    endif
+    ; EquipItemEx slots: 0 the item's own, 1 right hand, 2 left hand.
+    Int slot = 0
+    if IsOneHanded(item)
+        slot = 2 - hand
+    endif
+    who.EquipItemEx(item, slot, false, false)
+EndFunction
+
 Function ApplyWristBind(Actor leashed)
     if leashed == None
+        return
+    endif
+    ; The waits below yield: stop if the wrist leash ends meanwhile.
+    Bool recorded = CachedBodyPart(leashed) == "wrists"
+    Bool blocked = SkyrimNet_Leashed_Native.HandsBlocked(leashed)
+    ; A drawn weapon drops the bound pose.
+    StripHands(leashed, blocked)
+    if WristBindEnded(leashed, recorded, blocked)
         return
     endif
     Armor cuffs = PrisonerCuffsArmor()
@@ -822,9 +1058,20 @@ Function ApplyWristBind(Actor leashed)
         if !leashed.IsEquipped(cuffs)
             leashed.EquipItem(cuffs, true, true)
         endif
+        ; Our hands-in-front pose (OpenAnimationReplacer/SkyrimNet_Leashed) needs the cuffs on before the idle starts.
+        Int tries = 0
+        while tries < 10 && !leashed.IsEquipped(cuffs)
+            Utility.Wait(0.1)
+            tries += 1
+        endwhile
+        if WristBindEnded(leashed, recorded, blocked)
+            return
+        endif
     else
         Debug.Trace("[SkyrimNet_Leashed] ApplyWristBind missing PrisonerCuffsPlayer 0x10E039")
     endif
+    ; Ends a pose that started before the cuffs were on (e.g. hands behind the back from an older save).
+    Debug.SendAnimationEvent(leashed, "OffsetStop")
     Idle boundIdle = BoundStandingIdle()
     Bool played = false
     if boundIdle
@@ -835,10 +1082,16 @@ Function ApplyWristBind(Actor leashed)
     endif
 EndFunction
 
+Bool Function WristBindEnded(Actor leashed, Bool recorded, Bool blocked)
+    return (recorded && CachedBodyPart(leashed) != "wrists") || (blocked && !SkyrimNet_Leashed_Native.HandsBlocked(leashed))
+EndFunction
+
 Function ClearWristBind(Actor leashed)
     if leashed == None
         return
     endif
+    ; First, so a bind still running stops before it ties the wrists again.
+    SkyrimNet_Leashed_Native.FreeHands(leashed)
     UnregisterForAnimationEvent(leashed, "GetUpEnd")
     Idle cutIdle = BoundStandingCutIdle()
     Bool cut = false
@@ -850,15 +1103,15 @@ Function ClearWristBind(Actor leashed)
     endif
     leashed.SetRestrained(false)
     Armor cuffs = PrisonerCuffsArmor()
-    if cuffs == None
-        return
+    if cuffs
+        if leashed.IsEquipped(cuffs)
+            leashed.UnequipItem(cuffs, false, true)
+        endif
+        if leashed.GetItemCount(cuffs) > 0
+            leashed.RemoveItem(cuffs, 1, true)
+        endif
     endif
-    if leashed.IsEquipped(cuffs)
-        leashed.UnequipItem(cuffs, false, true)
-    endif
-    if leashed.GetItemCount(cuffs) > 0
-        leashed.RemoveItem(cuffs, 1, true)
-    endif
+    RestoreHands(leashed)
 EndFunction
 
 Int Function EquipTypeArmor(Actor meshOwner, Armor leashArmor)
@@ -1232,7 +1485,7 @@ Function PulseDragEvent(Actor who, Actor holder, Int i, Float now)
     SkyrimNetApi.RegisterShortLivedEvent("leash_drag_" + who.GetFormID(), "leash", content, "", (interval * 1000.0) as Int + 500, who, target)
 EndFunction
 
-Function RememberPair(Actor holder, Actor leashed, String kind, String bodyPart, String style, String leashDistance, Bool tied, Int armorCount = -1)
+Function RememberPair(Actor holder, Actor leashed, String kind, String bodyPart, String style, String leashDistance, Bool tied, Int armorCount = -1, Bool standalone = false)
     if leashed == None
         return
     endif
@@ -1259,6 +1512,7 @@ Function RememberPair(Actor holder, Actor leashed, String kind, String bodyPart,
     CachedStyles[i] = style
     CachedDistances[i] = leashDistance
     CachedTied[i] = holder == None && tied
+    CachedStandalone[i] = standalone
     if armorCount >= 0
         Bool sameMesh = existed && prevKind == kind && prevBody == bodyPart && prevDistance == leashDistance
         if !sameMesh
@@ -1274,6 +1528,10 @@ Function ForgetPair(Actor leashed)
     if i < 0
         return
     endif
+    ; A failed re-leash gets here without ClearWristBind.
+    if StrippedLeft[i] || StrippedRight[i]
+        RestoreHands(leashed)
+    endif
     CachedLeashed[i] = None
     CachedHolders[i] = None
     CachedKinds[i] = ""
@@ -1282,6 +1540,7 @@ Function ForgetPair(Actor leashed)
     CachedStyles[i] = ""
     CachedTied[i] = false
     CachedArmorCounts[i] = 0
+    CachedStandalone[i] = false
     LastPullTimes[i] = 0.0
     LastTautTimes[i] = 0.0
     UnwatchDowned(leashed)
@@ -1353,6 +1612,14 @@ Bool Function CachedIsTied(Actor leashed)
     return false
 EndFunction
 
+Bool Function CachedIsStandalone(Actor leashed)
+    Int i = FindLeashedIndex(leashed)
+    if i >= 0
+        return CachedStandalone[i]
+    endif
+    return false
+EndFunction
+
 Int Function CachedArmorCount(Actor leashed)
     Int i = FindLeashedIndex(leashed)
     if i >= 0
@@ -1371,6 +1638,10 @@ Int Function OwnedArmorCount(Actor holder, Actor leashed, String kind, String bo
 EndFunction
 
 String Function DetectKind(Actor holder, Actor leashed)
+    ; A standalone rope is not worn, so only the record knows what it is.
+    if leashed && CachedIsStandalone(leashed) && CachedKind(leashed) != ""
+        return CachedKind(leashed)
+    endif
     Armor shieldArmor = ArmorForKind("holder_shield", "waist", "")
     if holder && shieldArmor && holder.IsEquipped(shieldArmor)
         return "holder_shield"
@@ -1409,6 +1680,9 @@ String Function DetectKind(Actor holder, Actor leashed)
 EndFunction
 
 String Function DetectBodyPart(Actor holder, Actor leashed)
+    if leashed && CachedIsStandalone(leashed) && CachedBodyPart(leashed) != ""
+        return CachedBodyPart(leashed)
+    endif
     Armor shieldArmor = ArmorForKind("holder_shield", "waist", "")
     ; Leashed-worn hand-chain armors are the wrists body part, not holder_shield.
     if ActorWearsWristChain(leashed)
@@ -1475,6 +1749,14 @@ String Function ResolveDistance(Actor leashed, String leashDistance)
 EndFunction
 
 Function UnequipPairArmor(Actor holder, Actor leashed, String kind, String bodyPart)
+    ; A standalone rope equipped nothing: never run the count-restoring unequip on real items.
+    if CachedIsStandalone(leashed)
+        UnequipForeignLeashMesh(leashed, "unequipped")
+        if CachedBodyPart(leashed) == "wrists"
+            ClearWristBind(leashed)
+        endif
+        return
+    endif
     String wornKind = DetectKind(holder, leashed)
     String wornBody = DetectBodyPart(holder, leashed)
     if wornKind != ""
@@ -1494,7 +1776,10 @@ Function UnequipPairArmor(Actor holder, Actor leashed, String kind, String bodyP
     UnequipTypeArmor(meshOwner, ArmorForKind(kind, bodyPart, CachedDistance(leashed)), keepCount)
 EndFunction
 
-Function UnequipStaleBodyArmor(Actor leashed, String kind, String bodyPart, String leashDistance)
+; nextStandalone: the next leash is a standalone rope, so every mesh of the previous one comes off.
+Function UnequipStaleBodyArmor(Actor leashed, String kind, String bodyPart, String leashDistance, Bool nextStandalone = false)
+    ; Every apply comes through here, and LeashFramework drops the old rope when the new leash goes on.
+    SkyrimNet_Leashed_Native.HoldRope(leashed)
     UnequipForeignLeashMesh(leashed, "adopted")
     String prevKind = CachedKind(leashed)
     String prevBody = CachedBodyPart(leashed)
@@ -1504,6 +1789,19 @@ Function UnequipStaleBodyArmor(Actor leashed, String kind, String bodyPart, Stri
     String nextBody = NormalizeBodyPart(bodyPart)
     if prevBody == "wrists" && nextBody != "wrists"
         ClearWristBind(leashed)
+    endif
+    if CachedIsStandalone(leashed)
+        return
+    endif
+    if nextStandalone
+        Actor staleOwner = MeshOwnerFor(CachedHolder(leashed), leashed, prevKind)
+        Int staleCount = CachedArmorCount(leashed)
+        if prevBody == "wrists"
+            UnequipWristChainArmors(staleOwner, None, staleCount)
+        else
+            UnequipTypeArmor(staleOwner, ArmorForKind(prevKind, prevBody, CachedDistance(leashed)), staleCount)
+        endif
+        return
     endif
     Armor prevArmor = ArmorForKind(prevKind, prevBody, CachedDistance(leashed))
     Armor nextArmor = ArmorForKind(kind, bodyPart, leashDistance)
@@ -1663,6 +1961,13 @@ String Function ApplyToHolder(Actor holder, Actor leashed, String style, String 
         Debug.Trace("[SkyrimNet_Leashed] ApplyToHolder refused: " + ActorLabel(holder) + " cannot leash themselves")
         return ""
     endif
+    Bool triedStandalone = WantsStandalone(leashed, kind, bodyPart, leashDistance)
+    if triedStandalone
+        if TryApplyStandaloneToHolder(holder, leashed, style, leashDistance, bodyPart)
+            return LeashIdFor("chain", bodyPart)
+        endif
+        Debug.Trace("[SkyrimNet_Leashed] ApplyToHolder standalone rope failed; using the equipped leash")
+    endif
     String requested = LeashIdFor(kind, bodyPart)
     if TryApplyToHolder(holder, leashed, style, leashDistance, kind, bodyPart)
         return requested
@@ -1681,6 +1986,13 @@ String Function ApplyToHolder(Actor holder, Actor leashed, String style, String 
         String k = LeashIdKind(id)
         Actor owner = MeshOwnerFor(holder, leashed, k)
         Bool idHidden = DDHidesLeash(owner, id)
+        ; The fallback mesh would hit the same worn collar (e.g. holder_shield failed): rope first.
+        if !triedStandalone && WantsStandalone(leashed, k, LeashIdBody(id), leashDistance)
+            triedStandalone = true
+            if TryApplyStandaloneToHolder(holder, leashed, style, leashDistance, LeashIdBody(id))
+                return LeashIdFor("chain", LeashIdBody(id))
+            endif
+        endif
         if requestedHidden && !idHidden && id == "holder_shield" && PlayerInFirstPerson(owner)
             ; The hand chain is the only mesh DD leaves visible; it needs third-person 3D.
             if SkyrimNet_Leashed_Native.IsVR()
@@ -1709,6 +2021,36 @@ String Function ApplyToHolder(Actor holder, Actor leashed, String style, String 
         NarrateMeshFailed(holder, leashed, requested)
     endif
     return ""
+EndFunction
+
+; Standalone rope from the leashed actor's body to the holder's left hand. Equips nothing, so a
+; worn collar (e.g. Devious Devices) stays on. False leaves no record; the caller falls back.
+Bool Function TryApplyStandaloneToHolder(Actor holder, Actor leashed, String style, String leashDistance, String bodyPart)
+    bodyPart = NormalizeBodyPart(bodyPart)
+    if bodyPart == ""
+        bodyPart = "neck"
+    endif
+    ; The only loop-less rope meshes are chains.
+    String kind = "chain"
+    String model = StandaloneModelFor(leashDistance)
+    String attach = StandaloneAttachBoneFor(bodyPart)
+    UnequipStaleBodyArmor(leashed, kind, bodyPart, leashDistance, true)
+    RememberPair(holder, leashed, kind, bodyPart, style, leashDistance, false, 0, true)
+    MarkSuppressed(leashed)
+    Debug.Trace("[SkyrimNet_Leashed] ApplyToHolder standalone holder=" + ActorLabel(holder) + " leashed=" + ActorLabel(leashed) + " kind=" + kind + " body=" + bodyPart + " distance=" + leashDistance + " model=" + model)
+    Bool ok = LeashFramework.ApplyStandaloneLeash(holder, leashed, model, attach, "", LeashBoneMatch(kind, bodyPart), DistanceMin(leashDistance), DistanceMax(leashDistance), true, false, 0.0, StandaloneOffsetY(bodyPart), StandaloneOffsetZ(bodyPart))
+    if !ok
+        Debug.Trace("[SkyrimNet_Leashed] ApplyStandaloneLeash returned false (see LeashFramework.log)")
+        ForgetPair(leashed)
+        return false
+    endif
+    ; Always give slack: the holder can keep walking once the rope is fully extended.
+    LeashFramework.SetPreventOverstretchOverride(leashed, 0)
+    SkyrimNet_Leashed_Native.NotifyLeash(holder, leashed, kind, leashDistance, bodyPart, false)
+    if bodyPart == "wrists"
+        ApplyWristBind(leashed)
+    endif
+    return true
 EndFunction
 
 Bool Function TryApplyToHolder(Actor holder, Actor leashed, String style, String leashDistance, String kind, String bodyPart)
@@ -1740,9 +2082,9 @@ Bool Function TryApplyToHolder(Actor holder, Actor leashed, String style, String
     Float maxLen = DistanceMax(leashDistance)
     Bool ok = false
     if IsHolderOwnedKind(kind)
-        ok = LeashFramework.ApplyHolderOwnedLeashToBone(holder, leashed, bone, bone, LeashBoneMatch(), minLen, maxLen, true, 0.0, 0.0, 0.0, 2)
+        ok = LeashFramework.ApplyHolderOwnedLeashToBone(holder, leashed, bone, bone, LeashBoneMatch(kind, bodyPart), minLen, maxLen, true, 0.0, 0.0, 0.0, 2)
     else
-        ok = LeashFramework.ApplyLeashToHand(holder, leashed, bone, LeashBoneMatch(), minLen, maxLen, true, false)
+        ok = LeashFramework.ApplyLeashToHand(holder, leashed, bone, LeashBoneMatch(kind, bodyPart), minLen, maxLen, true, false)
     endif
     if !ok
         Debug.Trace("[SkyrimNet_Leashed] ApplyToHolder returned false")
@@ -1773,6 +2115,7 @@ Function DisconnectFramework(Actor leashed)
         return
     endif
     Actor holder = LeashFramework.GetLeashHolder(leashed)
+    SkyrimNet_Leashed_Native.HoldRope(leashed)
     if holder
         LeashFramework.DisconnectLeash(holder, leashed)
     else
@@ -1790,9 +2133,23 @@ Bool Function ApplyDangling(Actor leashed, String style, String leashDistance, S
         bodyPart = "neck"
     endif
     kind = KindForBodyPart(kind, bodyPart)
+    Armor leashArmor = ArmorForKind(kind, bodyPart, leashDistance)
+    DanglingBlocked = false
+    ; Standalone mode never knocks a worn collar off to hang a leash: release the leash instead.
+    if SkyrimNet_Leashed_Native.StandaloneLeash() && LeashSlotTaken(leashed, leashArmor)
+        DanglingBlocked = true
+        Debug.Trace("[SkyrimNet_Leashed] ApplyDangling slot taken on " + ActorLabel(leashed) + " by " + leashed.GetWornForm(leashArmor.GetSlotMask()).GetName() + "; releasing the leash")
+        MarkSuppressed(leashed)
+        DisconnectFramework(leashed)
+        if FindLeashedIndex(leashed) >= 0
+            UnequipPairArmor(CachedHolder(leashed), leashed, CachedKind(leashed), CachedBodyPart(leashed))
+            ForgetPair(leashed)
+        endif
+        SkyrimNet_Leashed_Native.NotifyUnleash(leashed)
+        return false
+    endif
     MarkSuppressed(leashed)
     DisconnectFramework(leashed)
-    Armor leashArmor = ArmorForKind(kind, bodyPart, leashDistance)
     UnequipStaleBodyArmor(leashed, kind, bodyPart, leashDistance)
     Int keepCount = EquipTypeArmor(leashed, leashArmor)
     RememberPair(None, leashed, kind, bodyPart, style, leashDistance, false, keepCount)
@@ -1820,6 +2177,12 @@ String Function ApplyToTiePoint(Actor leashed, String style, String leashDistanc
         bodyPart = LeashIdBody(requested)
         Debug.Trace("[SkyrimNet_Leashed] ApplyToTiePoint holder_shield needs a holder; using " + requested)
     endif
+    if WantsStandalone(leashed, kind, bodyPart, leashDistance)
+        if TryApplyStandaloneToTiePoint(leashed, style, leashDistance, bodyPart, tiePoint)
+            return LeashIdFor("chain", bodyPart)
+        endif
+        Debug.Trace("[SkyrimNet_Leashed] ApplyToTiePoint standalone rope failed; using the equipped leash")
+    endif
     ; Every tie-point mesh is worn by the leashed actor; on a DD-bound NPC skip the ones the hider hides.
     if DDHidesLeash(leashed, requested)
         Debug.Trace("[SkyrimNet_Leashed] ApplyToTiePoint skipping " + requested + ": DD hider hides it on " + ActorLabel(leashed))
@@ -1845,6 +2208,41 @@ String Function ApplyToTiePoint(Actor leashed, String style, String leashDistanc
     endwhile
     NarrateMeshFailed(None, leashed, requested)
     return ""
+EndFunction
+
+Bool Function TryApplyStandaloneToTiePoint(Actor leashed, String style, String leashDistance, String bodyPart, String tiePoint)
+    if leashed == None
+        return false
+    endif
+    Cell parentCell = leashed.GetParentCell()
+    if parentCell == None
+        return false
+    endif
+    bodyPart = NormalizeBodyPart(bodyPart)
+    if bodyPart == ""
+        bodyPart = "neck"
+    endif
+    ; The only loop-less rope meshes are chains.
+    String kind = "chain"
+    String model = StandaloneModelFor(leashDistance)
+    String attach = StandaloneAttachBoneFor(bodyPart)
+    UnequipStaleBodyArmor(leashed, kind, bodyPart, leashDistance, true)
+    RememberPair(None, leashed, kind, bodyPart, style, leashDistance, true, 0, true)
+    MarkSuppressed(leashed)
+    Float[] xyz = new Float[3]
+    OffsetTiePoint(leashed, tiePoint, xyz)
+    Debug.Trace("[SkyrimNet_Leashed] ApplyToTiePoint standalone leashed=" + ActorLabel(leashed) + " kind=" + kind + " body=" + bodyPart + " distance=" + leashDistance + " model=" + model)
+    Bool ok = LeashFramework.ApplyStandaloneLeashAtPosition(leashed, parentCell, xyz[0], xyz[1], xyz[2], model, attach, "", LeashBoneMatch(kind, bodyPart), DistanceMin(leashDistance), DistanceMax(leashDistance), true, 0.0, StandaloneOffsetY(bodyPart), StandaloneOffsetZ(bodyPart))
+    if !ok
+        Debug.Trace("[SkyrimNet_Leashed] ApplyStandaloneLeashAtPosition returned false (see LeashFramework.log)")
+        ForgetPair(leashed)
+        return false
+    endif
+    SkyrimNet_Leashed_Native.NotifyLeash(None, leashed, kind, leashDistance, bodyPart, true)
+    if bodyPart == "wrists"
+        ApplyWristBind(leashed)
+    endif
+    return true
 EndFunction
 
 Bool Function TryApplyToTiePoint(Actor leashed, String style, String leashDistance, String kind, String bodyPart, String tiePoint)
@@ -1878,7 +2276,7 @@ Bool Function TryApplyToTiePoint(Actor leashed, String style, String leashDistan
     Float[] xyz = new Float[3]
     OffsetTiePoint(leashed, tiePoint, xyz)
     String bone = ParentBoneFor(kind, bodyPart)
-    Bool ok = LeashFramework.ApplyLeashAtPosition(leashed, parentCell, xyz[0], xyz[1], xyz[2], bone, LeashBoneMatch(), DistanceMin(leashDistance), DistanceMax(leashDistance), true)
+    Bool ok = LeashFramework.ApplyLeashAtPosition(leashed, parentCell, xyz[0], xyz[1], xyz[2], bone, LeashBoneMatch(kind, bodyPart), DistanceMin(leashDistance), DistanceMax(leashDistance), true)
     if !ok
         Debug.Trace("[SkyrimNet_Leashed] ApplyToTiePoint returned false")
         UnequipTypeArmor(leashed, leashArmor, keepCount)
@@ -2046,6 +2444,9 @@ Function LeashedToHolderApply(Actor subject, Actor leashed, Actor holder, String
         kind = KindForDangling(kind)
         if !ApplyDangling(leashed, style, distance, kind, bodyPart)
             Debug.Trace("[SkyrimNet_Leashed] LeashedToHolder dangling failed for " + ActorLabel(leashed))
+            if DanglingBlocked
+                Debug.Notification("The leash can't hang from " + Possessive(leashed) + " " + bodyPart + ": something is already worn there.")
+            endif
             return
         endif
         NarrateApply(subject, leashed, None, style, distance, kind, bodyPart)
@@ -2056,8 +2457,11 @@ Function LeashedToHolderApply(Actor subject, Actor leashed, Actor holder, String
         Debug.Trace("[SkyrimNet_Leashed] LeashedToHolder failed for " + ActorLabel(holder) + " -> " + ActorLabel(leashed))
         return
     endif
-    ; A fallback leash went on: narrate that one, not the requested one.
-    if used != LeashIdFor(kind, bodyPart)
+    ; Another leash went on (standalone chain or a fallback): narrate that one, not the requested one.
+    if CachedIsStandalone(leashed)
+        kind = CachedKind(leashed)
+        bodyPart = CachedBodyPart(leashed)
+    elseif used != LeashIdFor(kind, bodyPart)
         kind = LeashIdKind(used)
         bodyPart = LeashIdBody(used)
     endif
@@ -2139,6 +2543,9 @@ Function GiveLeashApply(Actor subject, Actor leashed, Actor receiver)
         kind = KindForDangling(kind)
         if !ApplyDangling(leashed, style, distance, kind, bodyPart)
             Debug.Trace("[SkyrimNet_Leashed] GiveLeash dangling failed for " + ActorLabel(leashed))
+            if DanglingBlocked
+                Narrate(ActorLabel(subject) + " drops " + Possessive(leashed) + " leash, and it falls away. " + ActorLabel(leashed) + " is no longer leashed.", subject, NarrateListener(subject, leashed, None), "playerSensitive", leashed, None)
+            endif
             return
         endif
         Narrate(ActorLabel(subject) + " drops " + Possessive(leashed) + " leash.", subject, NarrateListener(subject, leashed, None), "playerSensitive", leashed, None)
@@ -2205,12 +2612,23 @@ Function LetLeashHangApply(Actor subject, Actor leashed, Bool frameworkLeashed, 
     String style = CachedStyle(leashed)
     ; Nothing holds the other end any more, so there is nothing to struggle against.
     EndStruggle(leashed, false)
-    if !ApplyDangling(leashed, style, distance, kind, bodyPart)
+    Bool hung = ApplyDangling(leashed, style, distance, kind, bodyPart)
+    if !hung && !DanglingBlocked
         Debug.Trace("[SkyrimNet_Leashed] LetLeashHang dangling failed for " + ActorLabel(leashed))
         return
     endif
     String content = ""
-    if tied
+    if !hung
+        ; Something else is worn where the leash would hang (standalone mode): the leash comes off.
+        String gone = ActorLabel(leashed) + " is no longer leashed."
+        if tied
+            content = ActorLabel(subject) + " unties " + Possessive(leashed) + " leash, and it falls away. " + gone
+        elseif holder && holder != subject
+            content = ActorLabel(subject) + " takes " + Possessive(leashed) + " leash from " + ActorLabel(holder) + " and lets it fall away. " + gone
+        else
+            content = ActorLabel(subject) + " lets go of " + Possessive(leashed) + " leash, and it falls away. " + gone
+        endif
+    elseif tied
         content = ActorLabel(subject) + " unties " + Possessive(leashed) + " leash and leaves it hanging from " + Possessive(leashed) + " " + bodyPart + "."
     elseif holder && holder != subject
         content = ActorLabel(subject) + " takes " + Possessive(leashed) + " leash from " + ActorLabel(holder) + " and leaves it hanging."
@@ -2648,6 +3066,7 @@ Function UnleashTargetApply(Actor subject, Actor target)
     String bodyPart = DetectBodyPart(holder, leashed)
     MarkSuppressed(leashed)
     Bool ok = false
+    SkyrimNet_Leashed_Native.HoldRope(leashed)
     if holder == None
         ok = LeashFramework.DisconnectLeash(None, leashed)
     else
@@ -2730,6 +3149,14 @@ Function UnleashSpeakerApply(Actor subject)
         missKind = DetectKind(None, subject)
         missBody = DetectBodyPart(None, subject)
         MarkSuppressed(subject)
+    endif
+    i = 0
+    while i < lineCount
+        SkyrimNet_Leashed_Native.HoldRope(lineLeashed[i])
+        i += 1
+    endwhile
+    if cacheMiss
+        SkyrimNet_Leashed_Native.HoldRope(subject)
     endif
     LeashFramework.UnleashAll(subject)
     UnequipTrackedFor(subject)
@@ -2815,15 +3242,20 @@ Function NarrateUnleash(Actor leashed, String reason)
         endif
         ; Narration mirrors what the player sees. The leashed actor owns every holder-less
         ; mesh: if it is still worn and renders, the leash stays on as dangling; if not, take it off.
-        if worn && SkyrimNet_Leashed_Native.HasLeashBones(leashed)
-            String dangleKind = KindForBodyPart(KindForDangling(kind), bodyPart)
-            if ApplyDangling(leashed, CachedStyle(leashed), ResolveDistance(leashed, ""), kind, bodyPart)
-                content = "The " + dangleKind + " leash comes loose and now dangles from " + Possessive(leashed) + " " + bodyPart + "."
-                Narrate(content, None, leashed, "playerSensitive", leashed, None)
-                return
+        if CachedIsStandalone(leashed)
+            ; Nothing was worn: the rope is gone with the Framework leash.
+            content = "The " + kind + " leash comes loose from " + Possessive(leashed) + " " + bodyPart + ", and " + ActorLabel(leashed) + " is no longer leashed."
+        else
+            if worn && SkyrimNet_Leashed_Native.HasLeashBones(leashed)
+                String dangleKind = KindForBodyPart(KindForDangling(kind), bodyPart)
+                if ApplyDangling(leashed, CachedStyle(leashed), ResolveDistance(leashed, ""), kind, bodyPart)
+                    content = "The " + dangleKind + " leash comes loose and now dangles from " + Possessive(leashed) + " " + bodyPart + "."
+                    Narrate(content, None, leashed, "playerSensitive", leashed, None)
+                    return
+                endif
             endif
+            content = "The " + kind + " leash will not stay on " + Possessive(leashed) + " " + bodyPart + ", and " + ActorLabel(leashed) + " is no longer leashed."
         endif
-        content = "The " + kind + " leash will not stay on " + Possessive(leashed) + " " + bodyPart + ", and " + ActorLabel(leashed) + " is no longer leashed."
         originator = None
     else
         content = ActorLabel(holder) + " unclips the " + kind + " leash from " + Possessive(leashed) + " " + bodyPart + "."
@@ -2944,6 +3376,10 @@ Event OnLeashFrameworkUnleash(String eventName, String strArg, Float numArg, For
 EndEvent
 
 Event OnLeashFrameworkPulled(String eventName, String strArg, Float numArg, Form sender)
+    ; LF 1.1.7+: strArg names the pulled side. "holder" only happens under SetLeashFollower, which we never set.
+    if strArg == "holder"
+        return
+    endif
     Actor leashed = sender as Actor
     if leashed == None || leashed.IsDead()
         return

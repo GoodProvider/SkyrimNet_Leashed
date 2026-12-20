@@ -1,0 +1,43 @@
+[09:09:34.351] [25444] [I] LeashFramework v1-1-8-0
+[09:09:34.351] [25444] [I] LeashFramework loading
+[09:09:34.351] [25444] [I] Registered leash serialization
+[09:09:34.351] [25444] [I] LeashFramework loaded
+[09:09:56.215] [16136] [I] Registered LeashFramework Papyrus API
+[09:10:00.944] [41088] [I] Installed AI-controlled camera freedom hook
+[09:10:00.944] [41088] [I] Installed greeting suppression hook
+[09:10:00.944] [41088] [I] Installed player controller and NPC movement constraints
+[09:10:00.944] [41088] [I] Installed NPC and player ragdoll hold hooks
+[09:10:00.944] [41088] [I] Installed frame hooks
+[09:10:00.945] [41088] [I] Loaded menu settings
+[09:10:00.945] [41088] [I] Registered Leash Framework mod menu
+[09:10:17.278] [25444] [I] Loaded 0 persistent leash(es)
+[09:10:26.955] [9580 ] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'applied'
+[09:10:26.955] [9580 ] [I] Applied leash to FE06630A
+[09:10:26.970] [25444] [I] Bound 13 leash bones containing 'Leash1' under 'NPC Spine2 [Spn2]' for 00000014->FE06630A
+[09:10:27.337] [25444] [I] Sent LeashFramework_OnActorPulled for FE06630A at distance 178.6
+[09:10:27.787] [25444] [I] Sent LeashFramework_OnActorStopPull for FE06630A
+[09:11:19.694] [13252] [I] Sent LeashFramework_OnUnleash for FE06630A with reason 'disconnected'
+[09:11:19.694] [13252] [I] Disconnected leash 00000014->FE06630A
+[09:11:47.493] [6720 ] [I] Standalone rope: cloned 'Leash/world_chain_long.nif' with 33 rope bones
+[09:11:47.493] [6720 ] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'applied'
+[09:11:47.493] [6720 ] [I] Applied leash to FE06630A
+[09:12:19.087] [18192] [I] Standalone rope: cloned 'Leash/world_chain_long.nif' with 33 rope bones
+[09:12:19.087] [18192] [I] Sent LeashFramework_OnUnleash for FE06630A with reason 'replaced'
+[09:12:19.087] [18192] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'replaced'
+[09:12:19.087] [18192] [I] Applied leash to FE06630A
+[09:13:09.456] [13252] [I] Sent LeashFramework_OnUnleash for FE06630A with reason 'replaced'
+[09:13:09.456] [13252] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'replaced'
+[09:13:09.456] [13252] [I] Applied leash to FE06630A
+[09:13:09.470] [25444] [I] Bound 25 leash bones containing 'Leash1' under 'NPC Spine2 [Spn2]' for 00000014->FE06630A
+[09:13:28.555] [25444] [I] Sent LeashFramework_OnActorPulled for FE06630A at distance 260.5
+[09:13:29.572] [25444] [I] Sent LeashFramework_OnActorStopPull for FE06630A
+[09:13:36.806] [25444] [I] Sent LeashFramework_OnActorPulled for FE06630A at distance 160.1
+[09:13:39.040] [25444] [I] Sent LeashFramework_OnActorStopPull for FE06630A
+[09:13:48.826] [18192] [I] Sent LeashFramework_OnUnleash for FE06630A with reason 'disconnected'
+[09:13:48.826] [18192] [I] Disconnected leash 00000014->FE06630A
+[09:14:27.643] [18192] [I] Standalone rope: cloned 'Leash/world_chain_long.nif' with 33 rope bones
+[09:14:27.643] [18192] [I] Sent LeashFramework_OnLeash for FE06630A with reason 'applied'
+[09:14:27.643] [18192] [I] Applied leash to FE06630A
+[09:14:58.631] [25444] [I] Sent LeashFramework_OnActorPulled for FE06630A at distance 332.0
+[09:14:58.915] [25444] [I] Exceeded by 1.833374
+[09:16:48.476] [25444] [I] Sent LeashFramework_OnActorStopPull for FE06630A

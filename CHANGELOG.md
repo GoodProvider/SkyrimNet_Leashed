@@ -1,16 +1,32 @@
 # Changelog
 
-## Unreleased
+## [0.5.3](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.3) — since [0.5.2](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.2)
 
 ### Papyrus
 
 - Foreign leash guard: `LeashedToHolder`, `LeashedToTiePoint`, `TakeLeash`, `GiveLeash` and `LetLeashHang` refuse an actor that another mod holds through Leash Framework (no SNL record). DHLP `dhlp-Suspend` / `dhlp-Resume` is respected and sent around short player sequences.
+- Standalone leashes (Leash Framework 1.1.8+, setting `leash.standalone`, default on): if the leashed actor already wears something in the leash's slot (e.g. a Devious Devices collar), or Devious Devices would hide the leash, a loop-free chain is attached with `LeashFramework.ApplyStandaloneLeash` / `ApplyStandaloneLeashAtPosition` and nothing is equipped, so the collar stays on. Wrist leashes use it too. Everyone else gets the normal equipped leash. If the standalone apply fails, the equipped leash is used as before.
+- Let hang / drop / a holder-less leash in standalone mode: if the dangling mesh's slot already holds something that is not a leash mesh, the leash is released instead of equipped ("lets go of the leash, and it falls away").
 - Another mod's leash mesh (e.g. DOM's "Neck Chain") counts as a leash: `WearsLeashArmorGlobal`, `DetectKind` and `DetectBodyPart` use the new native `ForeignLeashMesh` / `LeashMeshKind` / `LeashMeshBody`. Applies adopt it: SNL's same-kind mesh replaces it instead of adding a second collar. Unleash takes it off.
+- Worn neck and waist leashes start at the collar or the front of the waist: `LeashBoneMatch(kind, bodyPart)` passes `Leash1_1`, which skips the mid-torso bone `Leash1_0`.
+- Wrist leash: `ApplyWristBind` first empties both hands (`StripHands`), waits for the cuffs to be worn, and ends any earlier offset pose before starting the bound idle.
+- Unleashing the wrists gives back the weapon, torch, shield or spell that was in each hand (`StrippedLeft` / `StrippedRight`, `RestoreHands`).
 
 ### SKSE / WebUI
 
+- `EquipBlock`: a wrist-leashed actor cannot equip weapons, torches or shields. Detours hook on the engine's equip function, as Devious Devices NG does. New vcpkg dependency `detours`.
+- `RopeGuard`: keeps a standalone rope's mesh alive for 2 seconds after Leash Framework drops it, to avoid a renderer crash on unleash.
 - `LeashMeshes`: registers every armor whose model is a LeashFramework mesh (`Leash\*.nif`) at data load. A worn one counts as leashed (dangling) in the nearby lists, the visible-pairs list and the hotkey panel.
 - SexLab TargetMenu leash panel: a leashed actor defaults to `unleash`.
+- New plugin setting **Keep worn collars (standalone leash)** (`leash.standalone`, default on) and native `StandaloneLeash()`, which is true only when the setting is on and `LeashFramework.dll` is 1.1.8 or newer.
+- `Headers/LeashFramework.psc` updated to Leash Framework 1.1.8.
+
+### Install / FOMOD
+
+- Wrist leash: hands are tied in front. An Open Animation Replacer entry (`meshes/.../OpenAnimationReplacer/SkyrimNet_Leashed`) replaces `offsetboundstanding.hkx` while the prisoner cuffs are worn. Pose by samuelga24. Optional: without OAR the installed bound pose is used.
+- The package now includes `meshes/` (`FOMOD/ModuleConfig.xml`, `python_scripts/pack_release.ps1`).
+- `SKSE/Plugins/SeverActions/UndressProtection/SkyrimNet_Leashed.ini`: tells SeverActions' outfit enforcement to keep `Leash.esm` meshes and the prisoner cuffs on. Read only at game start; unused without SeverActions.
+
 ## [0.5.2](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.2) — since [0.5.1](https://github.com/GoodProvider/SkyrimNet_Leash/releases/tag/0.5.1)
 
 ### Papyrus

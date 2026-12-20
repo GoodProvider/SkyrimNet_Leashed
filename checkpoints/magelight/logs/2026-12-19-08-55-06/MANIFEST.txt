@@ -1,0 +1,3 @@
+Magelight.log  55637 bytes  2026-12-19 08:48:31  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\Magelight.log
+SkyrimNet_Leashed.log  3012 bytes  2026-12-19 08:48:27  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\SkyrimNet_Leashed.log
+SkyrimNet_SexLab.log  22345 bytes  2026-12-19 08:48:31  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\SkyrimNet_SexLab.log

@@ -18,6 +18,7 @@ SKSE/Plugins/*.pdb
 Thumbs.db
 
 # Local planning
+extern
 z-plan.md
 OStimNet/
 

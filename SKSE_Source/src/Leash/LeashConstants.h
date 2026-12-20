@@ -15,4 +15,7 @@ namespace SkyrimNetLeashed {
     [[nodiscard]] RE::TESFaction* GetLeasherFaction();
     [[nodiscard]] bool IsLeashPluginLoaded();
     [[nodiscard]] bool IsLeashFrameworkDllLoaded();
+    // True when the loaded LeashFramework.dll is at least this file version. Read once.
+    // Standalone (no-armor) ropes arrived in 1.1.7; 1.1.8 fixed their world bounds.
+    [[nodiscard]] bool LeashFrameworkAtLeast(std::uint16_t a_major, std::uint16_t a_minor, std::uint16_t a_patch);
 }

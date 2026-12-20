@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.21)
 
-project(SkyrimNet_Leashed VERSION 0.5.2 LANGUAGES CXX RC)
+project(SkyrimNet_Leashed VERSION 0.5.3 LANGUAGES CXX RC)
 
 set(MOD_FOLDER_NAME "SkyrimNet_Leashed")
 
@@ -17,6 +17,9 @@ find_package(CommonLibSSE CONFIG REQUIRED)
 # found here even though nothing under src/ includes it.
 find_package(DirectXTK CONFIG REQUIRED)
 find_package(glaze CONFIG REQUIRED)
+# EquipBlock.cpp hooks the engine's equip function.
+find_path(DETOURS_INCLUDE_DIRS "detours/detours.h" REQUIRED)
+find_library(DETOURS_LIBRARY detours REQUIRED)
 
 file(GLOB_RECURSE SOURCE_FILES
     CONFIGURE_DEPENDS
@@ -34,8 +37,9 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/include"
     "${CMAKE_CURRENT_SOURCE_DIR}/src"
     "${CMAKE_CURRENT_SOURCE_DIR}/lib/Magelight/api"
+    "${DETOURS_INCLUDE_DIRS}"
 )
-target_link_libraries(${PROJECT_NAME} PRIVATE glaze::glaze)
+target_link_libraries(${PROJECT_NAME} PRIVATE glaze::glaze "${DETOURS_LIBRARY}")
 
 if(MSVC)
     target_compile_options(${PROJECT_NAME} PRIVATE "/Zi")

@@ -1,7 +1,9 @@
 #include "Bridge.h"
 
+#include "Leash/LeashConstants.h"
 #include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
+#include "Leash/RopeGuard.h"
 #include "InjuryEngine/InjuryEngine.h"
 #include "WebUI/Config.h"
 #include "WebUI/WebUI.h"
@@ -9,6 +11,7 @@
 #include <cctype>
 #include <cstdlib>
 #include <fstream>
+#include <mutex>
 #include <string>
 #include <string_view>
 
@@ -31,6 +34,20 @@ namespace SkyrimNetLeashed::Papyrus {
                 return;
             }
             LeashState::ForgetLeashed(a_leashed->GetFormID());
+        }
+
+        bool HandsBlocked(RE::StaticFunctionTag*, RE::Actor* a_who) {
+            return LeashState::IsWristLeashed(a_who);
+        }
+
+        void FreeHands(RE::StaticFunctionTag*, RE::Actor* a_who) {
+            if (a_who) {
+                LeashState::FreeHands(a_who->GetFormID());
+            }
+        }
+
+        void HoldRope(RE::StaticFunctionTag*, RE::Actor* a_leashed) {
+            RopeGuard::Hold(a_leashed);
         }
 
         void NotifyStruggle(RE::StaticFunctionTag*, RE::Actor* a_who, bool a_struggling) {
@@ -180,6 +197,21 @@ namespace SkyrimNetLeashed::Papyrus {
 
         bool StruggleEnabled(RE::StaticFunctionTag*) {
             return WebUI::Config::StruggleEnabled();
+        }
+
+        // Setting on and a Leash Framework that has standalone ropes with the 1.1.8 bounds fix.
+        bool StandaloneLeash(RE::StaticFunctionTag*) {
+            if (!WebUI::Config::StandaloneLeash()) {
+                return false;
+            }
+            if (LeashFrameworkAtLeast(1, 1, 8)) {
+                return true;
+            }
+            static std::once_flag warned;
+            std::call_once(warned, [] {
+                SKSE::log::warn("leash.standalone is on but Leash Framework is older than 1.1.8; using equipped leashes");
+            });
+            return false;
         }
 
         float DragEventInterval(RE::StaticFunctionTag*) {
@@ -352,6 +384,9 @@ namespace SkyrimNetLeashed::Papyrus {
         }
         a_vm->RegisterFunction("NotifyLeash", kScriptName, NotifyLeash);
         a_vm->RegisterFunction("NotifyUnleash", kScriptName, NotifyUnleash);
+        a_vm->RegisterFunction("HandsBlocked", kScriptName, HandsBlocked);
+        a_vm->RegisterFunction("FreeHands", kScriptName, FreeHands);
+        a_vm->RegisterFunction("HoldRope", kScriptName, HoldRope);
         a_vm->RegisterFunction("NotifyStruggle", kScriptName, NotifyStruggle);
         a_vm->RegisterFunction("NormalizeToken", kScriptName, NormalizeToken);
         a_vm->RegisterFunction("DistanceMin", kScriptName, DistanceMin);
@@ -361,6 +396,7 @@ namespace SkyrimNetLeashed::Papyrus {
         a_vm->RegisterFunction("StruggleCooldown", kScriptName, StruggleCooldown);
         a_vm->RegisterFunction("StruggleMaxDuration", kScriptName, StruggleMaxDuration);
         a_vm->RegisterFunction("StruggleEnabled", kScriptName, StruggleEnabled);
+        a_vm->RegisterFunction("StandaloneLeash", kScriptName, StandaloneLeash);
         a_vm->RegisterFunction("DragEventInterval", kScriptName, DragEventInterval);
         a_vm->RegisterFunction("InjuryEngineFallDamage", kScriptName, InjuryEngineFallDamage);
         a_vm->RegisterFunction("InjuryEngineInjure", kScriptName, InjuryEngineInjure);

@@ -1,5 +1,6 @@
 #include "PCH.h"
 
+#include "Leash/EquipBlock.h"
 #include "Leash/LeashConstants.h"
 #include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
@@ -21,6 +22,8 @@ namespace {
 
         // Before Register: the Papyrus mesh natives need it even if SkyrimNet is missing.
         SkyrimNetLeashed::LeashMeshes::Scan();
+        // After Scan: the block exempts registered leash meshes.
+        SkyrimNetLeashed::EquipBlock::Install();
         if (!SkyrimNetLeashed::SkyrimNet::Register()) {
             return;
         }

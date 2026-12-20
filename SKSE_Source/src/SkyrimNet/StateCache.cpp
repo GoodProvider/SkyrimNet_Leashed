@@ -4,6 +4,7 @@
 #include "Leash/LeashConstants.h"
 #include "Leash/LeashMeshes.h"
 #include "Leash/LeashState.h"
+#include "Leash/RopeGuard.h"
 #include "WebUI/Config.h"
 
 #include <glaze/glaze.hpp>
@@ -514,6 +515,7 @@ namespace SkyrimNetLeashed::SkyrimNet::StateCache {
                         // Cleared first, so a tick during this refresh can queue the next one.
                         g_refreshQueued.store(false, std::memory_order_release);
                         NoteRefreshThread();
+                        RopeGuard::Purge();
                         Refresh();
                     });
                 }

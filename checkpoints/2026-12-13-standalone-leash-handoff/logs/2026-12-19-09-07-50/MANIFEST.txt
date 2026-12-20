@@ -1,0 +1,4 @@
+SkyrimNet_Leashed.log  3487 bytes  2026-12-19 09:01:47.17904560  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\SkyrimNet_Leashed.log
+LeashFramework.log  1432 bytes  2026-12-19 09:00:53.51881270  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\LeashFramework.log
+Magelight.log  84374 bytes  2026-12-19 09:01:49.1959305  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\SKSE\Magelight.log
+Papyrus.0.log  164426 bytes  2026-12-19 09:01:47.799107  C:\Users\bhuff\OneDrive\Documents\my games\Skyrim Special Edition\Logs\Script\Papyrus.0.log

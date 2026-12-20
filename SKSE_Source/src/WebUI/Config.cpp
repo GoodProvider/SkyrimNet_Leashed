@@ -214,6 +214,10 @@ namespace SkyrimNetLeashed::WebUI::Config {
         return ReadBool("leash.escape.enabled", true);
     }
 
+    bool StandaloneLeash() {
+        return ReadBool("leash.standalone", true);
+    }
+
     float StruggleNarrationInterval() {
         constexpr float kDefault = 5.0F;
         constexpr float kMin = 1.0F;

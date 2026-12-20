@@ -15,7 +15,7 @@ Changelog: [CHANGELOG.md](CHANGELOG.md) · [CHANGELOG-player.md](CHANGELOG-playe
 Requirements:
 
 - [SkyrimNet](https://github.com/MinLL/SkyrimNet-GamePlugin) (narration enabled). This zip ships LLM content in both layouts: 0.25+ reads plugin `goodprovider.leashed` under `Data/SKSE/Plugins/SkyrimNet/external/` (External on Installed Plugins); older SkyrimNet reads `prompts/` and `config/actions/`. Do not use **Plugins > Import Old Content** for this mod's files — that copy would hide later updates.
-- [Leash Framework (Nexus 187303)](https://www.nexusmods.com/skyrimspecialedition/mods/187303) , [Leash Framework (Sexlab 50377)](https://www.loverslab.com/files/file/50377-leash-framework/) — `Leash.esm` and `SKSE\Plugins\LeashFramework.dll`. Tested with **1.1.3**.
+- [Leash Framework (Nexus 187303)](https://www.nexusmods.com/skyrimspecialedition/mods/187303) , [Leash Framework (Sexlab 50377)](https://www.loverslab.com/files/file/50377-leash-framework/) — `Leash.esm` and `SKSE\Plugins\LeashFramework.dll`. **1.1.8 or newer** to keep a worn collar (e.g. Devious Devices) on while leashed; setting **Keep worn collars**, on by default. With older versions the leash replaces the collar.
 - SKSE, Address Library (matching your game version)
 
 Optional:
@@ -24,6 +24,7 @@ Optional:
 | --- | --- |
 | [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303) (0.30.1 or newer) | Provides UI for hotkey `\` leash panel (enable/remap in SkyrimNet WebUI). YAML actions work without it. |
 | [Devious Devices](https://www.loverslab.com/topic/69936-devious-devices-framework-developmentbeta) files (Assets or [DD NG](https://www.loverslab.com/files/file/29779-devious-devices-ng/)) | Standing struggle clips by body part: neck `DDCollarStruggle01`, wrists `DDRegCuffsFrontStruggle02`, waist `DDChastityBeltStruggle01`. ESMs not required. SexLab not required. Without the files, struggle stays on vanilla `IdleNervous`. |
+| [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) | Ties the hands in front for a wrist leash, even if another mod (e.g. ZaZ Animation Pack) changes the bound pose to behind the back. Pose from [Bound hands - Helgen attack](https://www.nexusmods.com/skyrimspecialedition/mods/89247) by samuelga24. |
 
 **Devious Devices animations:** Enable the DD *mod* so its animation folders are in the VFS, uncheck every DD plugin (`Assets` / `Integration` / `Expansion`), and rebuild FNIS/Nemesis/Pandora. Do not enable those ESMs unless you want full DD — that needs SexLab and the rest of DD’s masters. Neck `DDCollarStruggle01` is DD NG’s FNIS set; classic Assets still covers wrists and waist. Missing events keep `IdleNervous`.
 

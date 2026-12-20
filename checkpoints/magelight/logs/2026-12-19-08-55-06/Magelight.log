@@ -1,0 +1,595 @@
+[2026-12-19 08:47:35.300] [I] [29216] Magelight v1.11.0 loading (built Dec  5 2026 22:09:22)
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: vectored exception telemetry armed
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: stall watchdog armed (threshold 1500 ms; Magelight.json "stallWatchdog": false disables)
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: Skyrim AE 1.6.1170.0, SKSE 2.2.8
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: Windows 10.0.26200.10251 (25H2)
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz (10 cores, 20 threads), 63.9 GB RAM
+[2026-12-19 08:47:35.300] [I] [29216] Magelight: main thread 29216
+[2026-12-19 08:47:35.304] [I] [29216] Magelight: Ultralight 2.0.0 (WebKit 615.1.18.100.1)
+[2026-12-19 08:47:35.304] [I] [29216] Magelight: GPU backend loaded (MagelightGPU.dll, contract 5, Ultralight 2.0.0)
+[2026-12-19 08:47:35.304] [I] [29216] Magelight: Ultralight runtime preloaded from C:\Skyrim\dev\skyrim\Data\SKSE\Plugins\Magelight
+[2026-12-19 08:47:35.304] [I] [29216] Magelight: loaded; awaiting kDataLoaded to install the Present hook
+[2026-12-19 08:47:36.533] [I] [29216] Magelight[v4]: 8 plugin storage jar(s) on record; scripts stay out of them
+[2026-12-19 08:47:36.534] [I] [29216] Magelight[v4]: mod 1 registered — 'SeverActions' (SeverActions) v0, session 'default' (events on the emitting thread)
+[2026-12-19 08:47:56.776] [I] [29216] Magelight: keyboard device poll hooked (muted while UI mode is on)
+[2026-12-19 08:47:56.776] [I] [29216] Magelight: input sink registered (Page Up toggles UI mode)
+[2026-12-19 08:47:57.603] [I] [29216] Magelight: menu 'OStimAlignMenu' depth 0 flags 0x942 [alwaysOpen]
+[2026-12-19 08:47:57.611] [I] [29216] Magelight: menu 'OstimSceneMenu' depth 0 flags 0x942 [alwaysOpen]
+[2026-12-19 08:47:57.615] [I] [29216] Magelight: menu 'OStimSearchMenu' depth 0 flags 0x700957 [pauses,alwaysOpen,usesCursor,modal]
+[2026-12-19 08:47:57.619] [I] [29216] Magelight: menu 'Loading Menu' depth 9 flags 0x20843 [pauses,alwaysOpen,application]
+[2026-12-19 08:47:57.621] [I] [32172] Magelight[papyrus]: 30 natives registered on script 'Magelight'
+[2026-12-19 08:47:57.621] [I] [29216] Magelight: menu 'Cursor Menu' depth 13 flags 0x8840 [customRendering]
+[2026-12-19 08:47:57.629] [I] [29216] Magelight: menu 'Mist Menu' depth 8 flags 0x48C0 [keepsCursor]
+[2026-12-19 08:47:57.632] [I] [29216] Magelight: menu 'Fader Menu' depth 3 flags 0x8842 [alwaysOpen,customRendering]
+[2026-12-19 08:47:57.641] [I] [18112] Magelight: menu 'LoadWaitSpinner' depth 10 flags 0x842 [alwaysOpen]
+[2026-12-19 08:47:58.672] [I] [18112] Magelight: settings file %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight.json
+[2026-12-19 08:47:58.672] [I] [18112] Magelight: settings loaded (toggleKey=201, demoViews=false, imageProbe=false, devMode=false, consoleLog=all, loadStagger=true, loadBudgetMs=8, cursorForce=false, modCursors=true, msaa=4, ulFiberMB=8, pageThread=true, pageGpu=async, exceptionTelemetry=true, memoryLogMinutes=10, lowMemoryFloorMB=320, clipCursor=true, gamepad=true, videoMemoryGuard=true, rendererThreads=4, throttleHiddenTimers=true, hibernateNeverShown=true, launcher=true, launcherChord=none)
+[2026-12-19 08:47:58.672] [I] [18112] Magelight: gamepad layer: deadZone 0.25, exitDeadZone 0.18, cursorSpeed 900, repeatDelay 0.35, repeatInterval 0.09, glyphs xbox, trace false
+[2026-12-19 08:48:02.551] [I] [37324] Magelight[v4]: mod 2 registered — 'Injury_Engine' (Injury Engine) v0, session 'Injury_Engine' (events on the game thread)
+[2026-12-19 08:48:02.551] [I] [37324] Magelight: view 1 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\Injury_Engine\views\overlay\index.html' fullscreen, click-through)
+[2026-12-19 08:48:02.551] [I] [37324] Magelight[v4]: view 1 'overlay' belongs to mod 2 ('Injury_Engine'), layer 0
+[2026-12-19 08:48:02.567] [I] [37324] Magelight: GPU 0 NVIDIA GeForce RTX 3080 [10DE:2206], 10053 MB VRAM, driver 32.0.16.1088 (NVIDIA 610.88) - the game's
+[2026-12-19 08:48:02.571] [I] [37324] Magelight: hooked Present was dxgi.dll+0x81F0 (vtable in dxgi.dll+0xD32A0); game swapchain 3840x2160 format 28 buffers 2 swapEffect 0 flags 0x2 windowed 1 hwnd 0x28002e
+[2026-12-19 08:48:02.571] [I] [37324] Magelight: Present hook installed (swapchain 0x2009d4127a0)
+[2026-12-19 08:48:02.571] [I] [37324] Magelight: window subclassed for input (hwnd 0x28002e)
+[2026-12-19 08:48:02.571] [I] [37324] Magelight: ANSI shim on top of the input subclass
+[2026-12-19 08:48:02.583] [I] [18112] Magelight: Present on swapchain 0x2009d4127a0 (the game's) from SkyrimSE.exe+0xE44816 - 3840x2160 format 28 buffers 2 swapEffect 0 flags 0x2 windowed 1 hwnd 0x28002e
+[2026-12-19 08:48:02.583] [I] [18112] Magelight: present thread now 18112 (was 0)
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: polled-key filter on - other plugins' GetAsyncKeyState / GetKeyState read keys as up while a page holds UI mode
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: the game's cursor is not drawn while a page holds the mouse (Cursor Menu PostDisplay)
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: the game's Cursor Menu stays open while a page holds UI mode (Cursor Menu ProcessMessage)
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: the game's cursor is hidden in its own menu's update while a page holds the mouse (Cursor Menu AdvanceMovie)
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: presentHook 'auto' - no earlier Present hook, compositing in the vtable hook
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: composite 'auto' - views draw at Present
+[2026-12-19 08:48:02.682] [I] [37324] Magelight: engine menu 'MagelightFocus' registered
+[2026-12-19 08:48:02.685] [I] [37324] Magelight[v4]: mod 3 registered — 'SkyrimNet_DOM' (SkyrimNet DOM) v400 [manifest], session 'SkyrimNet_DOM' (events on the game thread, no event sink)
+[2026-12-19 08:48:02.685] [I] [37324] Magelight: view 2 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_DOM\views/wheel/index.html' fullscreen)
+[2026-12-19 08:48:02.685] [I] [37324] Magelight[v4]: view 2 'wheel' belongs to mod 3 ('SkyrimNet_DOM'), layer 2
+[2026-12-19 08:48:02.685] [I] [37324] Magelight: view 2 gamepad on (keys)
+[2026-12-19 08:48:02.685] [I] [37324] Magelight[manifest]: 'SkyrimNet_DOM' (SkyrimNet DOM) v0.4.0 from SkyrimNet_DOM — 1 view(s) created
+[2026-12-19 08:48:02.685] [I] [37324] Magelight[manifest]: 1 manifest mod(s) under C:\Skyrim\dev\skyrim\Data\Magelight
+[2026-12-19 08:48:08.291] [I] [37324] Magelight[v4]: mod 4 registered — 'Phantasm' (Phantasm) v0, session 'Phantasm' (events on the game thread)
+[2026-12-19 08:48:08.291] [I] [37324] Magelight: view 3 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\Phantasm\views\settings\index.html' fullscreen)
+[2026-12-19 08:48:08.291] [I] [37324] Magelight[v4]: view 3 'settings' belongs to mod 4 ('Phantasm'), layer 1
+[2026-12-19 08:48:08.291] [I] [37324] Magelight: view 3 load-on-show set - first load waits for a show
+[2026-12-19 08:48:08.291] [I] [37324] Magelight: view 3 gamepad on (navigation), cursor allowed
+[2026-12-19 08:48:08.291] [I] [37324] Magelight[v4]: hotkey 70 -> view 3 (toggle UI mode, paused)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 4 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActions\index.html' fullscreen)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 4 device scale 2.000 (applies at its next load)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight[v4]: view 4 'SeverActions' belongs to mod 1 ('SeverActions'), layer 1
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 4 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 4 gamepad on (navigation), cursor allowed
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 5 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsDiary\index.html' fullscreen)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight[v4]: view 5 'SeverActionsDiary' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 5 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 5 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 6 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsLetter\index.html' fullscreen)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight[v4]: view 6 'SeverActionsLetter' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 6 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 6 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 7 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsBrawlPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight[v4]: view 7 'SeverActionsBrawlPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 7 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.967] [I] [37324] Magelight: view 7 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 8 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 8 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 8 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 8 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 9 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsArrestPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 9 'SeverActionsArrestPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 9 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 9 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 10 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 10 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 10 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 10 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 11 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 11 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 11 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 11 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 12 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 12 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 12 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 12 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 13 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 13 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 13 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 13 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 14 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight[v4]: view 14 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 14 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.968] [I] [37324] Magelight: view 14 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 15 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight[v4]: view 15 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 15 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 15 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 16 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsRetainerPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight[v4]: view 16 'SeverActionsRetainerPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 16 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 16 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 17 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsTravelPrompt\index.html' fullscreen)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight[v4]: view 17 'SeverActionsTravelPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 17 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 17 gamepad on (keys), cursor allowed
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 18 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsWheel\index.html' fullscreen)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight[v4]: view 18 'SeverActionsWheel' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 18 cursor tint: none (the host's colours)
+[2026-12-19 08:48:08.969] [I] [37324] Magelight: view 18 gamepad on (navigation)
+[2026-12-19 08:48:09.385] [I] [37324] Magelight[v4]: mod 5 registered — 'SkyrimNet' (SkyrimNet) v0, session 'SkyrimNet' (events on the game thread)
+[2026-12-19 08:48:09.385] [I] [37324] Magelight[v4]: mod 5 ('SkyrimNet') network policy ANY — its pages may reach the internet (0 view(s))
+[2026-12-19 08:48:09.385] [I] [37324] Magelight[v4]: mod 6 registered — 'SkyrimNetChat' (SkyrimNet Chat) v0, session 'SkyrimNetChat' (events on the game thread)
+[2026-12-19 08:48:09.385] [I] [37324] Magelight[v4]: mod 7 registered — 'SkyrimNetSubtitles' (SkyrimNet Subtitles) v0, session 'SkyrimNetSubtitles' (events on the game thread)
+[2026-12-19 08:48:09.385] [I] [37324] Magelight[v4]: mod 8 registered — 'SkyrimNetWheel' (SkyrimNet Wheel) v0, session 'SkyrimNetWheel' (events on the game thread)
+[2026-12-19 08:48:09.386] [I] [37324] Magelight: view 19 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\dashboard\index.html' fullscreen)
+[2026-12-19 08:48:09.386] [I] [37324] Magelight[v4]: view 19 'dashboard' belongs to mod 5 ('SkyrimNet'), layer 1
+[2026-12-19 08:48:09.386] [I] [37324] Magelight: view 20 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\chat\index.html' fullscreen)
+[2026-12-19 08:48:09.386] [I] [37324] Magelight[v4]: view 20 'chat' belongs to mod 6 ('SkyrimNetChat'), layer 1
+[2026-12-19 08:48:09.386] [I] [37324] Magelight: view 21 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\subtitles\index.html' fullscreen, click-through)
+[2026-12-19 08:48:09.386] [I] [37324] Magelight[v4]: view 21 'subtitles' belongs to mod 7 ('SkyrimNetSubtitles'), layer 0
+[2026-12-19 08:48:09.386] [I] [37324] Magelight: view 22 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\wheel\index.html' fullscreen)
+[2026-12-19 08:48:09.386] [I] [37324] Magelight[v4]: view 22 'wheel' belongs to mod 8 ('SkyrimNetWheel'), layer 1
+[2026-12-19 08:48:09.386] [I] [37324] Magelight: view 22 gamepad on (navigation)
+[2026-12-19 08:48:11.534] [I] [37324] Magelight[v4]: mod 9 registered — 'SkyrimNet_Leashed' (SkyrimNet Leashed) v0, session 'SkyrimNet_Leashed' (events on the game thread)
+[2026-12-19 08:48:11.534] [I] [37324] Magelight: view 23 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_Leashed\views\panel\index.html' fullscreen)
+[2026-12-19 08:48:11.534] [I] [37324] Magelight[v4]: view 23 'panel' belongs to mod 9 ('SkyrimNet_Leashed'), layer 1
+[2026-12-19 08:48:11.613] [I] [37324] Magelight[v4]: mod 10 registered — 'SkyrimNet_SexLab' (SkyrimNet_SexLab) v0, session 'SkyrimNet_SexLab' (events on the game thread, no event sink)
+[2026-12-19 08:48:11.613] [I] [37324] Magelight[v4]: mod 10 ('SkyrimNet_SexLab') network policy loopback — its pages may also reach http(s) servers on this machine (0 view(s))
+[2026-12-19 08:48:11.777] [I] [37324] Magelight: view 24 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet_SexLab\index.html' fullscreen)
+[2026-12-19 08:48:11.777] [I] [37324] Magelight[v4]: view 24 'index' belongs to mod 10 ('SkyrimNet_SexLab'), layer 1
+[2026-12-19 08:48:11.777] [I] [37324] Magelight: view 25 registered ('C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet_SexLab\hud.html' fullscreen, click-through)
+[2026-12-19 08:48:11.777] [I] [37324] Magelight[v4]: view 25 'hud' belongs to mod 10 ('SkyrimNet_SexLab'), layer 0
+[2026-12-19 08:48:11.848] [I] [29216] Magelight: menu 'Main Menu' depth 9 flags 0x205C5 [pauses,usesCursor,application]
+[2026-12-19 08:48:11.881] [I] [29216] Magelight: menu 'Console' depth 12 flags 0x847 [pauses,alwaysOpen,usesCursor]
+[2026-12-19 08:48:11.888] [I] [29216] Magelight: menu 'TrueHUD' depth 0 flags 0x942 [alwaysOpen]
+[2026-12-19 08:48:11.984] [I] [29216] Magelight: present thread now 29216 (was 18112)
+[2026-12-19 08:48:15.392] [I] [18112] Magelight: present thread now 18112 (was 29216)
+[2026-12-19 08:48:15.441] [I] [18112] Magelight: menu 'HUD Menu' depth 2 flags 0x18942 [alwaysOpen,customRendering,cursorToRenderer]
+[2026-12-19 08:48:19.441] [I] [29216] Magelight: world ready — Ultralight and the pages start on the next in-game frame, if not already
+[2026-12-19 08:48:19.675] [I] [29216] Magelight: present thread now 29216 (was 18112)
+[2026-12-19 08:48:19.675] [I] [29216] Magelight: device from the swapchain
+[2026-12-19 08:48:19.681] [I] [29216] Magelight: pages run on a thread of their own (45744, 8 MB stack); it records their GPU work and the game thread replays it (pageGpu async; a frame starts no further operation once 1.50 ms or 8.0 MB are spent, 0 = no limit)
+[2026-12-19 08:48:19.681] [I] [29216] Magelight: video-memory guard reads DXGI's budget once a second
+[2026-12-19 08:48:19.686] [I] [45744] Magelight: font hinting 'normal', gamma from the font profile
+[2026-12-19 08:48:19.686] [I] [45744] Magelight: pages animate and repaint at most 60 times a second (Ultralight edition cap)
+[2026-12-19 08:48:19.686] [I] [45744] Magelight: memory - profile balanced, idle GC after 2.0 s without input, recycler every 0.50 s, resource cache 256 MB, compositor on, 4 painting threads, hidden pages' timers throttled; PurgeMemory only when a memory guard rises
+[2026-12-19 08:48:19.687] [I] [45744] Magelight: fonts: last-resort font 'Arial'
+[2026-12-19 08:48:19.687] [I] [45744] Magelight: MSAA 4x for the page targets Ultralight asks to antialias
+[2026-12-19 08:48:19.688] [I] [45744] [UL] [render] Initializing Ultralight v2.0.0 (WebKit 615.1.18.100.1) with the following configuration
+    cache_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache
+    resource_path_prefix: resources/
+    face_winding: CounterClockwise
+    font_hinting: Normal
+    font_profile: Default
+    font_blend_mode: Profile (profile default)
+    font_gamma: 0 (profile default)
+    font_contrast: -1 (profile default)
+    font_stem_darkening: -1 (profile default)
+    font_embolden: -1 (profile default)
+    pixel_font_rendering: Pixelated
+    snap_pixel_font_size: enabled
+    force_repaint: disabled
+    recycle_delay: 500.0 ms
+    memory_cache_size: 256.00 MB
+    page_cache_size: 0 pages
+    memory_profile: Balanced
+    override_ram_size: disabled
+    min_large_heap_size: auto
+    min_small_heap_size: 1.00 MB
+    num_renderer_threads: 4
+    max_update_time: 5.0 ms
+    bitmap_row_alignment: 16
+    effect_quality: Medium
+
+[2026-12-19 08:48:19.696] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 2
+    is_persistent: 1
+    name: default
+    is_default: 1
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\default (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:19.696] [I] [45744] Magelight: renderer created (GPU path)
+[2026-12-19 08:48:19.696] [I] [45744] Magelight: render-thread init complete (the page thread 45744 owns Ultralight)
+[2026-12-19 08:48:19.696] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 3
+    is_persistent: 1
+    name: SkyrimNetSubtitles
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNetSubtitles (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:19.696] [I] [45744] Magelight: session 'SkyrimNetSubtitles' created (persistent, isolated storage)
+[2026-12-19 08:48:19.701] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 3
+    is_accelerated: 1
+[2026-12-19 08:48:19.705] [I] [45744] Magelight: view 21 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\subtitles\index.html)
+[2026-12-19 08:48:19.706] [I] [45744] Magelight: WebKit's VM is up (0x202f3000000); the page thread holds its lock between frames
+[2026-12-19 08:48:19.772] [I] [30876] Magelight: menu 'MessageBoxMenu' depth 4 flags 0x455 [pauses,usesCursor,modal]
+[2026-12-19 08:48:19.788] [I] [45744] Magelight: bridge installed on view 21 (0 JS listeners)
+[2026-12-19 08:48:19.815] [I] [45744] Magelight: DOM ready (view 21)
+[2026-12-19 08:48:19.817] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 4
+    is_persistent: 1
+    name: Injury_Engine
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\Injury_Engine (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:19.817] [I] [45744] Magelight: session 'Injury_Engine' created (persistent, isolated storage)
+[2026-12-19 08:48:19.817] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 4
+    is_accelerated: 1
+[2026-12-19 08:48:19.817] [I] [45744] Magelight: view 1 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\Injury_Engine\views\overlay\index.html)
+[2026-12-19 08:48:19.822] [I] [45744] Magelight: bridge installed on view 1 (0 JS listeners)
+[2026-12-19 08:48:19.823] [I] [45744] Magelight: DOM ready (view 1)
+[2026-12-19 08:48:19.869] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 5
+    is_persistent: 1
+    name: SkyrimNet_DOM
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNet_DOM (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:19.869] [I] [45744] Magelight: session 'SkyrimNet_DOM' created (persistent, isolated storage)
+[2026-12-19 08:48:19.869] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 5
+    is_accelerated: 1
+[2026-12-19 08:48:19.870] [I] [45744] Magelight: view 2 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_DOM\views/wheel/index.html)
+[2026-12-19 08:48:19.877] [I] [45744] Magelight: bridge installed on view 2 (0 JS listeners)
+[2026-12-19 08:48:19.879] [I] [45744] Magelight: [view 2 console/log] [domWheel] page loaded (Escape captured) (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SkyrimNet_DOM/views/wheel/index.html:169:22)
+[2026-12-19 08:48:19.879] [W] [45744] Magelight: JS called unregistered listener 'domWheelPick' (view 2)
+[2026-12-19 08:48:19.880] [I] [45744] Magelight: DOM ready (view 2)
+[2026-12-19 08:48:19.908] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 2
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:19.908] [I] [45744] Magelight: view 4 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActions\index.html)
+[2026-12-19 08:48:19.939] [I] [45744] Magelight: bridge installed on view 4 (0 JS listeners)
+[2026-12-19 08:48:20.008] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.009] [I] [45744] Magelight: view 5 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsDiary\index.html)
+[2026-12-19 08:48:20.018] [I] [45744] Magelight: bridge installed on view 5 (0 JS listeners)
+[2026-12-19 08:48:20.019] [I] [45744] Magelight: view 21 page settled
+[2026-12-19 08:48:20.065] [I] [45744] Magelight: [view 4 console/log] [SKSE_API] Module loaded — window functions registered (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:3961)
+[2026-12-19 08:48:20.068] [I] [45744] Magelight: DOM ready (view 4)
+[2026-12-19 08:48:20.069] [I] [45744] Magelight: 6 JS listener shim(s) refreshed on view 4
+[2026-12-19 08:48:20.116] [I] [45744] Magelight: [view 5 console/log] [DiaryAPI] Module loaded (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActionsDiary/assets/diary-Dg24yima.js:1:1252)
+[2026-12-19 08:48:20.117] [I] [45744] Magelight: DOM ready (view 5)
+[2026-12-19 08:48:20.118] [I] [45744] Magelight: [view 4 console/log] [SKSE_API] → uiReady() (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:1644)
+[2026-12-19 08:48:20.119] [I] [45744] Magelight: [view 4 console/log] [SKSE_API] → requestPageData(dashboard) (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:1644)
+[2026-12-19 08:48:20.163] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: view 6 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsLetter\index.html)
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: 3 JS listener shim(s) refreshed on view 5
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: [view 4 console/log] [SKSE_API] ← receivePageData: 1 arg(s), types=[string] (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:2079)
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: [view 4 console/log] [SKSE_API]   Resolved from arg[0] (page: modules) (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:2270)
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: [view 4 console/log] [SKSE_API] ← receivePageData: 1 arg(s), types=[string] (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:2079)
+[2026-12-19 08:48:20.164] [I] [45744] Magelight: [view 4 console/log] [SKSE_API]   Resolved from arg[0] (page: dashboard) (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActions/assets/main-DAR5Y_GR.js:1:2270)
+[2026-12-19 08:48:20.184] [I] [45744] Magelight: bridge installed on view 6 (0 JS listeners)
+[2026-12-19 08:48:20.187] [I] [45744] Magelight: [view 5 console/log] [DiaryAPI] → diaryReady() (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActionsDiary/assets/diary-Dg24yima.js:1:839)
+[2026-12-19 08:48:20.237] [I] [45744] Magelight: [view 6 console/log] [LetterAPI] Module loaded (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SeverActions/views/SeverActionsLetter/assets/letter-DMckua6g.js:1:1025)
+[2026-12-19 08:48:20.238] [I] [45744] Magelight: DOM ready (view 6)
+[2026-12-19 08:48:20.238] [I] [45744] Magelight: 1 JS listener shim(s) refreshed on view 6
+[2026-12-19 08:48:20.252] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.253] [I] [45744] Magelight: view 7 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsBrawlPrompt\index.html)
+[2026-12-19 08:48:20.272] [I] [45744] Magelight: bridge installed on view 7 (0 JS listeners)
+[2026-12-19 08:48:20.273] [I] [45744] Magelight: DOM ready (view 7)
+[2026-12-19 08:48:20.286] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.286] [I] [45744] Magelight: view 8 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.287] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 7
+[2026-12-19 08:48:20.306] [I] [45744] Magelight: bridge installed on view 8 (0 JS listeners)
+[2026-12-19 08:48:20.388] [I] [45744] Magelight: DOM ready (view 8)
+[2026-12-19 08:48:20.388] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.389] [I] [45744] Magelight: view 9 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsArrestPrompt\index.html)
+[2026-12-19 08:48:20.389] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 8
+[2026-12-19 08:48:20.393] [I] [45744] Magelight: bridge installed on view 9 (0 JS listeners)
+[2026-12-19 08:48:20.394] [I] [45744] Magelight: DOM ready (view 9)
+[2026-12-19 08:48:20.402] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.403] [I] [45744] Magelight: view 10 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.403] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 9
+[2026-12-19 08:48:20.426] [I] [45744] Magelight: bridge installed on view 10 (0 JS listeners)
+[2026-12-19 08:48:20.488] [I] [45744] Magelight: DOM ready (view 10)
+[2026-12-19 08:48:20.489] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 10
+[2026-12-19 08:48:20.502] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.503] [I] [45744] Magelight: view 11 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.522] [I] [45744] Magelight: bridge installed on view 11 (0 JS listeners)
+[2026-12-19 08:48:20.588] [I] [45744] Magelight: DOM ready (view 11)
+[2026-12-19 08:48:20.588] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 11
+[2026-12-19 08:48:20.602] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.603] [I] [45744] Magelight: view 12 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.612] [I] [45744] Magelight: bridge installed on view 12 (0 JS listeners)
+[2026-12-19 08:48:20.671] [I] [45744] Magelight: DOM ready (view 12)
+[2026-12-19 08:48:20.672] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 12
+[2026-12-19 08:48:20.686] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.686] [I] [45744] Magelight: view 13 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.719] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 6
+    is_persistent: 1
+    name: SkyrimNet_SexLab
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNet_SexLab (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:20.719] [I] [45744] Magelight: session 'SkyrimNet_SexLab' created (persistent, isolated storage)
+[2026-12-19 08:48:20.719] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 6
+    is_accelerated: 1
+[2026-12-19 08:48:20.720] [I] [45744] Magelight: view 25 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet_SexLab\hud.html)
+[2026-12-19 08:48:20.720] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 7
+    is_persistent: 1
+    name: SkyrimNet_Leashed
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNet_Leashed (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:20.720] [I] [45744] Magelight: session 'SkyrimNet_Leashed' created (persistent, isolated storage)
+[2026-12-19 08:48:20.720] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 7
+    is_accelerated: 1
+[2026-12-19 08:48:20.720] [W] [45744] Magelight: view 23 page 'C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_Leashed\views\panel\index.html' missing — inline banner fallback
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 8
+    is_persistent: 1
+    name: SkyrimNet
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNet (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:20.721] [I] [45744] Magelight: session 'SkyrimNet' created (persistent, isolated storage)
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 8
+    is_accelerated: 1
+[2026-12-19 08:48:20.721] [I] [45744] Magelight: view 19 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\dashboard\index.html)
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 9
+    is_persistent: 1
+    name: SkyrimNetChat
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNetChat (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:20.721] [I] [45744] Magelight: session 'SkyrimNetChat' created (persistent, isolated storage)
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 9
+    is_accelerated: 1
+[2026-12-19 08:48:20.721] [I] [45744] Magelight: view 20 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\chat\index.html)
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [net] Creating Session with the following configuration:
+    id: 10
+    is_persistent: 1
+    name: SkyrimNetWheel
+    is_default: 0
+    disk_path: %USERPROFILE%\OneDrive\Documents\My Games\Skyrim Special Edition\SKSE\Magelight-cache\SkyrimNetWheel (you can adjust this location in Config::cache_path)
+[2026-12-19 08:48:20.721] [I] [45744] Magelight: session 'SkyrimNetWheel' created (persistent, isolated storage)
+[2026-12-19 08:48:20.721] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 10
+    is_accelerated: 1
+[2026-12-19 08:48:20.722] [I] [45744] Magelight: view 22 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet\wheel\index.html)
+[2026-12-19 08:48:20.722] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 6
+    is_accelerated: 1
+[2026-12-19 08:48:20.722] [I] [45744] Magelight: view 24 loading from disk (C:\Skyrim\dev\skyrim\Data\PrismaUI\views\SkyrimNet_SexLab\index.html)
+[2026-12-19 08:48:20.722] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.722] [I] [45744] Magelight: view 14 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.722] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.723] [I] [45744] Magelight: view 15 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-19 08:48:20.723] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.723] [I] [45744] Magelight: view 16 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsRetainerPrompt\index.html)
+[2026-12-19 08:48:20.723] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.723] [I] [45744] Magelight: view 17 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsTravelPrompt\index.html)
+[2026-12-19 08:48:20.723] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-19 08:48:20.724] [I] [45744] Magelight: view 18 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SeverActions\views\SeverActionsWheel\index.html)
+[2026-12-19 08:48:20.724] [I] [45744] Magelight: staggered load - 24 views over 45 frames in 1023 ms (1 at once for a show or UI mode, 11 together at the 1000 ms cap; worst Update 66.1 ms)
+[2026-12-19 08:48:20.727] [I] [45744] Magelight: bridge installed on view 23 (2 JS listeners)
+[2026-12-19 08:48:20.727] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 23
+[2026-12-19 08:48:20.729] [I] [45744] Magelight: bridge installed on view 19 (7 JS listeners)
+[2026-12-19 08:48:20.729] [I] [45744] Magelight: 7 JS listener shim(s) refreshed on view 19
+[2026-12-19 08:48:20.732] [I] [45744] Magelight: bridge installed on view 20 (16 JS listeners)
+[2026-12-19 08:48:20.732] [I] [45744] Magelight: 16 JS listener shim(s) refreshed on view 20
+[2026-12-19 08:48:20.734] [I] [45744] Magelight: bridge installed on view 22 (3 JS listeners)
+[2026-12-19 08:48:20.734] [I] [45744] Magelight: 3 JS listener shim(s) refreshed on view 22
+[2026-12-19 08:48:20.736] [I] [45744] Magelight: bridge installed on view 24 (51 JS listeners)
+[2026-12-19 08:48:20.737] [I] [45744] Magelight: 51 JS listener shim(s) refreshed on view 24
+[2026-12-19 08:48:20.742] [I] [45744] Magelight: bridge installed on view 13 (0 JS listeners)
+[2026-12-19 08:48:20.743] [I] [45744] Magelight: bridge installed on view 23 (2 JS listeners)
+[2026-12-19 08:48:20.745] [I] [45744] Magelight: DOM ready (view 23)
+[2026-12-19 08:48:20.757] [I] [45744] Magelight: bridge installed on view 25 (0 JS listeners)
+[2026-12-19 08:48:20.764] [I] [45744] Magelight: DOM ready (view 25)
+[2026-12-19 08:48:20.765] [I] [45744] Magelight: bridge installed on view 19 (7 JS listeners)
+[2026-12-19 08:48:20.767] [I] [45744] Magelight: DOM ready (view 19)
+[2026-12-19 08:48:20.768] [I] [45744] Magelight: bridge installed on view 20 (16 JS listeners)
+[2026-12-19 08:48:20.771] [I] [45744] Magelight: bridge installed on view 22 (3 JS listeners)
+[2026-12-19 08:48:20.783] [I] [45744] Magelight: DOM ready (view 22)
+[2026-12-19 08:48:20.805] [I] [45744] Magelight: DOM ready (view 13)
+[2026-12-19 08:48:20.805] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 13
+[2026-12-19 08:48:20.821] [I] [45744] Magelight: bridge installed on view 24 (51 JS listeners)
+[2026-12-19 08:48:20.840] [I] [45744] Magelight: DOM ready (view 24)
+[2026-12-19 08:48:20.843] [I] [45744] Magelight: bridge installed on view 14 (0 JS listeners)
+[2026-12-19 08:48:20.846] [I] [45744] Magelight: bridge installed on view 15 (0 JS listeners)
+[2026-12-19 08:48:20.850] [I] [45744] Magelight: bridge installed on view 16 (0 JS listeners)
+[2026-12-19 08:48:20.851] [I] [45744] Magelight: DOM ready (view 16)
+[2026-12-19 08:48:20.854] [I] [45744] Magelight: bridge installed on view 17 (0 JS listeners)
+[2026-12-19 08:48:20.857] [I] [45744] Magelight: DOM ready (view 17)
+[2026-12-19 08:48:20.863] [I] [45744] Magelight: bridge installed on view 18 (0 JS listeners)
+[2026-12-19 08:48:20.864] [I] [45744] Magelight: DOM ready (view 18)
+[2026-12-19 08:48:20.895] [I] [45744] Magelight: DOM ready (view 20)
+[2026-12-19 08:48:20.895] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 16
+[2026-12-19 08:48:20.895] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 17
+[2026-12-19 08:48:20.895] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 18
+[2026-12-19 08:48:20.926] [I] [45744] Magelight: DOM ready (view 14)
+[2026-12-19 08:48:20.943] [I] [45744] Magelight: DOM ready (view 15)
+[2026-12-19 08:48:20.952] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 14
+[2026-12-19 08:48:20.952] [I] [45744] Magelight: 2 JS listener shim(s) refreshed on view 15
+[2026-12-19 08:48:21.297] [I] [45744] Magelight: view 19 hostTheme (page): keyboard {"panel":"#242427","panelBorder":"#4b4b4e","key":"#2d2d30","keyBorder":"#38383c","keyHover":"#343437","text":"#e8e6e1","muted":"#9f9e9b","accent":"#c9a84c","action":"#e8941a","danger":"#f26060","pressed":"#4c4636","pressedText":"#e8e6e1","barHover":"#29292c"}
+[2026-12-19 08:48:21.686] [I] [29216] Magelight: present cost over 102 frames - prelude 0.00ms, execute 0.06ms, composite 0.03ms, total avg 0.10ms, WORST 1.90ms (uiMode=false, views=1, page thread: 90 frames, 28 presents without a new one; async: 0 recorded frames waiting, 15 run in all)
+[2026-12-19 08:48:21.720] [I] [45744] Magelight: page thread over 93 frames - page work 0.45ms, ul.update 10.14ms, ul.render 0.02ms, total avg 10.61ms, WORST 75.81ms, 46 frames/s
+[2026-12-19 08:48:21.862] [I] [45744] Magelight: view 1 page settled
+[2026-12-19 08:48:22.405] [I] [7788] Magelight[v4]: mod 3 ('SkyrimNet_DOM') adopted by a script — 1 manifest view(s) from C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_DOM, events on the game thread
+[2026-12-19 08:48:22.438] [I] [34272] Magelight: view 26 registered ('C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_DOM\views/wheel/index.html' fullscreen)
+[2026-12-19 08:48:22.438] [I] [34272] Magelight[v4]: view 26 'Wheel' belongs to mod 3 ('SkyrimNet_DOM'), layer 2
+[2026-12-19 08:48:22.453] [I] [45744] [UL] [render] Creating View with the following configuration:
+    width: 3840
+    height: 2160
+    device scale: 1
+    session id: 5
+    is_accelerated: 1
+[2026-12-19 08:48:22.454] [I] [45744] Magelight: view 26 loading from disk (C:\Skyrim\dev\skyrim\Data\Magelight\SkyrimNet_DOM\views/wheel/index.html)
+[2026-12-19 08:48:22.473] [I] [45744] Magelight: bridge installed on view 26 (1 JS listeners)
+[2026-12-19 08:48:22.473] [I] [45744] Magelight: 1 JS listener shim(s) refreshed on view 26
+[2026-12-19 08:48:22.474] [I] [45744] Magelight: bridge installed on view 26 (1 JS listeners)
+[2026-12-19 08:48:22.476] [I] [45744] Magelight: [view 26 console/log] [domWheel] page loaded (Escape captured) (file:///C:/Skyrim/dev/skyrim/Data/Magelight/SkyrimNet_DOM/views/wheel/index.html:169:22)
+[2026-12-19 08:48:22.476] [I] [45744] Magelight: DOM ready (view 26)
+[2026-12-19 08:48:22.696] [I] [34272] Magelight: SetUIMode(true, paused) begin - view 24 'index' of SkyrimNet_SexLab
+[2026-12-19 08:48:22.696] [I] [34272] Magelight: focus menu show queued
+[2026-12-19 08:48:22.696] [I] [34272] Magelight: controls suspended
+[2026-12-19 08:48:22.696] [I] [34272] Magelight: UI mode ON (cursor up, game controls suspended)
+[2026-12-19 08:48:22.702] [I] [29216] Magelight: Windows cursor kept inside the game window (0,0 3840x2160) while a page holds the mouse
+[2026-12-19 08:48:22.703] [I] [45744] Magelight: view 24 focused
+[2026-12-19 08:48:22.703] [I] [45744] Magelight: text focus view 24 null -> IME off
+[2026-12-19 08:48:22.704] [I] [29216] Magelight: drawn cursor built at 48px
+[2026-12-19 08:48:22.709] [I] [17740] Magelight: menu 'MagelightFocus' depth 10 flags 0xC84D [pauses,usesCursor,customRendering,keepsCursor]
+[2026-12-19 08:48:22.709] [I] [17740] Magelight: menu 'MagelightFocus' OPENED while UI mode is on
+[2026-12-19 08:48:22.711] [I] [17740] Magelight: menu 'Cursor Menu' OPENED while UI mode is on
+[2026-12-19 08:48:22.713] [I] [34300] Magelight: keyboard at UI mode entry: foreground 0x28002e Skyrim Special Edition (the game's); window thread's focus 0x28002e Skyrim Special Edition (the game's), active 0x28002e Skyrim Special Edition (the game's), capture none
+[2026-12-19 08:48:22.713] [I] [34300] Magelight: keyboard device read answers 0x0
+[2026-12-19 08:48:22.722] [I] [45744] Magelight: view 19 prepaint on - painted while hidden after it loads, and once more when its page settles
+[2026-12-19 08:48:22.858] [I] [45744] Magelight: view 19 prepainted while hidden (this frame's render 134.8 ms)
+[2026-12-19 08:48:23.004] [I] [45744] Magelight: view 19 page settled - its prepaint is painted once more while hidden
+[2026-12-19 08:48:23.018] [I] [45744] Magelight: view 19 prepainted while hidden again, its page settled (this frame's render 13.5 ms)
+[2026-12-19 08:48:23.119] [I] [45744] Magelight: view 24 page settled
+[2026-12-19 08:48:23.303] [I] [29216] Magelight: the views draw after every menu (at Present, not in the UI pass)
+[2026-12-19 08:48:23.303] [I] [29216] Magelight: the game's cursor while a page holds the mouse: open, depth 13, hidden, not drawn (skipGameCursor) (movie visible false), movie 'Interface/CursorMenu.swf', drawn under the pages (the views draw last); Windows' cursor hidden over the game
+[2026-12-19 08:48:23.303] [I] [29216] Magelight: cursor after UI mode entry: thread 29216 (window thread 29216), showCursorCount -1, Windows cursor hidden, mouse exclusive
+[2026-12-19 08:48:23.703] [I] [29216] Magelight: present cost over 109 frames - prelude 0.01ms, execute 0.18ms, composite 0.06ms, total avg 0.26ms, WORST 4.47ms (uiMode=true, views=2, page thread: 103 frames, 10 presents without a new one; async: 0 recorded frames waiting, 28 run in all)
+[2026-12-19 08:48:23.736] [I] [45744] Magelight: page thread over 103 frames - page work 0.86ms, ul.update 0.73ms, ul.render 1.52ms, total avg 3.11ms, WORST 155.51ms, 51 frames/s
+[2026-12-19 08:48:23.836] [I] [29216] Magelight: the game's cursor draw is being skipped while a page holds the mouse (59 draws in the last second)
+[2026-12-19 08:48:24.388] [I] [45744] Magelight: [view 24 console/warn] [SkyrimNet_SexLab] failed to load panel script panels/leashed.js (file:///C:/Skyrim/dev/skyrim/Data/PrismaUI/views/SkyrimNet_SexLab/index.html:5057:29)
+[2026-12-19 08:48:25.687] [I] [29216] Magelight: keys hdtSMP64.dll polls are hidden while a page holds UI mode (Magelight.json "blockPolledKeys": false allows them)
+[2026-12-19 08:48:25.687] [I] [29216] Magelight: Escape WM_KEYDOWN VK_ESCAPE scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page (it captured Escape)
+[2026-12-19 08:48:25.687] [I] [29216] Magelight: Escape WM_CHAR 0x1B scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page
+[2026-12-19 08:48:25.703] [I] [29216] Magelight: present cost over 106 frames - prelude 0.02ms, execute 0.21ms, composite 0.03ms, total avg 0.27ms, WORST 2.17ms (uiMode=true, views=2, page thread: 106 frames, 1 presents without a new one; async: 0 recorded frames waiting, 64 run in all)
+[2026-12-19 08:48:25.737] [I] [45744] Magelight: page thread over 106 frames - page work 0.30ms, ul.update 0.11ms, ul.render 0.22ms, total avg 0.63ms, WORST 19.27ms, 53 frames/s
+[2026-12-19 08:48:25.788] [I] [29216] Magelight: Escape WM_KEYUP VK_ESCAPE scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page
+[2026-12-19 08:48:26.987] [I] [29216] Magelight: Escape WM_KEYDOWN VK_ESCAPE scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page (it captured Escape)
+[2026-12-19 08:48:26.987] [I] [29216] Magelight: Escape WM_CHAR 0x1B scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page
+[2026-12-19 08:48:27.020] [I] [29216] Magelight[v4]: SkyrimNet_SexLab releases UI mode (view 24)
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: UI mode release asked (view 24, the holder's own release)
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: SetUIMode(false) begin - view 24 'index' of SkyrimNet_SexLab
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: Windows cursor released (UI mode ended)
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: focus menu hide queued
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: controls restored
+[2026-12-19 08:48:27.020] [I] [29216] Magelight: UI mode OFF
+[2026-12-19 08:48:27.021] [I] [29216] Magelight: menu 'MagelightFocus' CLOSED after UI mode ended
+[2026-12-19 08:48:27.021] [I] [29216] Magelight: menu 'Cursor Menu' CLOSED after UI mode ended
+[2026-12-19 08:48:27.036] [I] [45744] Magelight: view 24 unfocused
+[2026-12-19 08:48:27.525] [I] [30876] Magelight: cursor after UI mode exit: thread 30876 (window thread 29216), showCursorCount -1, Windows cursor hidden, mouse exclusive
+[2026-12-19 08:48:27.703] [I] [29216] Magelight: present cost over 118 frames - prelude 0.01ms, execute 0.04ms, composite 0.03ms, total avg 0.08ms, WORST 0.49ms (uiMode=false, views=2, page thread: 118 frames, 1 presents without a new one; async: 0 recorded frames waiting, 78 run in all)
+[2026-12-19 08:48:27.754] [I] [45744] Magelight: page thread over 118 frames - page work 0.23ms, ul.update 0.07ms, ul.render 0.07ms, total avg 0.37ms, WORST 21.70ms, 59 frames/s
+[2026-12-19 08:48:27.954] [I] [45744] Magelight: [view 23 InvokeJS/ERROR] ReferenceError: Can't find variable: openLeashPanel (line 1:15 of an unnamed script)
+    global code@
+[2026-12-19 08:48:27.958] [I] [17740] Magelight: SetUIMode(true, paused) begin - view 23 'panel' of SkyrimNet_Leashed
+[2026-12-19 08:48:27.958] [I] [17740] Magelight: focus menu show queued
+[2026-12-19 08:48:27.958] [I] [17740] Magelight: controls suspended
+[2026-12-19 08:48:27.958] [I] [17740] Magelight: UI mode ON (cursor up, game controls suspended)
+[2026-12-19 08:48:27.970] [I] [29216] Magelight: Windows cursor kept inside the game window (0,0 3840x2160) while a page holds the mouse
+[2026-12-19 08:48:27.970] [I] [45744] Magelight: view 23 focused
+[2026-12-19 08:48:27.975] [I] [34272] Magelight: menu 'MagelightFocus' OPENED while UI mode is on
+[2026-12-19 08:48:27.977] [I] [34272] Magelight: menu 'Cursor Menu' OPENED while UI mode is on
+[2026-12-19 08:48:27.979] [I] [8556] Magelight: keyboard at UI mode entry: foreground 0x28002e Skyrim Special Edition (the game's); window thread's focus 0x28002e Skyrim Special Edition (the game's), active 0x28002e Skyrim Special Edition (the game's), capture none
+[2026-12-19 08:48:28.120] [I] [45744] Magelight: view 23 page settled
+[2026-12-19 08:48:29.703] [I] [29216] Magelight: present cost over 115 frames - prelude 0.02ms, execute 0.07ms, composite 0.03ms, total avg 0.11ms, WORST 3.71ms (uiMode=true, views=2, page thread: 115 frames, 0 presents without a new one; async: 0 recorded frames waiting, 82 run in all)
+[2026-12-19 08:48:29.770] [I] [45744] Magelight: page thread over 117 frames - page work 0.02ms, ul.update 0.06ms, ul.render 0.08ms, total avg 0.17ms, WORST 6.57ms, 58 frames/s
+[2026-12-19 08:48:30.704] [I] [29216] Magelight: Escape WM_KEYDOWN VK_ESCAPE scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page, and UI mode closes
+[2026-12-19 08:48:30.705] [I] [29216] Magelight: Escape WM_CHAR 0x1B scan=0x01 - IME composing=false list=false editor composition=false last IME message -1 ms ago; composing for Escape=false ended on this key=false IME's press held=false -> to the page
+[2026-12-19 08:48:30.721] [I] [29216] Magelight: SetUIMode(false) begin - view 23 'panel' of SkyrimNet_Leashed
+[2026-12-19 08:48:30.721] [I] [29216] Magelight: Windows cursor released (UI mode ended)
+[2026-12-19 08:48:30.721] [I] [29216] Magelight: focus menu hide queued
+[2026-12-19 08:48:30.721] [I] [29216] Magelight: controls restored
+[2026-12-19 08:48:30.721] [I] [29216] Magelight: UI mode OFF
+[2026-12-19 08:48:30.722] [I] [29216] Magelight: menu 'MagelightFocus' CLOSED after UI mode ended
+[2026-12-19 08:48:30.722] [I] [29216] Magelight: menu 'Cursor Menu' CLOSED after UI mode ended
+[2026-12-19 08:48:30.737] [I] [45744] Magelight: view 23 unfocused
+[2026-12-19 08:48:31.075] [I] [34300] Magelight: menu 'Cursor Menu' OPENED after UI mode ended
+[2026-12-19 08:48:31.720] [I] [29216] Magelight: present cost over 121 frames - prelude 0.01ms, execute 0.01ms, composite 0.03ms, total avg 0.04ms, WORST 0.12ms (uiMode=false, views=1, page thread: 121 frames, 0 presents without a new one; async: 0 recorded frames waiting, 84 run in all)
+[2026-12-19 08:48:31.787] [I] [45744] Magelight: page thread over 121 frames - page work 0.02ms, ul.update 0.16ms, ul.render 0.03ms, total avg 0.21ms, WORST 8.51ms, 60 frames/s

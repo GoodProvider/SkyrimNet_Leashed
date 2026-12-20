@@ -1,0 +1,43 @@
+[09:09:35.050] [25444] [I] SkyrimNet_Leashed v0-5-2-0
+[09:09:35.050] [25444] [I] SkyrimNet_Leashed loading
+[09:09:35.050] [25444] [I] SkyrimNet_Leashed loaded
+[09:09:56.226] [16136] [I] Registered SkyrimNet_Leashed_Native Papyrus functions
+[09:10:09.907] [41088] [I] LeashMeshes: 16275869 'Body Rope' (DiaryOfMine.esm) model 'Leash\bodyrope_1.nif' kind=rope body=waist
+[09:10:09.907] [41088] [I] LeashMeshes: 1627586A 'Neck Rope' (DiaryOfMine.esm) model 'Leash\neckrope.nif' kind=rope body=neck
+[09:10:09.907] [41088] [I] LeashMeshes: 1627586B 'Neck Chain' (DiaryOfMine.esm) model 'Leash\neckchain.nif' kind=chain body=neck
+[09:10:09.907] [41088] [I] LeashMeshes: 16289C87 'Neck Runes' (DiaryOfMine.esm) model 'Leash\magicleash.nif' kind=magic body=neck
+[09:10:09.907] [41088] [I] LeashMeshes: 11 leash-mesh armors (4 outside Leash.esm), slot mask 10008200
+[09:10:09.909] [41088] [I] SkyrimNet API v19 resolved
+[09:10:09.909] [41088] [I] Registered decorator 'is_leash_available'
+[09:10:09.909] [41088] [I] Registered decorator 'is_unleash_available'
+[09:10:09.909] [41088] [I] Registered decorator 'speaker_on_leash'
+[09:10:09.909] [41088] [I] Registered decorator 'leashed_nearby'
+[09:10:09.909] [41088] [I] Registered decorator 'unleashed_nearby'
+[09:10:09.909] [41088] [I] Registered decorator 'speaker_is_leashed'
+[09:10:09.909] [41088] [I] Registered decorator 'collared_nearby'
+[09:10:09.910] [41088] [I] Registered decorator 'speaker_is_struggling'
+[09:10:09.910] [41088] [I] Registered decorator 'speaker_holds_leash'
+[09:10:09.910] [41088] [I] Registered decorator 'speaker_is_down_or_pulled'
+[09:10:09.910] [41088] [I] Registered decorator 'get_speaker_held_actors'
+[09:10:09.910] [41088] [I] Registered decorator 'is_struggle_enabled'
+[09:10:09.910] [41088] [I] Registered decorator 'get_nearby_unleashed_actors'
+[09:10:09.910] [41088] [I] Registered decorator 'get_nearby_leashed_actors'
+[09:10:09.910] [41088] [I] Registered decorator 'get_speaker_leash_partners'
+[09:10:09.911] [41088] [I] Registered decorator 'leashframework_visible_pairs'
+[09:10:09.911] [41088] [I] Registered decorator 'get_nearby_collared_actors'
+[09:10:09.911] [41088] [I] Registered decorator 'get_nearby_actors'
+[09:10:09.911] [41088] [I] SkyrimNet_Leashed registered with SkyrimNet
+[09:10:09.911] [41088] [I] WebUI: Magelight host 1.11.0 acquired
+[09:10:09.911] [41088] [I] WebUI: KeyHandler sink registered
+[09:10:09.911] [41088] [I] WebUI: menu hotkey follows leash.controls.hotkey
+[09:10:09.911] [41088] [I] WebUI: not VR, controller chord skipped
+[09:10:10.668] [25444] [I] StateCache: first queued refresh ran on thread 25444 (plugin load thread 25444)
+[09:10:17.354] [25444] [I] WebUI: game ready
+[09:10:17.354] [25444] [I] WebUI: not VR, controller chord skipped
+[09:10:17.556] [18192] [W] StateCache: 1 queued refresh(es) ran off the main thread since the last report (last on thread 18192, plugin load thread 25444)
+[09:10:26.424] [13252] [I] LeashFramework.dll version 1.1.8.0
+[09:11:18.225] [25444] [W] StateCache: 7 queued refresh(es) ran off the main thread since the last report (last on thread 13252, plugin load thread 25444)
+[09:12:18.281] [25444] [W] StateCache: 19 queued refresh(es) ran off the main thread since the last report (last on thread 9580, plugin load thread 25444)
+[09:13:25.799] [42444] [W] StateCache: 25 queued refresh(es) ran off the main thread since the last report (last on thread 42444, plugin load thread 25444)
+[09:14:25.895] [25444] [W] StateCache: 19 queued refresh(es) ran off the main thread since the last report (last on thread 9580, plugin load thread 25444)
+[09:16:48.460] [13252] [W] StateCache: 12 queued refresh(es) ran off the main thread since the last report (last on thread 13252, plugin load thread 25444)
